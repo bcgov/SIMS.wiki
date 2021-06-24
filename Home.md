@@ -1,1 +1,2 @@
-Welcome to the SIMS wiki!
+# Welcome to the SIMS wiki!
+
