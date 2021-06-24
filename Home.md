@@ -1,2 +1,2 @@
-# Welcome to the SIMS wiki!
+# Welcome to the StudentAid BC app wiki!
 
