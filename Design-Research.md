@@ -18,10 +18,10 @@ _Provided by Number41 in 2018._
 
 ## Satisfaction Surveys
 
-* Students (2021 April)
-* Students (2021 August)
-* Ministry staff (2021 November)
-* Institutions (2021 November)
+* [Students (April 2021)](https://bcgov.sharepoint.com/:p:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BE597C531-CED8-41BC-BB53-8667EA14916D%7D&file=Student%20Satisfaction%20Survey%20Report%20-%20March%202021.pptx&action=edit&mobileredirect=true)
+* [Students (August 2021)](https://bcgov.sharepoint.com/:p:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BCDAF2FCD-84EB-4329-82AB-5E7FDA06A4BA%7D&file=Student%20Satisfaction%20Survey%20Report%20-%202021%20August.pptx&action=edit&mobileredirect=true&wdOrigin=TEAMS-ELECTRON.teams.files&wdExp=TEAMS-CONTROL&wdhostclicktime=1639525168044)
+* Ministry staff (November 2021)
+* Institutions (November 2021)
 
 ## Usability labs
 
