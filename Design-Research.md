@@ -6,6 +6,10 @@
 
 _Provided by Number41 in 2018_
 
-## Demographic 
+## Demographic
+
+* Award demographic
+* Disbursement demographic
+
 ## Satisfaction Surveys
 ## Usability labs
