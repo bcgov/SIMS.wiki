@@ -1,1 +1,1 @@
-# Other Applications
+Figma coming soon
