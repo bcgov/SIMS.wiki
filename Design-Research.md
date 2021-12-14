@@ -4,7 +4,7 @@
 * [StudentAid BC Journey Map](https://bcgov.sharepoint.com/:b:/t/03177/ES2_avpTP7RIgRTQdFshVm4BG3SEpjSdq-cIrlivmohwCQ?e=ZXi4JK)
 * [StudentAid BC Summary](https://bcgov.sharepoint.com/:b:/t/03177/ESInnBtto3FAgXmUm2m4838Bb6rd0MUfC9qZHM_oowsihw?e=6lS8yZ)
 
-_Provided by Number41 in 2018. Key themes are still occurring today through validation on surveys and usability labs_
+_Provided by Number41 in 2018. Please note key themes are still occurring today with validation on surveys and usability labs_
 
 ## Demographic & data
 
