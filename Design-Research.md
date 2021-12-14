@@ -12,8 +12,8 @@ _Provided by Number41 in 2018._
 * Disbursement demographic
 
 ## Personas
-* Students
-* Institutions
+* [Students](https://bcgov.sharepoint.com/:p:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BA124D90E-D47A-4228-A76C-4E5BAA9A56E9%7D&file=Student%20Personas.pptx&action=edit&mobileredirect=true&wdOrigin=TEAMS-ELECTRON.teams.files&wdExp=TEAMS-CONTROL&wdhostclicktime=1639524462879)
+* [Institutions](https://bcgov.sharepoint.com/:p:/t/03177/Edwk_5Joh9BJmkSQ9u8rU3gB9tTeYjUxLeWAp-LyAV75LA?e=ghbHPW)
 
 ## Satisfaction Surveys
 
