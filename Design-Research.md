@@ -25,6 +25,6 @@ _Provided by Number41 in 2018._
 
 ## Usability labs
 
-* Institutions (2021 June)
-* Students (2021 October)
+* Institutions (June 2021)
+* Students (October 2021)
 
