@@ -32,3 +32,9 @@ _From business intelligence team (Tableau)._
 * [Students (November 2021)](https://bcgov.sharepoint.com/:w:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BD42926F8-4FA7-464C-A1DF-26FBA58B22DE%7D&file=Student%20Usability%20Outcomes%20-%202021%20November.docx&action=edit&mobileredirect=true&wdPreviousSession=0d164cfe-0c47-4878-89ca-b9b6f14a38b6&wdOrigin=TEAMS-ELECTRON.teams.undefined)
 * [Usability outcomes and recommendations](https://bcgov.sharepoint.com/:x:/t/03177/Ecpz5YZz-ZJNixlAgFyPBQABAlt4idegDL93wexPWXDeNQ?e=l2vAGr)
 
+## For StudentAid BC Website
+
+* [Content inventory](https://bcgov.sharepoint.com/:b:/t/03177/EbW_iLM9cuxEuMFn5TPxPu0BElFWhXWN-f-_X59LCNBPWw?e=uEGsfU)
+* [IA version 1](https://bcgov.sharepoint.com/:x:/t/03177/ES5PgwiTUBdLkUzuqhvwI64BMolQpPjUPspEmJ0m0J6iAw?e=DhoIA4)
+* [IA version 2](https://bcgov.sharepoint.com/:x:/t/03177/EaQjJUiP_aZFumnbP-EikEkBbf04B6-SXTSgr__Hym0uNg?e=UFt7iL)
+* [IA version 3](https://bcgov.sharepoint.com/:x:/t/03177/EUw5MEeOJHJMqJXOwxYdiBcBMjVCXI1ABzW5onfG74qFeA?e=BWoRxa)
