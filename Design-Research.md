@@ -18,7 +18,7 @@ _From business intelligence team (Tableau)._
 * [Institutions](https://bcgov.sharepoint.com/:p:/t/03177/Edwk_5Joh9BJmkSQ9u8rU3gB9tTeYjUxLeWAp-LyAV75LA?e=ghbHPW)
 * Staff
 
-## Satisfaction Surveys
+## Satisfaction surveys
 
 * [Students (April 2021)](https://bcgov.sharepoint.com/:p:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BE597C531-CED8-41BC-BB53-8667EA14916D%7D&file=Student%20Satisfaction%20Survey%20Report%20-%20March%202021.pptx&action=edit&mobileredirect=true)
 * [Students (August 2021)](https://bcgov.sharepoint.com/:p:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BCDAF2FCD-84EB-4329-82AB-5E7FDA06A4BA%7D&file=Student%20Satisfaction%20Survey%20Report%20-%202021%20August.pptx&action=edit&mobileredirect=true&wdOrigin=TEAMS-ELECTRON.teams.files&wdExp=TEAMS-CONTROL&wdhostclicktime=1639525168044)
@@ -32,7 +32,7 @@ _From business intelligence team (Tableau)._
 * [Students (November 2021)](https://bcgov.sharepoint.com/:w:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BD42926F8-4FA7-464C-A1DF-26FBA58B22DE%7D&file=Student%20Usability%20Outcomes%20-%202021%20November.docx&action=edit&mobileredirect=true&wdPreviousSession=0d164cfe-0c47-4878-89ca-b9b6f14a38b6&wdOrigin=TEAMS-ELECTRON.teams.undefined)
 * [Usability outcomes and recommendations](https://bcgov.sharepoint.com/:x:/t/03177/Ecpz5YZz-ZJNixlAgFyPBQABAlt4idegDL93wexPWXDeNQ?e=l2vAGr)
 
-## For StudentAid BC Website
+## For StudentAid BC website
 
 * [Content inventory](https://bcgov.sharepoint.com/:b:/t/03177/EbW_iLM9cuxEuMFn5TPxPu0BElFWhXWN-f-_X59LCNBPWw?e=uEGsfU)
 * [IA version 1](https://bcgov.sharepoint.com/:x:/t/03177/ES5PgwiTUBdLkUzuqhvwI64BMolQpPjUPspEmJ0m0J6iAw?e=DhoIA4)
