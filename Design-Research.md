@@ -15,6 +15,7 @@ _From business intelligence team (Tableau)._
 
 ## Personas
 * [Students](https://bcgov.sharepoint.com/:p:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BA124D90E-D47A-4228-A76C-4E5BAA9A56E9%7D&file=Student%20Personas.pptx&action=edit&mobileredirect=true&wdOrigin=TEAMS-ELECTRON.teams.files&wdExp=TEAMS-CONTROL&wdhostclicktime=1639524462879)
+* [Students from Camosun](https://bcgov.sharepoint.com/:b:/t/03177/EZfnLEA-G4dMoZokHs7qB2UBm0TEIvjMn26XFq8-b-xD3w?e=eRUiVZ)
 * [Institutions](https://bcgov.sharepoint.com/:p:/t/03177/Edwk_5Joh9BJmkSQ9u8rU3gB9tTeYjUxLeWAp-LyAV75LA?e=ghbHPW)
 * Staff
 
