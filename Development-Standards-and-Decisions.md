@@ -1,5 +1,10 @@
 This is page is intended to define decisions about code, patterns and whatever else that represents what the Teams must try it best to follow.
-
+## DevOps Info
+* Artifactory Reference: https://github.com/BCDevOps/developer-experience/blob/master/apps/artifactory/DEVHUB-README.md#docker-images
+* Example pull from artifactory docker pull artifacts.developer.gov.bc.ca/redhat-docker-remote/ubi8/nodejs-16:1emote/ubi8/nodejs-16:1
+* Example pull from redhat docker pull registry.access.redhat.com/ubi8/nodejs-16:1  
+* Example to see repo's in artifactory curl -u username:password -X GET "https://artifacts.developer.gov.bc.ca/artifactory/api/repositories?type=remote" | \ jq -r '(["ARTIFACTORYKEY","SOURCEURL"] | (., map(length*"-"))), (.[] | [.key, .url]) | @tsv' | column -t
+* Example to login to artifactory docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<REPO_NAME>
 ## VS Code Recommendations
 
 ### Plugins to be installed
