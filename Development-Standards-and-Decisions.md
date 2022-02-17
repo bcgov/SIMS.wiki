@@ -1,8 +1,15 @@
 This is page is intended to define decisions about code, patterns and whatever else that represents what the Teams must try it best to follow.
 
-## Coding typescript
+## VS Code Recommendations
 
-**How to declare a enum**
+### Plugins to be installed
+* [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+* [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) 
+
+### Coding typescript
+
+#### How to declare an enum
 ```typescript
 /**
  * Enumeration types for Notes.
@@ -24,5 +31,35 @@ export enum NoteType {
    * Note type Program.
    */
   Program = "Program",
+}
+```
+
+### Typeorm Database Models
+
+```typescript
+/**
+ * Entity for notes.
+ */
+@Entity({ name: TableNames.Notes })
+export class Note extends RecordDataModel {
+  @PrimaryGeneratedColumn()
+  id: number;
+  /**
+   * Note type.
+   */
+  @Column({
+    name: "note_type",
+    type: "enum",
+    nullable: false,
+  })
+  noteType: NoteType;
+  /**
+   * Description of the note.
+   */
+  @Column({
+    name: "description",
+    nullable: false,
+  })
+  description: string;
 }
 ```
