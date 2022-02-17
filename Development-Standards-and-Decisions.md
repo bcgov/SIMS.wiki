@@ -1,0 +1,1 @@
+This is page is intended to define decisions about code, patterns and whatever else that represents what the Teams must try it best to follow.
