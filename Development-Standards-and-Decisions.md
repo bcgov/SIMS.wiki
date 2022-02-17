@@ -63,3 +63,6 @@ export class Note extends RecordDataModel {
   description: string;
 }
 ```
+
+## What to check while doing a PR review
+* PR title must follow the pattern [web][api][SIMS #999] Nice Description
