@@ -65,4 +65,9 @@ export class Note extends RecordDataModel {
 ```
 
 ## What to check while doing a PR review
-* PR title must follow the pattern [web][api][SIMS #999] Nice Description
+
+### General
+* PR title must follow the pattern "[web][api][openshift][SIMS #999] Nice Description"
+
+### SQL Files
+* Comments must be present for every column.
