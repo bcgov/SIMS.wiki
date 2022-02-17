@@ -61,6 +61,15 @@ export class Note extends RecordDataModel {
     nullable: false,
   })
   description: string;
+/**
+   * Total income value retrieved from CRA file
+   * (currently line 15000 form tax file).
+   */
+  @Column({
+    name: "cra_reported_income",
+    nullable: true,
+  })
+  craReportedIncome?: number;
 }
 ```
 
