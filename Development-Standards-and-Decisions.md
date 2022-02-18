@@ -94,6 +94,7 @@ export class Note extends RecordDataModel {
 
 ### General
 * PR title must follow the pattern "[web][api][openshift][SIMS #999] Nice Description"
+* Connect the the issue using the button "Connect Issue", if not available install the Chrome Extension [ZenHub for GitHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) or similar.
 
 ### SQL Files
 * Comments must be present for every column.
