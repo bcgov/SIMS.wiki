@@ -3,7 +3,7 @@ This is page is intended to define decisions about code, patterns and whatever e
 * Artifactory Reference: https://github.com/BCDevOps/developer-experience/blob/master/apps/artifactory/DEVHUB-README.md#docker-images
 * Example pull from artifactory 
 ```
-docker pull artifacts.developer.gov.bc.ca/redhat-docker-remote/ubi8/nodejs-16:1emote/ubi8/nodejs-16:1
+docker pull artifacts.developer.gov.bc.ca/redhat-docker-remote/ubi8/nodejs-16:1
 ```
 * Example pull from redhat 
 ```
