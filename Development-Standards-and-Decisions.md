@@ -93,7 +93,8 @@ export class Note extends RecordDataModel {
 * When calling an API from the vue, to add the client root, call `addClientRoot`
 eg, 
 ![image](https://user-images.githubusercontent.com/77353155/155813359-0152bb1b-b12b-4b86-ab82-1c523f3cb034.png)
-here if the client type is `aest`, then the `addClientRoot` will translate the URL as `api/aest/`supporting-user/application/${applicationId}`
+
+here if the client type is `aest`, then the `addClientRoot` will translate the URL as `api/aest/supporting-user/application/${applicationId}`
 
 
 ## What to check while doing a PR review
