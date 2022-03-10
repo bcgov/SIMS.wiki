@@ -117,7 +117,7 @@ here if the client type is `aest`, then the `addClientRoot` will translate the U
 * PR title must follow the pattern "[web][api][openshift][SIMS #999] Nice Description"
 * Connect the the issue using the button "Connect Issue", if not available install the Chrome Extension [ZenHub for GitHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) or similar.
 
-#### Migration Rollback Scripts
+### Migration Rollback Scripts
 The rollback scripts must be tested prior to PR creation.
 This could be done by connecting to the API container and executing the Typeorm migration commands.
 1. Run the DB and the API using `make local-api`
