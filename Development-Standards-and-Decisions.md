@@ -89,6 +89,20 @@ export class Note extends RecordDataModel {
   craReportedIncome?: number;
 }
 ```
+
+### Controller Dto Models
+
+```typescript
+/**
+ * DTO To load the admin roles dropdown component
+ */
+export class UserRoleOptionDTO {
+  name: string;
+  code: string;
+}
+```
+
+
 ## Adding client root
 * When calling an API from the vue, to add the client root, call `addClientRoot`
 eg, 
