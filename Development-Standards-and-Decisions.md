@@ -122,7 +122,7 @@ The rollback scripts must be tested prior to PR creation.
 This could be done by connecting to the API container and executing the Typeorm migration commands.
 1. Run the DB and the API using `make local-api`
 2. Connect to API container using `make api`
-3. Execute the Typeorm migration revert command `npx typeorm migration:revert` as many times is needed. The command will revert the last migration, so if there are more than one to be tested the command needed to executed multiple times.
+3. Execute the Typeorm migration revert command `npx typeorm migration:revert` as many times as needed. The command will revert the last migration, so if there are more than one to be tested the command needed to executed multiple times.
 4. Execute the Typeorm migration command `npx typeorm migration:run`
 
 ### SQL Files
