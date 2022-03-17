@@ -138,4 +138,5 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 - Reorganize components folder structure
     - Suggest a new structure
     - Move models to types folder?
+- DTOs Input/Output naming conventions
 
