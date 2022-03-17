@@ -116,6 +116,7 @@ here if the client type is `aest`, then the `addClientRoot` will translate the U
 ### General
 * PR title must follow the pattern "[web][api][openshift][SIMS #999] Nice Description"
 * Connect the the issue using the button "Connect Issue", if not available install the Chrome Extension [ZenHub for GitHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) or similar.
+* **Squash the commits before merge to keep the main timeline clean.**
 
 ### Migration Rollback Scripts
 The rollback scripts must be tested prior to PR creation.
