@@ -175,6 +175,7 @@ here if the client type is `aest`, then the `addClientRoot` will translate the U
 * Once a review is raised, a reviewer should do the best effort to try to find a good moment to start in the next 3 business hours. It does not mean to finish it in the 3 hours, just to try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable.
 * PRs are about code review (**not people review**)
 * **Squash the commits before merging to keep the main timeline clean.**
+* Delete the branch after the merge is done (after merged **do not reuse the branch**).
 
 ![image](https://user-images.githubusercontent.com/61259237/158855135-7a7a6d25-88f5-44c0-9d92-4416dbfc6805.png)
 
