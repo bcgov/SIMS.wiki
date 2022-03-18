@@ -17,7 +17,7 @@ curl -u username:password -X GET "https://artifacts.developer.gov.bc.ca/artifact
 ```
 docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<REPO_NAME>
 ```
-## VS Code Recommendations
+## VS Code Requirements
 
 ### Plugins to be installed
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
