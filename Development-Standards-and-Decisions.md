@@ -26,6 +26,59 @@ docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<RE
 
 ### Coding typescript
 
+### Sample class example
+```typescript
+/**
+ * This is my const.
+ */
+const THIS_IS_A_CONST = 123456;
+
+/**
+ * My comment with a proper sentence that starts usually with a
+ * capital letter and finishes with a period.
+ * Try to add comments that make it better to understand the
+ * business logic does not only describes the method itself.
+ */
+export class MyClassWithACRONYM {
+  /**
+   * My private local variable.
+   */
+  private myLocalVariable = 123;
+
+  constructor(private readonly myVariable: string) {
+    // Do something
+  }
+
+  /**
+   * Try to give a comment that provides some business context instead
+   * of only describing what we can read from the code itself.
+   * For instance, for the below 'if' condition, instead of saying
+   * 'If THIS_IS_A_CONST is equal to myNumber then do something we can explain why
+   * do we need to check it from a business perspective.
+   * @param myNumber my number that we need for this and that,
+   * @param myOptionalParameter used in the case A and B when X is needed.
+   */
+  async myPublicMethod(
+    myNumber: number,
+    myOptionalParameter?: string
+  ): Promise<number> {
+    if (myNumber === THIS_IS_A_CONST) {
+      // Use early return when possible to reduce code complexity.
+      return this.myAsyncMethodCallA(myOptionalParameter);
+    }
+
+    return this.myAsyncMethodCallB(this.myVariable);
+  }
+
+  /**
+   * Add nice comments as described before.
+   */
+  private myPrivateMethod() {
+    // Do something.
+  }
+}
+```
+
 #### How to declare an enum
 ```typescript
 /**
