@@ -17,6 +17,18 @@ curl -u username:password -X GET "https://artifacts.developer.gov.bc.ca/artifact
 ```
 docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<REPO_NAME>
 ```
+
+## Using BPMNs and DMNs
+* Download Camnuda modeler
+
+```
+https://camunda.com/download/modeler/
+```
+* Use Camelcase
+* Create PR with changed BPMNs and DMNs
+* Use this Git repo for the latest copy
+* Do not hardcode environment specific data. Use Env variables for environment specific data
+
 ## VS Code Requirements
 
 ### Plugins to be installed
