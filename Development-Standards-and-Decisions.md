@@ -231,9 +231,11 @@ Run the following command and it must return false.
 `git config --get core.autocrlf`
 
 
-If the above command returns true, please run the following command
-Ref: https://stackoverflow.com/questions/1967370/git-replacing-lf-with-crlf
+_If the above command returns true, please run the following command_
+
 `git config --local core.autocrlf false`
+
+Ref: https://stackoverflow.com/questions/1967370/git-replacing-lf-with-crlf
 
 Now validate again with `git config --get core.autocrlf` to ensure your command ran successfully. The command must return false.
 
