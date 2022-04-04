@@ -215,7 +215,7 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 
 ## Development Workspace Setup
 
-### Steps for DEVS to ensure that your GIT settings and VS Code settings are configured to use LF for end of line
+### VS Code settings to use LF for end of line as default
 
 - Create a new file in VS code and check the format. It must be LF as shown here. 
 
@@ -223,6 +223,8 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 
 If otherwise please make sure your VS code file editor settings are configured to use LF.
 ![image](https://user-images.githubusercontent.com/54600590/161621625-4f1e104c-d7bf-4457-af5a-24bfec8a09c0.png)
+
+### GIT settings to avoid LF being replaced by CRLF during commit
 
 - Check for core.autocrlf settings in GIT.
 Run the following command and it must return false.
