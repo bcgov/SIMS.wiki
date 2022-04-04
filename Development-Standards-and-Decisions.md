@@ -29,7 +29,7 @@ https://camunda.com/download/modeler/
 * Use this Git repo for the latest copy
 * Do not hardcode environment specific data. Use Env variables for environment specific data
 
-## VS Code Requirements
+## Development Environment Setup
 
 ### Plugins to be installed
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
