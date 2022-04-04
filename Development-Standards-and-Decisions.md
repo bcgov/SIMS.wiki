@@ -213,3 +213,27 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
     - Move models to types folder?
 - DTOs Input/Output naming conventions
 
+## Development Workspace Setup
+
+### Steps for DEVS to ensure that your GIT settings and VS Code settings are configured to use LF for end of line
+
+- Create a new file in VS code and check the format. It must be LF as shown here. 
+
+![image](https://user-images.githubusercontent.com/54600590/161621144-74c25e0e-ed4f-43c1-8faf-f6f240f32823.png)
+
+If otherwise please make sure your VS code file editor settings are configured to use LF.
+![image](https://user-images.githubusercontent.com/54600590/161621625-4f1e104c-d7bf-4457-af5a-24bfec8a09c0.png)
+
+- Check for core.autocrlf settings in GIT.
+Run the following command and it must return false.
+`git config --get core.autocrlf`
+
+
+If the above command returns true, please run the following command
+Ref: https://stackoverflow.com/questions/1967370/git-replacing-lf-with-crlf
+`git config --local core.autocrlf false`
+
+Now validate again with `git config --get core.autocrlf` to ensure your command ran successfully. The command must return false.
+
+
+
