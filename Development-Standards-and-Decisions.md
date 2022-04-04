@@ -237,7 +237,6 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
     - Move models to types folder?
 - DTOs Input/Output naming conventions
 
-## Development Workspace Setup
 
 
 
