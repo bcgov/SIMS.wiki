@@ -186,6 +186,24 @@ export class MySampleClassAPIOutDTO {
 }
 ```
 
+### Error Handling
+Try to have the exception typed with unknown. More information on [unknown on catch Clause Bindings](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-0.html#unknown-on-catch-clause-bindings)
+
+```typescript
+try {
+  // Do something that can throw an exception.
+} catch (error: unknown) {
+  if (error instanceof ApiProcessError) {
+    // Do something with the typed object.
+    if (error.errorType === SOME_SPECIFIC_ERROR) {
+      // For instance, process the specific error.
+    }
+    return;
+  }
+  // Do something else.
+}
+```
+
 ## Adding client root
 * When calling an API from the vue, to add the client root, call `addClientRoot`
 eg, 
