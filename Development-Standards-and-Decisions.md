@@ -187,7 +187,7 @@ export class Note extends RecordDataModel {
 * The DTO names should be kept the same when mapped on the client application;
 * All data returned from the API should be mapped to a DTO and then returned. Do not expose data in the API directly from _Business Services Layer_ or _Repository Layer_;
 * All DTOs must be defined as classes to allow the Swagger documentation to be generated with the automatically out-of-box features as much as possible;
-* All DTOs received from the API should have [class validators](https://github.com/typestack/class-validator) associated with its properties. The only exception is when a _form.io Dry Run_ is is performed.
+* All DTOs received from the API should have [class validators](https://github.com/typestack/class-validator) associated with its properties. The only exception is when a _form.io Dry Run_ is performed.
 
 **Sample Input DTO**
 ```typescript
