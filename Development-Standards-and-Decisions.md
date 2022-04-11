@@ -35,6 +35,7 @@ https://camunda.com/download/modeler/
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) 
+* [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) (optional but recommended)
 
 ### VS Code settings to use LF for end of line as default
 
