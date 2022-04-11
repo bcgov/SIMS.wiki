@@ -179,15 +179,38 @@ export class Note extends RecordDataModel {
 }
 ```
 
-### Controller Dto Models
+### Controller DTO Models
 
+* DTOs are placed on files with the suffix `dto.ts`;
+* DTOs received by the API are named `MyClassAPIInDTO` where `APIInDTO` states that this is a DTO that serves as API input;
+* DTOs returned by the API are named `MyClassAPIOutDTO` where `APIOutDTO` states that this is a DTO that is returning data from the API;
+* The DTO names should be kept the same when mapped on the client application.
+* All data returned from the API should be mapped to a DTO and then returned. Do not expose data in the API directly from _Business Services Layer_ or _Repository Layer_;
+* All DTOs must be defined as classes to allow the Swagger documentation to be generated with the automatically out-of-box features as much as possible;
+* All DTOs received from the API should have [class validators](https://github.com/typestack/class-validator) associated with its properties. The only exception is when a _form.io Dry Run_ we is performed.
+
+**Sample Input DTO**
 ```typescript
-/**
- * DTO To load the admin roles dropdown component
- */
-export class UserRoleOptionDTO {
-  name: string;
-  code: string;
+export class MySampleClassAPIInDTO {
+  @IsPositive()
+  id: number;
+  @IsDate()
+  myPropertyOne: Date;
+  @IsOptional()
+  myPropertyTwo: string;
+  @ArrayMinSize(1)
+  @ValidateNested({ each: true })
+  @Type(() => MyNestedObject)
+  someArray: MyNestedObject[];
+}
+```
+
+**Sample Output DTO**
+```typescript
+export class MySampleClassAPIOutDTO {
+  id: number;
+  myPropertyOne: Date;
+  myPropertyTwo: string;
 }
 ```
 
