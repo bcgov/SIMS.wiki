@@ -24,10 +24,18 @@ docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<RE
 ```
 https://camunda.com/download/modeler/
 ```
-* Use Camelcase
-* Create PR with changed BPMNs and DMNs
-* Use this Git repo for the latest copy
-* Do not hardcode environment specific data. Use Env variables for environment specific data
+* Use Camelcase;
+* Create PR with changed BPMNs and DMNs;
+* Use this Git repo for the latest copy;
+* Do not hardcode environment-specific data. Use Env variables for environment-specific data;
+
+### Deployment
+
+* The Camunda Modeler can be used to deploy the workflow definitions to the DEV env. Other environments should be updated using the CI/CD;
+* Provide a _Deployment Name_ that follows the `SIMS-<TicketNumber>-NiceDescription`, as shown in the image below;
+* If during development multiple deployments were made, try to clean up the not necessary ones and leave only the most meaningful one, probably the last upload.
+
+![image](https://user-images.githubusercontent.com/61259237/162821292-90646680-170a-46ae-989b-af63a8211c80.png)
 
 ## Development Environment Setup
 
