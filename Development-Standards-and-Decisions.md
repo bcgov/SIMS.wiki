@@ -1,4 +1,4 @@
-This is page is intended to define decisions about code, patterns and whatever else that represents what the Teams must try it best to follow.
+This page is intended to define decisions about code, patterns and whatever else that represents what the Teams must try their best to follow.
 ## DevOps Info
 * Artifactory Reference: https://github.com/BCDevOps/developer-experience/blob/master/apps/artifactory/DEVHUB-README.md#docker-images
 * Example pull from artifactory 
