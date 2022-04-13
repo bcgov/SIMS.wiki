@@ -60,6 +60,7 @@ Now validate again with `git config --get core.autocrlf` to ensure your command 
 
 1. Start the API using `npm run start:debug`. This command is not executing the migrations. If needed the migrations can be executed also using `npm run setub:db`.
 2. Navigate to VSCode debug menu and attach the debug to the process.
+
 ![image](https://user-images.githubusercontent.com/61259237/163241192-01f252c6-2037-428e-8423-ac4b12d6917c.png)
 
 
