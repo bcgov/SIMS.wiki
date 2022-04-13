@@ -36,9 +36,9 @@ Now validate again with `git config --get core.autocrlf` to ensure your command 
 
 #### Setting up for the first time
 
-1 - Navigate to the debug option on VS Code (item 1 in the image below);
-2 - Create a debug config using the settings button (item 2 in the image below);
-3 - Create a config like the one on item 4 in the image below using the below sample.
+1. Navigate to the debug option on VS Code (item 1 in the image below);
+2. Create a debug config using the settings button (item 2 in the image below);
+3. Create a config like the one on item 4 in the image below using the below sample.
 
 ```json
 {
@@ -54,6 +54,12 @@ Now validate again with `git config --get core.autocrlf` to ensure your command 
 ```
 
 ![image](https://user-images.githubusercontent.com/61259237/163240410-8525e357-414f-4d42-92eb-2d416119ee8a.png)
+
+#### Debugging
+
+1. Start the API using `npm run start:debug`. This command is not executing the migrations. If needed the migrations can be executed also using `npm run setub:db`.
+2. Navigate to VSCode debug menu and attach the debug to the process.
+![image](https://user-images.githubusercontent.com/61259237/163241192-01f252c6-2037-428e-8423-ac4b12d6917c.png)
 
 
 ### Coding typescript
