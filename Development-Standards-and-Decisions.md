@@ -36,9 +36,10 @@ Now validate again with `git config --get core.autocrlf` to ensure your command 
 
 #### Setting up for the first time
 
-1. Navigate to the debug option on VS Code (item 1 in the image below);
-2. Create a debug config using the settings button (item 2 in the image below);
-3. Create a config like the one on item 4 in the image below using the below sample.
+1. Navigate to the debug option on VS Code (item 1 in the image below).
+2. Create a debug config using the settings button (item 2 in the image below).
+3. Create a config like the one on item 3 in the image below using the below sample.
+4. The configuration should be displayed on the option to debug (item 4 in the image below).
 
 ```json
 {
