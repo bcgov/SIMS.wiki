@@ -32,6 +32,30 @@ Ref: https://stackoverflow.com/questions/1967370/git-replacing-lf-with-crlf
 
 Now validate again with `git config --get core.autocrlf` to ensure your command ran successfully. The command must return false.
 
+### How to debug the API
+
+#### Setting up for the first time
+
+1 - Navigate to the debug option on VS Code (item 1 in the image below);
+2 - Create a debug config using the settings button (item 2 in the image below);
+3 - Create a config like the one on item 4 in the image below using the below sample.
+
+```json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "attach",
+      "name": "Debug SIMS Api"
+    }
+  ]
+}
+```
+
+![image](https://user-images.githubusercontent.com/61259237/163240410-8525e357-414f-4d42-92eb-2d416119ee8a.png)
+
+
 ### Coding typescript
 
 ### Sample class example
