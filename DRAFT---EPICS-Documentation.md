@@ -1,4 +1,4 @@
-# Welcome to the Theme Documentation
+# Welcome to SIMS Documentation
 This is where we store documentation relating the themes in ZenHub
 
 ## 1.0-Manage Student Account
