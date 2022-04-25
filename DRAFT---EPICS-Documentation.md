@@ -1,5 +1,5 @@
 # Welcome to SIMS Documentation
-This is where we store documentation relating the themes in ZenHub
+This is where we store documentation relating to the epics in ZenHub.
 
 ## 1.0-Manage Student Account
 
