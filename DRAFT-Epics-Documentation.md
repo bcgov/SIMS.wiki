@@ -7,7 +7,8 @@ This is where we store documentation relating to the epics in ZenHub.
 
 ## 2.0-Manage Student Financial Aid Application
 
-![image](https://user-images.githubusercontent.com/104033877/164793776-962e8014-73bc-4dd9-954b-8533a03f0bc9.png)
+![image](https://user-images.githubusercontent.com/104033877/165125154-6272ac92-50a7-4792-838a-1434650e7e7c.png)
+
 
 ## Institution Account
 
