@@ -12,7 +12,7 @@ This is where we store documentation relating to the epics in ZenHub.
 
 ## 3.0-Manage Post-Secondary Institution Account
 
-![image](https://user-images.githubusercontent.com/104033877/165185483-fdf2de95-1861-43e0-b437-54961e7e19b1.png)
+![image](https://user-images.githubusercontent.com/104033877/165401601-be5bac5e-4ed3-49b6-931a-7ecdbd807539.png)
 
 ## 4.0-Manage Ministry Actions
 
