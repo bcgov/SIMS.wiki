@@ -27,7 +27,7 @@ This is where we store documentation relating to the epics in ZenHub.
 4.4 Manage Financial Records
 This EPIC covers user stories for:
 
-1.	Generate disbursement report (user story #298)
+**Generate disbursement report** (user story #298)
 
 Overview:
 
@@ -35,7 +35,7 @@ Disbursement report is a monthly report to highlight all students who have recei
 
 Screenshot from SIMS:
 
-2.	Send Provincial Daily Disbursement Information to FIN (user story #139)
+**Send Provincial Daily Disbursement Information to FIN** (user story #139)
 
 Overview:
 
@@ -43,7 +43,7 @@ Every day SFAS receives two sets of daily disbursement files (part time and full
 
 Screenshot from SIMS:
 
-3.	Disbursement forecast report (user story #559)
+**Disbursement forecast report** (user story #559)
 
 Overview:
 
@@ -51,7 +51,7 @@ Disbursement Forecast Report is a report generated based upon a pre-defined date
 
 Screenshot from SIMS:
 
-4.	T4A Implementation (user story #119)
+**T4A Implementation** (user story #119)
 
 Overview:
 
