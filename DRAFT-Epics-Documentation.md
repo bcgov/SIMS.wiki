@@ -18,13 +18,13 @@ This is where we store documentation relating to the epics in ZenHub.
 
 ![image](https://user-images.githubusercontent.com/104033877/165401471-7d7155c0-3d63-47e4-a81f-66737238d3bb.png)
 
-### ## 4.1 Ministry Account
+### 4.1 Ministry Account
 
-### ## 4.2 Manage Student Information
+### 4.2 Manage Student Information
 
-### ## 4.3 Manage Institution Details
+### 4.3 Manage Institution Details
 
-### ## 4.4 Manage Financial Records
+### 4.4 Manage Financial Records
 This EPIC covers user stories for:
 
 **Generate disbursement report** (user story #298)
