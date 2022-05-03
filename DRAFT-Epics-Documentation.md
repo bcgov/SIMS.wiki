@@ -19,29 +19,42 @@ This is where we store documentation relating to the epics in ZenHub.
 ![image](https://user-images.githubusercontent.com/104033877/165401471-7d7155c0-3d63-47e4-a81f-66737238d3bb.png)
 
 4.1 Ministry Account
+
 4.2 Manage Student Information
+
 4.3 Manage Institution Details
 
 4.4 Manage Financial Records
 This EPIC covers user stories for:
 
 1.	Generate disbursement report (user story #298)
+
 Overview:
+
 Disbursement report is a monthly report to highlight all students who have received a disbursement amount for one or more BC grants in the last month. The report provides a breakdown of the disbursement amount by student, grant type and date.
+
 Screenshot from SIMS:
 
 2.	Send Provincial Daily Disbursement Information to FIN (user story #139)
+
 Overview:
+
 Every day SFAS receives two sets of daily disbursement files (part time and full time)/negotiated grant amount. This disbursement/negotiated grant amount information is sent to the financial system (FIN) via an automated email generation from SFAS.
+
 Screenshot from SIMS:
 
 3.	Disbursement forecast report (user story #559)
+
 Overview:
+
 Disbursement Forecast Report is a report generated based upon a pre-defined date range to highlight total forecasted disbursement amount to be disbursed every day in the selected date range. The forecasted disbursement amount per day/grants can be for one or more students.
+
 Screenshot from SIMS:
 
 4.	T4A Implementation (user story #119)
+
 Overview:
+
 Screenshot from SIMS:
 
 
