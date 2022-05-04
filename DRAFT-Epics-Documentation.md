@@ -31,7 +31,7 @@ This EPIC covers user stories for:
 
 _Overview_:
 
-Disbursement report is a monthly report to highlight all students who have received a disbursement amount for one or more BC grants in the last month. The report provides a breakdown of the disbursement amount by student, grant type and date.
+Disbursement report is a monthly report to highlight all students who have received a disbursement amount for one or more BC grants in the last month. The report provides a breakdown of the disbursement amount by student, BC grant type and date.
 
 _Screenshot from SIMS:_
 
@@ -47,7 +47,7 @@ _Screenshot from SIMS:_
 
 _Overview_:
 
-Disbursement Forecast Report is a report generated based upon a pre-defined date range to highlight total forecasted disbursement amount to be disbursed every day in the selected date range. The forecasted disbursement amount per day/grants can be for one or more students.
+Disbursement Forecast Report is a report generated based upon a pre-defined date range to highlight total forecasted disbursement amount (Federal and Provincial/BC) to be disbursed every day in the selected date range. The forecasted disbursement amount per day/grants can be for one or more students.
 
 _Screenshot from SIMS:_
 
