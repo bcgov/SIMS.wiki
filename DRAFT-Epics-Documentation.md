@@ -47,7 +47,8 @@ _Screenshot from SIMS:_
 
 _Overview_:
 
-Disbursement Forecast Report is a report generated based upon a pre-defined date range to highlight total forecasted disbursement amount (Federal and Provincial/BC) to be disbursed every day in the selected date range. The forecasted disbursement amount per day/grants can be for one or more students.
+Disbursement Forecast Report is a report generated based upon a pre-defined date range to highlight total forecasted disbursement amount (Federal and Provincial/BC) to be disbursed every day in the selected date range. The report provides a breakdown of the forecasted disbursement amount by grant type 
+ per day for one or more student(s).
 
 _Screenshot from SIMS:_
 
