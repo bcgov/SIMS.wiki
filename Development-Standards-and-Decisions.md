@@ -136,7 +136,7 @@ export enum NoteType {
   /**
    * Note type System.
    */
-  System = "System Actions",
+  System = "System actions",
   /**
    * Note type Program.
    */
