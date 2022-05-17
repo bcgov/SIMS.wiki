@@ -281,6 +281,7 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
     - Move models to types folder?
 - DTOs Input/Output naming conventions
 - Follow the typescript standards to eventually remove noImplicitAny, noImplicitThis and useUnknownInCatchVariables from tsconfig.json.
+- Formio neeeds to use proper mode editmode or createmode instead of ClientType
 
 ## Using BPMNs and DMNs
 * Download Camnuda modeler
