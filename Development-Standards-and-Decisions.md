@@ -275,6 +275,10 @@ This could be done by connecting to the API container and executing the Typeorm 
 ### Responsiveness
 Right now we are not targeting and testing the solutions (Student, Ministry, etc.) to be responsive at mobile level but we are committed to use as much as possible the out-of-box features available in the UI frameworks currently used. That means that we are not putting efforts towards mobile enablement other than what we are getting out-of-box by just using the modern UI frameworks.
 
+### Components Guide Samples
+
+![image](https://user-images.githubusercontent.com/61259237/172930884-76b6776f-2a8b-4cbe-8a44-53198ea6dcfd.png)
+
 ### DEV Sync up Meeting Topics
 - Reorganize components folder structure
     - Suggest a new structure
