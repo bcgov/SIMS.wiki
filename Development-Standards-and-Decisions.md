@@ -277,6 +277,8 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 
 ### Components Guide Samples
 
+![image](https://user-images.githubusercontent.com/61259237/172932089-42979c44-713b-46c5-b6b5-60a0a2209bd0.png)
+
 ![image](https://user-images.githubusercontent.com/61259237/172931129-5fb62f93-8bbf-4793-bc8b-d6848891bd67.png)
 
 ### DEV Sync up Meeting Topics
