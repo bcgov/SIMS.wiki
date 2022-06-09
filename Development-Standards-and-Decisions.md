@@ -279,7 +279,7 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 
 ![image](https://user-images.githubusercontent.com/61259237/172933453-1a2a1f60-ba6b-472d-a6ee-96273db93fa1.png)
 
-![image](https://user-images.githubusercontent.com/61259237/172931129-5fb62f93-8bbf-4793-bc8b-d6848891bd67.png)
+![image](https://user-images.githubusercontent.com/61259237/172933606-4abddca4-d5e1-45d0-8341-9e7b49afd664.png)
 
 ![image](https://user-images.githubusercontent.com/61259237/172932089-42979c44-713b-46c5-b6b5-60a0a2209bd0.png)
 
