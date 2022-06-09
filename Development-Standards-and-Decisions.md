@@ -277,7 +277,7 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 
 ### Components Guide Samples
 
-![image](https://user-images.githubusercontent.com/61259237/172930884-76b6776f-2a8b-4cbe-8a44-53198ea6dcfd.png)
+![image](https://user-images.githubusercontent.com/61259237/172931129-5fb62f93-8bbf-4793-bc8b-d6848891bd67.png)
 
 ### DEV Sync up Meeting Topics
 - Reorganize components folder structure
