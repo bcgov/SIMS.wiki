@@ -5,6 +5,37 @@ This is where we store documentation relating to the epics in ZenHub.
 
 ![image](https://user-images.githubusercontent.com/104033877/164792606-dae0751d-1922-4e0e-8c9c-0936e54c18ba.png)
 
+### 1.1 Create / Update Student Account
+**Login on/off Client Portal**
+A client logs in or off for the first time and sets up an account through the use of BCSC
+BCSC alternate solution
+
+_Process Description_
+This feature includes the capability for a student to log in and log off of their personalized student account
+
+**Provide Account Information**
+A client adds required, contact information to their account after an initial log in.
+Application profile data to be presented in different stages
+
+_Process Description_
+
+
+**Update Account Information**
+Some summary
+
+_Process Description_
+A client updates contact and/or personal information in their account after logging in.
+
+**Home Page**
+Some summary
+
+_Process Description_
+Have a landing page with basic navigation
+
+
+### 1.2 Ministry Account
+
+
 ## 2.0-Manage Student Financial Aid Application
 
 ![image](https://user-images.githubusercontent.com/104033877/165125154-6272ac92-50a7-4792-838a-1434650e7e7c.png)
