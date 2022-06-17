@@ -7,7 +7,7 @@ Draft for Application As-Built
 
 StudentAid BC (SABC) helps eligible students with the cost of their post-secondary education through loans, grants, scholarships, and other programs. For this, SABC has employed two applications i.e. Student Financial Assistance System (SFAS) and Student Aid Internet Loan (SAIL) that are used to administer the end to end lifecycle of full time and part time student loan/grant applications, respectively.
 
-Student Information Management System (SIMS) will replace the existing, ancient, SFAS and SAIL to provide an integrated and modern way of administering both full time and part time student applications, efficiently
+Student Information Management System (SIMS) will replace the existing, SFAS and SAIL to provide an integrated and modern way of administering both full time and part time student applications, efficiently
 
 
 ## Purpose
