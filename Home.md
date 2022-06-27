@@ -14,13 +14,3 @@ Student Information Management System (SIMS) will replace the existing, SFAS and
 
 The overall purpose of this document is to provide an overview of the SIMS application features and functions, as built. It identifies the specific components of the solution and their relationships. This document will not define the inner workings of the system – it will not specify how the system functions are implemented.
 
-## Scope
-
-•	Enable a new student and institution account structure
-•	Enable a digital, integrated FT/PT application
-•	Enable FT/PT assessment and reassessment processes
-•	Enable notification of assessment and disbursement of funds for FT/PT
-•	Introduce new Program and Study Period Offering record structure 
-•	Enable Ministry User ability to support student and institution user self service
-•	Minimize changes to system integrations
-
