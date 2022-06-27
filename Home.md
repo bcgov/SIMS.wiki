@@ -1,4 +1,4 @@
-# DRAFT PAGE - Welcome to the StudentAid BC app wiki!
+# DRAFT PAGE - Welcome to the StudentAid BC wiki!
 The team uses this space to help share learnings as we create a brand new experience for students and designated institutions.  
 
 Draft for Application As-Built
