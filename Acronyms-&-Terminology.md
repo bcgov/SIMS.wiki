@@ -12,6 +12,7 @@
 | BRRK | **Business Rules and Requirements Kit** | Used to document and translate application business rules into application functions that can be tested and deemed either true or false against the requirements. For SIMS, it is the totality of user stories. |
 | CABRO | **Crown Agencies and Board Resourcing Office** | Education Planner term, owned by Ben Ferrel&#39;s team. These do not factor into the SIMS project, but the term may be heard in relation to MOD as a whole. |
 | CASFA | **Canadian Association of Student Financial Aid Administrators** | The national version of ASAP (Association of Student Award Personnel). |
+| CIP | **Classification of Instructional Programs** | The Classification of Instructional Programs (CIP) is used for classifying instructional programs according to field of study (e.g. 01.0102 which means Agribusiness/agricultural business operations). This standard is set by the federal government of Canada. |
 | CMEC | **Council of Ministers of Education, Canada** | We&#39;re a part of this federal council as an entity concerned with post-secondary education. Chaired by our Minister, Melanie Mark. All 13 provinces and territories are members. [https://www.cmec.ca/11/About\_Us.html](https://www.cmec.ca/11/About_Us.html) |
 | COE | **Confirmation of Enrolment** | When a student submits their financial application, the institution needs to check the student is still enrolled in the program and school. This step is known as Confirmation of Enrolment. |
 | CoE | **Certificate of Eligibility** | CoE - the disbursement. |
