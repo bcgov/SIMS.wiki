@@ -184,7 +184,7 @@ export class Note extends RecordDataModel {
 ```
 ### Controller
 
-The dynamic router can conflict with its similar pattern static router, for eg: @Get("programs") can conflict with @Get(":id"), so when creating a dynamic router controller, make sure the similar pattern static controller is at the top and dynamic controller are at the end.
+The dynamic router can conflict with its similar pattern static router, for eg: @Get("programs") can conflict with @Get(":id"), so when creating a dynamic router controller, make sure the similar pattern static controller is at the top and dynamic controller are at the bottom.
 
 ref: https://stackoverflow.com/questions/58707933/node-js-express-route-conflict-issue ,
 https://poopcode.com/how-to-resolve-parameterized-route-conficts-in-express-js/
