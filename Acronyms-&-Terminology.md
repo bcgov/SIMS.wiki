@@ -35,20 +35,20 @@
 
 # Awards
 
-| **Acronym** | **Term** | **Description** |
-| --- | --- | --- |
-| Canada Loan = CSLF | **Full time** | Canada Student Loan for FT studies 
-| Canada Grant = CSGP | **Full time** | Canada student grant for student with permanent disability 
-| Canada Grant = CSGD | **Full time** | Canada student grant for students with dependents 
-| Canada Grant = CSGF | **Full time** | Canada student grant for FT studies 
-| Canada Grant = CSGT | **Full time** | Canada student grant for FT top-up
-| BC Loan = BCSL | **Full time** | BC student loan
-| BC Grant = BCAG | **Full time** | BC access grant 
-| BC Grant = BGPD| **Full time** | BC permanent Disability grant 
-| BC Grant = SBSD | **Full time** | BC supplemental bursary with disabilities  
-| Canada Grant = CSGP | **Part time** | Canada student grant for student with permanent disability 
-| Canada Grant = CSPT | **Part time** | Canada student grant for PT studies
-| Canada Grant = CSGD | **Part time** | Canada student grant for students with dependents 
-| Canada Loan = CSLP | **Part time** | Canada Student Loan for PT Studies 
-| BC Grant = BCAG | **Part time** | BC access grant 
-| BC Grant = SBSD | **Part time** | BC supplemental bursary with disabilities  
+| **Type** | **Acronym** | **Term** | **Description** |
+| --- | --- | --- | --- |
+| Canada Loan | CSLF | **Full time** | Canada Student Loan for FT studies 
+| Canada Grant | CSGP | **Full time** | Canada student grant for student with permanent disability 
+| Canada Grant | CSGD | **Full time** | Canada student grant for students with dependents 
+| Canada Grant | CSGF | **Full time** | Canada student grant for FT studies 
+| Canada Grant | CSGT | **Full time** | Canada student grant for FT top-up
+| BC Loan | BCSL | **Full time** | BC student loan
+| BC Grant | BCAG | **Full time** | BC access grant 
+| BC Grant | BGPD| **Full time** | BC permanent Disability grant 
+| BC Grant | SBSD | **Full time** | BC supplemental bursary with disabilities  
+| Canada Grant | CSGP | **Part time** | Canada student grant for student with permanent disability 
+| Canada Grant | CSPT | **Part time** | Canada student grant for PT studies
+| Canada Grant | CSGD | **Part time** | Canada student grant for students with dependents 
+| Canada Loan | CSLP | **Part time** | Canada Student Loan for PT Studies 
+| BC Grant | BCAG | **Part time** | BC access grant 
+| BC Grant | SBSD | **Part time** | BC supplemental bursary with disabilities  
