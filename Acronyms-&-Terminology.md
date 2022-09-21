@@ -34,21 +34,25 @@
 | PIA  | **Privacy Impact Assessments** | A privacy impact assessment (PIA) is a step-by-step review process to make sure government projects protect the personal information we collect or use in our project. The team work with privacy experts (usually within the Ministry) to identify, evaluate and manage privacy risks. 
 
 # Awards
-
-| **Type** | **Acronym** | **Term** | **Description** |
+## Full Time
+| **Acronym** | **Type** | **Description** |
 | --- | --- | --- | --- |
-| Canada Loan | CSLF | **Full time** | Canada Student Loan for FT studies 
-| Canada Grant | CSGP | **Full time** | Canada student grant for student with permanent disability 
-| Canada Grant | CSGD | **Full time** | Canada student grant for students with dependents 
-| Canada Grant | CSGF | **Full time** | Canada student grant for FT studies 
-| Canada Grant | CSGT | **Full time** | Canada student grant for FT top-up
-| BC Loan | BCSL | **Full time** | BC student loan
-| BC Grant | BCAG | **Full time** | BC access grant 
-| BC Grant | BGPD| **Full time** | BC permanent Disability grant 
-| BC Grant | SBSD | **Full time** | BC supplemental bursary with disabilities  
-| Canada Grant | CSGP | **Part time** | Canada student grant for student with permanent disability 
-| Canada Grant | CSPT | **Part time** | Canada student grant for PT studies
-| Canada Grant | CSGD | **Part time** | Canada student grant for students with dependents 
-| Canada Loan | CSLP | **Part time** | Canada Student Loan for PT Studies 
-| BC Grant | BCAG | **Part time** | BC access grant 
-| BC Grant | SBSD | **Part time** | BC supplemental bursary with disabilities  
+| CSLF | Canada Loan | Canada Student Loan for FT studies 
+| CSGP | Canada Grant | Canada student grant for student with permanent disability 
+| CSGD | Canada Grant | Canada student grant for students with dependents 
+| CSGF | Canada Grant | Canada student grant for FT studies 
+| CSGT | Canada Grant | Canada student grant for FT top-up
+| BCSL | BC Loan | BC student loan
+| BCAG | BC Grant | BC access grant 
+| BGPD | BC Grant | BC permanent Disability grant 
+| SBSD | BC Grant | BC supplemental bursary with disabilities 
+
+## Part Time
+| **Acronym** | **Type** | **Description** |
+| --- | --- | --- | --- |
+| CSGP | Canada Grant | Canada student grant for student with permanent disability 
+| CSPT | Canada Grant | Canada student grant for PT studies
+| CSGD | Canada Grant | Canada student grant for students with dependents 
+| CSLP | Canada Loan | Canada Student Loan for PT Studies 
+| BCAG | BC Grant | BC access grant 
+| SBSD | BC Grant | BC supplemental bursary with disabilities  
