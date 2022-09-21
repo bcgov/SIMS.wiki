@@ -61,7 +61,7 @@
 
 The B.C. Government defaults to "Canadian spelling" which is a combination of American and British spelling. Below are guidelines to help determine the spelling or words to support consistent usage. For reference, see the [B.C. Government Content Web Standards](https://www2.gov.bc.ca/gov/content/governments/services-for-government/service-experience-digital-delivery/web-content-development-guides/web-style-guide/writing-guide/grammar-spelling-tone#grammar-and-tone).
 
-**General usage:** only capitalize the word in names or a page title
+**General usage:** only capitalize the word in names or a page title, unless specified below.
 
 | **Word** | **Use instead** | **Notes** |
 | --- | --- | --- |
