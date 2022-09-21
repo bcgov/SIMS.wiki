@@ -37,22 +37,22 @@
 ## Full Time
 | **Acronym** | **Type** | **Description** |
 | --- | --- | --- |
-| CSLF | Canada Loan | Canada Student Loan for Full-Time studies 
-| CSGP | Canada Grant | Canada student grant for student with permanent disability 
-| CSGD | Canada Grant | Canada student grant for students with dependents 
-| CSGF | Canada Grant | Canada student grant for Full-Time studies 
-| CSGT | Canada Grant | Canada student grant for Full-Time top-up
-| BCSL | BC Loan | BC student loan
-| BCAG | BC Grant | BC access grant 
-| BGPD | BC Grant | BC permanent Disability grant 
-| SBSD | BC Grant | BC supplemental bursary with disabilities 
+| CSLF | Canada Loan | Canada Student Loan for Full-time Studies 
+| CSGP | Canada Grant | Canada Student Grant for Student with Permanent Disability 
+| CSGD | Canada Grant | Canada Student Grant for Students with Dependents 
+| CSGF | Canada Grant | Canada Student Grant for Full-time Studies 
+| CSGT | Canada Grant | Canada Student Grant for Full-time Top-up
+| BCSL | BC Loan | B.C. Student Loan
+| BCAG | BC Grant | B.C. Access Grant 
+| BGPD | BC Grant | B.C. Permanent Disability Grant 
+| SBSD | BC Grant | B.C. Supplemental Bursary with Disabilities 
 
 ## Part Time
 | **Acronym** | **Type** | **Description** |
 | --- | --- | --- |
-| CSGP | Canada Grant | Canada student grant for student with permanent disability 
-| CSPT | Canada Grant | Canada student grant for Part-Time studies
-| CSGD | Canada Grant | Canada student grant for students with dependents 
-| CSLP | Canada Loan | Canada Student Loan for Part-Time Studies 
-| BCAG | BC Grant | BC access grant 
-| SBSD | BC Grant | BC supplemental bursary with disabilities  
+| CSGP | Canada Grant | Canada Student Grant for Student with Permanent Disability 
+| CSPT | Canada Grant | Canada Student Grant for Part-time Studies
+| CSGD | Canada Grant | Canada Student Grant for Students with Dependents 
+| CSLP | Canada Loan | Canada Student Loan for Part-time Studies 
+| BCAG | BC Grant | B.C. Access Grant 
+| SBSD | BC Grant | B.C. Supplemental Bursary with Disabilities  
