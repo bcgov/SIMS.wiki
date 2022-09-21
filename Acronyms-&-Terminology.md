@@ -37,11 +37,11 @@
 ## Full Time
 | **Acronym** | **Type** | **Description** |
 | --- | --- | --- |
-| CSLF | Canada Loan | Canada Student Loan for FT studies 
+| CSLF | Canada Loan | Canada Student Loan for Full-Time studies 
 | CSGP | Canada Grant | Canada student grant for student with permanent disability 
 | CSGD | Canada Grant | Canada student grant for students with dependents 
-| CSGF | Canada Grant | Canada student grant for FT studies 
-| CSGT | Canada Grant | Canada student grant for FT top-up
+| CSGF | Canada Grant | Canada student grant for Full-Time studies 
+| CSGT | Canada Grant | Canada student grant for Full-Time top-up
 | BCSL | BC Loan | BC student loan
 | BCAG | BC Grant | BC access grant 
 | BGPD | BC Grant | BC permanent Disability grant 
@@ -51,8 +51,8 @@
 | **Acronym** | **Type** | **Description** |
 | --- | --- | --- |
 | CSGP | Canada Grant | Canada student grant for student with permanent disability 
-| CSPT | Canada Grant | Canada student grant for PT studies
+| CSPT | Canada Grant | Canada student grant for Part-Time studies
 | CSGD | Canada Grant | Canada student grant for students with dependents 
-| CSLP | Canada Loan | Canada Student Loan for PT Studies 
+| CSLP | Canada Loan | Canada Student Loan for Part-Time Studies 
 | BCAG | BC Grant | BC access grant 
 | SBSD | BC Grant | BC supplemental bursary with disabilities  
