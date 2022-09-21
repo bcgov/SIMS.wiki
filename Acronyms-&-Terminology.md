@@ -36,7 +36,7 @@
 # Awards
 ## Full Time
 | **Acronym** | **Type** | **Description** |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | CSLF | Canada Loan | Canada Student Loan for FT studies 
 | CSGP | Canada Grant | Canada student grant for student with permanent disability 
 | CSGD | Canada Grant | Canada student grant for students with dependents 
@@ -49,7 +49,7 @@
 
 ## Part Time
 | **Acronym** | **Type** | **Description** |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | CSGP | Canada Grant | Canada student grant for student with permanent disability 
 | CSPT | Canada Grant | Canada student grant for PT studies
 | CSGD | Canada Grant | Canada student grant for students with dependents 
