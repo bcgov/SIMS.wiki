@@ -35,4 +35,6 @@
 
 # AWARDS Acronyms &amp; Descriptions
 
+| **Acronym** | **Term** | **Description** |
+| --- | --- | --- |
 | PIA  | **Privacy Impact Assessments** | A privacy impact assessment (PIA) is a step-by-step review process to make sure government projects protect the personal information we collect or use in our project. The team work with privacy experts (usually within the Ministry) to identify, evaluate and manage privacy risks. 
