@@ -64,6 +64,6 @@ The B.C. Government defaults to "Canadian spelling" which is a combination of Am
 | **Word** | **Use instead** | **Notes** |
 | --- | --- | --- |
 | Enrollment | Enrolment | Use British spelling
-| Part time | Part-time | Use with a dash
-| Full time | Full-time | Use with a dash
+| Part time | Part-time | Use with a dash, only capitalize in names or a page title 
+| Full time | Full-time | Use with a dash, only capitalize in names or a page title
 | School | Institutions | 
