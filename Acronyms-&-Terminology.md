@@ -33,8 +33,8 @@
 | PD  | **Permanent disability** | A student can apply for a PD status and apply for specific grants. A PD status is usually given through another party and then passed over to StudentAid BC.
 | PIA  | **Privacy Impact Assessments** | A privacy impact assessment (PIA) is a step-by-step review process to make sure government projects protect the personal information we collect or use in our project. The team work with privacy experts (usually within the Ministry) to identify, evaluate and manage privacy risks. 
 
-# AWARDS Acronyms &amp; Descriptions
+# AWARDS: Acronyms &amp; Descriptions
 
 | **Acronym** | **Term** | **Description** |
 | --- | --- | --- |
-| PIA  | **Privacy Impact Assessments** | A privacy impact assessment (PIA) is a step-by-step review process to make sure government projects protect the personal information we collect or use in our project. The team work with privacy experts (usually within the Ministry) to identify, evaluate and manage privacy risks. 
+| Canada Loan = CSLF | **Full time** | Canada Student Loan for FT Studies 
