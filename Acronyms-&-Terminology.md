@@ -57,7 +57,7 @@
 | BCAG | BC Grant | B.C. Access Grant 
 | SBSD | BC Grant | B.C. Supplemental Bursary with Disabilities
 
-# Word Usage
+# Word & Spelling Usage
 
 The B.C. Government defaults to "Canadian spelling" which is a combination of American and British spelling. Below are guidelines to help determine the spelling or words to use to support consistent usage. For reference, see the [B.C. Government Content Web Standards](https://www2.gov.bc.ca/gov/content/governments/services-for-government/service-experience-digital-delivery/web-content-development-guides/web-style-guide/writing-guide/grammar-spelling-tone#grammar-and-tone).
 
