@@ -1,4 +1,4 @@
-# Acronyms &amp; Terminology
+# General
 
 | **Acronym/Term** | **Meaning** | **Context/Notes** |
 | --- | --- | --- |
