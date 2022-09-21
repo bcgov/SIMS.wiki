@@ -50,10 +50,10 @@
 ## Part Time
 | **Acronym** | **Type** | **Description** |
 | --- | --- | --- |
+| CSLP | Canada Loan | Canada Student Loan for Part-time Studies 
 | CSGP | Canada Grant | Canada Student Grant for Student with Permanent Disability 
 | CSPT | Canada Grant | Canada Student Grant for Part-time Studies
 | CSGD | Canada Grant | Canada Student Grant for Students with Dependents 
-| CSLP | Canada Loan | Canada Student Loan for Part-time Studies 
 | BCAG | BC Grant | B.C. Access Grant 
 | SBSD | BC Grant | B.C. Supplemental Bursary with Disabilities
 
