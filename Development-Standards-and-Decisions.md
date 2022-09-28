@@ -2,6 +2,15 @@ This page is intended to define decisions about code, patterns and whatever else
 
 ## Development Environment Setup
 
+### Setup for DevOps
+
+To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/blob/main/docs/howto/devops.md).
+
+* OpenShift
+* Keyclock
+* Docker (local development setup)
+* Make/Test CMD
+
 ### Plugins to be installed
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
