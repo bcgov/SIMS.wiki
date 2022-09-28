@@ -1,5 +1,7 @@
 # General
 
+For B.C. Government or AEST related acronyms, visit the [Acronyms](https://gww.aestintra.gov.bc.ca/resources/new-employees/acronyms) page on the ministry intranet.
+
 | **Acronym/Term** | **Meaning** | **Context/Notes** |
 | --- | --- | --- |
 | AEM | **Adobe Experience Manager** | Software used to create the FT application form.Content management system primarily used by StudentAidBC to build the forms for the current student loan application. |
@@ -33,6 +35,8 @@
 | LOA  | **Level of Assurance** | A number between 1 and 3 that denotes how confident we can be that a person is who they say they are. These levels also apply to the federal Canada Student Loan application process.  **One is the lowest.** It means that they signed up for a basic BCeID using only their email address. Because BCeID doesn&#39;t check the name against a SIN number or date of birth to verify an identity before issuing a BCeID, anyone can create one by entering a false name and email address. For this reason, students are not able to apply for a loan with an LOA of 1.
 | PD  | **Permanent disability** | A student can apply for a PD status and apply for specific grants. A PD status is usually given through another party and then passed over to StudentAid BC.
 | PIA  | **Privacy Impact Assessments** | A privacy impact assessment (PIA) is a step-by-step review process to make sure government projects protect the personal information we collect or use in our project. The team work with privacy experts (usually within the Ministry) to identify, evaluate and manage privacy risks. 
+| SCR  | **Student Compliance and Review** | A business area supporting students and compliance issues.
+| SST  | **Student Support Team** | A business area supporting students.
 
 # Awards
 ## Full Time
