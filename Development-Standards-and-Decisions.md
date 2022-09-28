@@ -234,6 +234,30 @@ export class MySampleClassAPIOutDTO {
 }
 ```
 
+### Controller API Naming Convention
+The naming of controller APIs should be in line with the pattern of tag definition in swagger.
+
+Swagger Tag
+resource-subresource
+
+URN
+resource/subresource/{pathParameter}/{subresource}
+
+E.g
+Swagger Tag
+students-assessment
+
+URN
+/students/assessment/{assessmentId}/noa
+/students/assessment/{assessmentId}/award
+
+
+1. Resources should always be collections and not singletons as seen in the example above.
+2. Resources and subresources should always be in lowercase.
+3. Complex resource or subresource names should be seperated with a hyphen character.
+4. Path parameters should always be camelcase e.g assessmentId.
+
+
 ### Error Handling
 Try to have the exception typed with unknown. More information on [unknown on catch Clause Bindings](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-0.html#unknown-on-catch-clause-bindings)
 
