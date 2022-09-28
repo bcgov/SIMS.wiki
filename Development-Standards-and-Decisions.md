@@ -8,7 +8,7 @@ To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/blob/m
 
 * OpenShift
 * Keyclock
-* Docker (local development setup include node.js & NPM)
+* Docker (local development setup - you will need to include node.js & NPM)
 * Make/Test CMD
 
 ### Plugins to be installed
