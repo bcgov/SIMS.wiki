@@ -252,7 +252,7 @@ URN
 /students/assessment/{assessmentId}/award
 
 
-1. Resources should always be collections and not singletons as seen in the example above.
+1. Resources should always be collections (except abbreviations like aest) and not singletons as seen in the example above.
 2. Resources and subresources should always be in lowercase.
 3. Complex resource or subresource names should be seperated with a hyphen character.
 4. Path parameters should always be camelcase e.g assessmentId.
