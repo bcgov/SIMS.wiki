@@ -55,9 +55,14 @@ Now validate again with `git config --get core.autocrlf` to ensure your command 
   "version": "0.2.0",
   "configurations": [
     {
-      "type": "node",
+      "name": "Attach Nest JS",
       "request": "attach",
-      "name": "Debug SIMS Api"
+      "sourceMapPathOverrides": {
+        "webpack:///./~/*": "${workspaceFolder}/sources/packages/backend/node_modules/*",
+        "webpack://?:*/*": "${workspaceFolder}/sources/packages/backend/*"
+      },
+      "type": "node",
+      "sourceMaps": true
     }
   ]
 }
