@@ -51,6 +51,7 @@ For B.C. Government or AEST related acronyms, visit the [Acronyms](https://gww.a
 | BCAG | BC Grant | B.C. Access Grant 
 | BGPD | BC Grant | B.C. Permanent Disability Grant 
 | SBSD | BC Grant | B.C. Supplemental Bursary with Disabilities 
+| BCSG | BC Grant | B.C. Student Grants (This is a rolled up code which equals the sum of the other BC Grants)
 
 ## Part Time
 | **Acronym** | **Type** | **Description** |
@@ -61,6 +62,7 @@ For B.C. Government or AEST related acronyms, visit the [Acronyms](https://gww.a
 | CSGD | Canada Grant | Canada Student Grant for Students with Dependents 
 | BCAG | BC Grant | B.C. Access Grant 
 | SBSD | BC Grant | B.C. Supplemental Bursary with Disabilities
+| BCSG | BC Grant | B.C. Student Grants (This is a rolled up code which equals the sum of the other BC Grants)
 
 # Word & Spelling Usage
 
