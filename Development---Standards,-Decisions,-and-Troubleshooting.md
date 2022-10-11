@@ -374,6 +374,12 @@ curl -u username:password -X GET "https://artifacts.developer.gov.bc.ca/artifact
 docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<REPO_NAME>
 ```
 
+# Troubleshooting
+
+## Patroni
+
+In case of problems with Patroni please refer to this link: https://github.com/bcgov/nr-get-token/wiki/Patroni-Troubleshooting
+
 
 
 
