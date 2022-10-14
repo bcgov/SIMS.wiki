@@ -355,7 +355,7 @@ https://camunda.com/download/modeler/
 
 ![image](https://user-images.githubusercontent.com/61259237/162821292-90646680-170a-46ae-989b-af63a8211c80.png)
 
-## DevOps Info
+## Artifactory Info
 * Artifactory Reference: https://github.com/BCDevOps/developer-experience/blob/master/apps/artifactory/DEVHUB-README.md#docker-images
 * Example pull from artifactory 
 ```
