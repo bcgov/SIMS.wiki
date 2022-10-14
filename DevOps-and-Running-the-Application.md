@@ -53,6 +53,10 @@ N.B: ROOT means repository root directory
 
 10. Run api test on Docker: `make test-api`
 
+## Local Development - Individual Applications
+
+1. To run web `npm run serve` from the web folder
+
 ## OpenShift
 
 OpenShift is cloud-native deployment platform to run all our application stacks. The OpenShift (oc) CLI is required to run any OpenShit operation from local machine or OpenShift web console.
