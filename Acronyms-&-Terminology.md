@@ -70,9 +70,10 @@ The B.C. Government defaults to "Canadian spelling" which is a combination of Am
 
 **General usage:** only capitalize the word in names or a page title, unless specified below.
 
-| **Word** | **Use instead** | **Notes** |
+| **Word in question** | **Word to use instead** | **Notes** |
 | --- | --- | --- |
-| Enrollment | Enrolment | Use British spelling
+| Enrollment | Enrolment | Use British spelling with one "l"
 | Part time | Part-time | Use with a dash
 | Full time | Full-time | Use with a dash
 | School | Institutions | 
+| Dependent | Dependants | Use British spelling with "a"
