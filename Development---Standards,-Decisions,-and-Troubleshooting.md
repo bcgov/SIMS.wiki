@@ -376,6 +376,7 @@ docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<RE
 ## Adding date pickers in Form-IO with Text field component
 
 **Step 1**: Drag and drop the given component into the form
+
 ![image](https://user-images.githubusercontent.com/54600590/196315840-70a8a4b9-586c-408a-b277-890f04017199.png)
 
 **Step 2**: Select calendar picker from the widget options in the display tab
