@@ -76,4 +76,4 @@ The B.C. Government defaults to "Canadian spelling" which is a combination of Am
 | Part time | Part-time | Use with a dash
 | Full time | Full-time | Use with a dash
 | School | Institutions | 
-| Dependent | Dependants | Use British spelling with "a"
+| Dependents | Dependants | Use British spelling with "a"
