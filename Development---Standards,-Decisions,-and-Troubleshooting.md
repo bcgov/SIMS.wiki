@@ -373,6 +373,38 @@ curl -u username:password -X GET "https://artifacts.developer.gov.bc.ca/artifact
 ```
 docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<REPO_NAME>
 ```
+## Adding date pickers in Form-IO with Text field component
+
+**Step 1**: Drag and drop the given component into the form
+![image](https://user-images.githubusercontent.com/54600590/196315840-70a8a4b9-586c-408a-b277-890f04017199.png)
+
+**Step 2**: Select calendar picker from the widget options in the display tab
+![image](https://user-images.githubusercontent.com/54600590/196316016-97110231-99d5-4052-bb87-f14564c5390b.png)
+![image](https://user-images.githubusercontent.com/54600590/196316191-5329c1b7-1a94-47d0-b057-9cb244dcfa62.png)
+
+**Step 3**: Use the following JSON for the widget settings.
+
+```
+{
+  "type": "calendar",
+  "allowInput": true,
+  "clickOpens": true,
+  "enableDate": true,
+  "enableTime": false,
+  "mode": "single",
+  "noCalendar": false,
+  "format": "yyyy-MM-dd",
+  "dateFormat": "yyyy-MM-dd",
+  "useLocaleSettings": false,
+  "hourIncrement": 1,
+  "minuteIncrement": 5,
+  "time_24hr": false,
+  "saveAs": "text",
+  "locale": "en"
+}
+```
+![image](https://user-images.githubusercontent.com/54600590/196316484-81a920ed-b456-4de7-bcc5-3c9ad4fe61fb.png)
+
 
 # Troubleshooting
 
