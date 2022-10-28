@@ -39,7 +39,7 @@ N.B: ROOT means repository root directory
 
 3. To build application: `make local-build`
 
-4. To run all application stack: `make local`
+4. To run all web+api+DB: `make local`
 
 5. To stop all application stack: `make stop`
 
@@ -53,9 +53,27 @@ N.B: ROOT means repository root directory
 
 10. Run api test on Docker: `make test-api`
 
-## Local Development - Individual Applications
+## For Camunda
 
-1. To run web `npm run serve` from the web folder
+1. To make Camunda `make camunda` from sources
+2. run `npm i` from packages/workflows
+3. To deploy workflows `npm run deploy` from packages/workflows folder
+
+## For Web (If not using `make local`)
+
+1. run `npm i` from packages/web folder
+2. To run web `npm run serve` from the packages/web folder
+
+## For Backend (API + Workers + Others) (If not using `make local`)
+
+1. run `npm i` from packages/backend
+2. `npm run start:[dev][debug] [workers][api][other]`
+
+
+
+
+
+
 
 ## OpenShift
 
