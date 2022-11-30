@@ -33,9 +33,9 @@ For B.C. Government or AEST related acronyms, visit the [Acronyms](https://gww.a
 | IPDT  | **Institution and Program Designation Team** | This is the business team focused on working with institutions and the designation process (approvals, review, etc). Led by Philip Frias on the StudentAid BC side. |
 | LOA  | **Level of Assurance** | A number between 1 and 3 that denotes how confident we can be that a person is who they say they are. These levels also apply to the federal Canada Student Loan application process. It means the student signed up for a basic BCeID using only their email address. Because BCeID doesn&#39;t check the name against a SIN number or date of birth to verify an identity before issuing a BCeID, anyone can create one by entering a false name and email address. For this reason, students are not able to apply for a loan with an LOA of 1.
 | NOA | **Notice of Assessment** | A student receives notification of assessment on their account.
-| PD  | **Permanent disability** | A student can apply for a PD status and apply for specific grants. A PD status is usually granted via a third party and then passed to StudentAid BC.
+| PD  | **Permanent Disability** | A student can apply for a PD status and apply for specific grants. A PD status is usually granted via a third party and then passed to StudentAid BC.
 | PIA  | **Privacy Impact Assessments** | A privacy impact assessment (PIA) is a step-by-step review process to make sure government projects protect the personal information we collect or use in our project. The team work with privacy experts (usually within the Ministry) to identify, evaluate and manage privacy risks. 
-| PPD  | **Persistent or prolonged disability** | A student can apply for a PPD status and apply for specific grants. A PPD status is usually granted via a third party and then passed to StudentAid BC.
+| PPD  | **Persistent or Prolonged Disability** | A student can apply for a PPD status and apply for specific grants. A PPD status is usually granted via a third party and then passed to StudentAid BC.
 | SCR  | **Student Compliance and Review** | A business area supporting students and compliance issues.
 | SST  | **Student Support Team** | A business area supporting students.
 
