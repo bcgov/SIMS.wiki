@@ -53,6 +53,8 @@ N.B: ROOT means repository root directory
 
 10. Run api test on Docker: `make test-api`
 
+11. To run local redis: `make local-redis` or `make redis`
+
 ## For Camunda
 
 1. To make Camunda `make camunda` from sources
