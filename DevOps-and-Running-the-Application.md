@@ -53,7 +53,9 @@ N.B: ROOT means repository root directory
 
 10. Run api test on Docker: `make test-api`
 
-11. To run local redis: `make local-redis` or `make redis`
+11. To run local redis: `make local-redis` or `make redis` (local redis is required to run the application)
+
+12. To run queue-consumers in local docker: `make queue-consumers`
 
 ## For Camunda
 
