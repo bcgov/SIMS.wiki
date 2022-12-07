@@ -55,6 +55,8 @@ N.B: ROOT means repository root directory
 
 12. To run queue-consumers in local docker: `make queue-consumers`
 
+13. To run forms in local docker: `make forms`
+
 ## For Camunda
 
 1. To make Camunda `make camunda` from sources
