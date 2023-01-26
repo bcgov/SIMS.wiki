@@ -21,4 +21,19 @@
 
 Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
+### Adding the IDIR identity provider.
 
+![image](https://user-images.githubusercontent.com/61259237/214947937-74f2207f-b449-4150-8137-81e051f5f877.png)
+- Alias: idir
+- Display name: idir
+- First login flow: first broker login
+- Authorization URl: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
+- Token URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
+- Logout URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
+- User Info URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
+- Client Authentication: Client secret sent as post
+- Client ID: provided using the `Common Hosted Single Sign-on` portal.
+- Client Secret: provided using the `Common Hosted Single Sign-on` portal.
+- Validate Signatures: true
+- Use JWKS URL: true
+- JWKS URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
