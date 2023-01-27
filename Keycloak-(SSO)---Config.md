@@ -173,6 +173,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
 ![image](https://user-images.githubusercontent.com/61259237/215000291-015e4552-8c6c-4ca3-907b-54be8fb1cd6c.png)
 
 - Set the below properties
+    - Access Type: public
     - Valid Redirect URIs:
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
         - http://localhost:8080/* (do not add it for PROD)
