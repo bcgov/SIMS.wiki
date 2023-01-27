@@ -86,6 +86,27 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Use JWKS URL: true
     - JWKS URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
 
+#### Configuring mappers
+
+- identity_provider
+    - name: identity_provider
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: identity_provider
+    - User Attribute Name: identity_provider
+- bceid_username
+    - name: bceid_username
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: bceid_username
+    - User Attribute Name: bceid_username
+- bceid_business_guid
+    - name: bceid_business_guid
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: bceid_business_guid
+    - User Attribute Name: bceid_business_guid
+
 ### Adding the BCSC identity provider
 
 - Create a new identity provider as shown below.
