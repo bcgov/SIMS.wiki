@@ -79,20 +79,21 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
 
 - Create a new identity provider as shown below.
 
-![image](https://user-images.githubusercontent.com/61259237/214947937-74f2207f-b449-4150-8137-81e051f5f877.png)
+![image](https://user-images.githubusercontent.com/61259237/214995149-182e71c2-54f0-4a65-bc94-fcb2c6796970.png)
 
 - Set the below properties and leave the others with the default values. **As per team decision DEV/TEST are pointing to TEST**.
-    - Alias: bceidboth
-    - Display name: bceidboth
+    - Alias: bcsc
+    - Display name: bcsc
     - First login flow: first broker login
     - Sync Mode: force
-    - Authorization URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
-    - Token URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
-    - Logout URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
-    - User Info URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
+    - Authorization URL: https://idtest.gov.bc.ca/login/oidc/authorize
+    - Token URL: https://idtest.gov.bc.ca/oauth2/token
+    - User Info URL: https://idtest.gov.bc.ca/oauth2/userinfo
     - Client Authentication: Client secret sent as post
-    - Client ID: provided using the `Common Hosted Single Sign-on` portal ([how to get client/secret](https://github.com/bcgov/SIMS/wiki/Keycloak-(SSO)---Config#where-to-find-credentials-client-idsecret)).
-    - Client Secret: provided using the `Common Hosted Single Sign-on` portal ([how to get client/secret](https://github.com/bcgov/SIMS/wiki/Keycloak-(SSO)---Config#where-to-find-credentials-client-idsecret)).
+    - Client ID: to be checked.
+    - Client Secret: to be checked.
+    - Issuer: https://idtest.gov.bc.ca/oauth2/
+    - Default Scopes: openid profile email address
     - Validate Signatures: true
     - Use JWKS URL: true
-    - JWKS URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
+    - JWKS URL: https://idtest.gov.bc.ca/oauth2/jwk.json
