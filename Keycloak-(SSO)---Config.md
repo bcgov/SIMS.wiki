@@ -232,11 +232,11 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
         - Access Token Lifespan: 3 minutes
 - Disable "Full Scope Allowed" as shown below.
 
-![image](https://user-images.githubusercontent.com/61259237/215005654-9f15f2cd-a7b8-4058-bc0c-5a06d229b835.png)
+![image](https://user-images.githubusercontent.com/61259237/215006082-1052c438-abf2-42d6-bd7a-af913edf91fa.png)
 
 - Configure Client Scopes as shown below.
 
-![image](https://user-images.githubusercontent.com/61259237/215005769-a82e0a9f-2458-42ec-9f3e-8613ce598312.png)
+# Image to be added
 
 #### Institution
 
