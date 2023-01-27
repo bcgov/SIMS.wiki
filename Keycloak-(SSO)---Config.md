@@ -201,7 +201,15 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Property: firstName
             - Token Claim Name: givenNames
             - Claim JSON Type: String
-   
+- sims-api-audience-scope
+    - Settings
+        - Name: sims-api-audience-scope
+        - Protocol: openid-connect
+    - Mappers
+        - sims-api-audience
+            - Name: lastName
+            - Mapper Type: Audience
+            - Included Custom Audience: sims-api
 
 ### Clients
 
