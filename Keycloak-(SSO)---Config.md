@@ -180,5 +180,60 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Web Origins:
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
         - http://localhost:8080/* (do not add it for PROD)
+    - Backchannel Logout Session Required: false
+    - Advanced Settings
+        - Access Token Lifespan: 3 minutes
+
+#### Institution
+
+- Create the client as below.
+
+![image](https://user-images.githubusercontent.com/61259237/215003402-bf905778-6128-4565-a566-ac872ae4ccc5.png)
+
+- Set the below properties
+    - Access Type: public
+    - Valid Redirect URIs:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - http://localhost:8080/* (do not add it for PROD)
+    - Web Origins:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - http://localhost:8080 (do not add it for PROD)
+    - Backchannel Logout Session Required: false
+    - Advanced Settings
+        - Access Token Lifespan: 3 minutes
+
+#### Students
+
+- Create the client as below.
+
+![image](https://user-images.githubusercontent.com/61259237/215003666-8c5102be-48dd-43ae-8756-a59bbe24160d.png)
+
+- Set the below properties
+    - Access Type: public
+    - Valid Redirect URIs:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - http://localhost:8080/* (do not add it for PROD)
+    - Web Origins:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - http://localhost:8080 (do not add it for PROD)
+    - Backchannel Logout Session Required: false
+    - Advanced Settings
+        - Access Token Lifespan: 3 minutes
+
+#### Supporting Users (Parent/Partners)
+
+- Create the client as below.
+
+![image](https://user-images.githubusercontent.com/61259237/215003804-827aeade-6a59-4bda-9ad1-7402fbc5fdff.png)
+
+- Set the below properties
+    - Access Type: public
+    - Valid Redirect URIs:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - http://localhost:8080/* (do not add it for PROD)
+    - Web Origins:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - http://localhost:8080 (do not add it for PROD)
+    - Backchannel Logout Session Required: false
     - Advanced Settings
         - Access Token Lifespan: 3 minutes
