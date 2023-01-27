@@ -273,6 +273,17 @@ By default, if the identity provider does not provide all information to create 
 
 ![image](https://user-images.githubusercontent.com/61259237/215212819-54e92c43-9ef9-4ac5-a5e7-92b77e25bedb.png)
 
+### Groups configurations
+
+The Ministry client is the only one currently using Keycloak groups and roles.
+The groups must be created as below.
+
+![image](https://user-images.githubusercontent.com/61259237/215225197-b23e6040-7d76-4969-9304-d9b94e38fa56.png)
+
+For every group, the specific roles must be configured under the specific client, as shown below.
+
+![image](https://user-images.githubusercontent.com/61259237/215225429-bbd7f903-edf0-48a7-835e-47f50aa53056.png)
+
 ## Institution
 
 - Create the client as below.
