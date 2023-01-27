@@ -129,3 +129,35 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Validate Signatures: true
     - Use JWKS URL: true
     - JWKS URL: https://idtest.gov.bc.ca/oauth2/jwk.json
+
+#### Configuring mappers
+
+- identity_provider
+    - name: identity_provider
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: identity_provider
+    - User Attribute Name: identity_provider
+- birthdate
+    - name: birthdate
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: birthdate
+    - User Attribute Name: birthdate
+- firstName
+    - name: firstName
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: given_names
+    - User Attribute Name: firstName
+- lastName
+    - name: lastName
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: family_name
+    - User Attribute Name: lastName
+- username
+    - name: username
+    - Sync Mode: force,
+    - Mapper Type: Username Template Importer
+    - Template: ${CLAIM.sub}@bcsc
