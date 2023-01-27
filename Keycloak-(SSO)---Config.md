@@ -40,6 +40,6 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 - Use JWKS URL: true
 - JWKS URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
 
-#### Where to find credentials for SiteMinder identity providers on Common Hosted Single Sign-on (CSS).
+#### Where to find credentials (Client ID/Secret) for SiteMinder identity providers on Common Hosted Single Sign-on (CSS).
 
 ![image](https://user-images.githubusercontent.com/61259237/214982374-5b86cc38-305e-46e9-a32f-bd56a9d47c50.png)
