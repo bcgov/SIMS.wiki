@@ -137,9 +137,9 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
 - identity_provider
     - name: identity_provider
     - Sync Mode: force,
-    - Mapper Type: Attribute Importer
+    - Mapper Type: Hardcoded Attribute
     - Claim: identity_provider
-    - User Attribute Name: identity_provider
+    - User Attribute Name: bcsc
 - birthdate
     - name: birthdate
     - Sync Mode: force,
