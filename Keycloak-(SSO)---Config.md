@@ -25,22 +25,24 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 ### Adding the IDIR identity provider (while in the master instance).
 
 - Create a new identity provider as shown below.
+
 ![image](https://user-images.githubusercontent.com/61259237/214947937-74f2207f-b449-4150-8137-81e051f5f877.png)
+
 - Set the below properties and leave the others with the default values.
     - Alias: idir
     - Display name: idir
     - First login flow: first broker login
     - Sync Mode: force
-    - Authorization URl: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
-    - Token URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
-    - Logout URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
-    - User Info URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
+    - Authorization URl: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
+    - Token URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
+    - Logout URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
+    - User Info URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
     - Client Authentication: Client secret sent as post
     - Client ID: provided using the `Common Hosted Single Sign-on` portal (see below).
     - Client Secret: provided using the `Common Hosted Single Sign-on` portal (see below).
     - Validate Signatures: true
     - Use JWKS URL: true
-    - JWKS URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
+    - JWKS URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
 - Once the IDIR identity provider is configured, find the user and associate the `/Realm Administrator` role to it.
 ![image](https://user-images.githubusercontent.com/61259237/214992568-0b105ea6-ac45-48aa-8ce8-16d80be08f3b.png)
 - The remaining configurations can be done using the console link.
