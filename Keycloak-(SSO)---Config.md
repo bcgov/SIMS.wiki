@@ -22,12 +22,11 @@
 
 Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
-### Adding the IDIR identity provider.
+### Adding the IDIR identity provider (while in the master instance).
 
-#### While in the master instance
 - Create a new identity provider as shown below.
 ![image](https://user-images.githubusercontent.com/61259237/214947937-74f2207f-b449-4150-8137-81e051f5f877.png)
-- Set the below properties as leave the others with the default values.
+- Set the below properties and leave the others with the default values.
     - Alias: idir
     - Display name: idir
     - First login flow: first broker login
