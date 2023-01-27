@@ -262,8 +262,6 @@ By default, if the identity provider does not provide all information to create 
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
         - http://localhost:8080/* (do not add it for PROD)
     - Backchannel Logout Session Required: false
-    - Advanced Settings
-        - Access Token Lifespan: 3 minutes
 - Disable "Full Scope Allowed" as shown below.
 
 ![image](https://user-images.githubusercontent.com/61259237/215006082-1052c438-abf2-42d6-bd7a-af913edf91fa.png)
@@ -287,8 +285,6 @@ By default, if the identity provider does not provide all information to create 
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
         - http://localhost:8080 (do not add it for PROD)
     - Backchannel Logout Session Required: false
-    - Advanced Settings
-        - Access Token Lifespan: 3 minutes
 - Configure Client Scopes as shown below.
 
 ![image](https://user-images.githubusercontent.com/61259237/215213695-61ebba8b-7319-49a2-b689-db86b2ddb7c3.png)
@@ -308,8 +304,6 @@ By default, if the identity provider does not provide all information to create 
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
         - http://localhost:8080 (do not add it for PROD)
     - Backchannel Logout Session Required: false
-    - Advanced Settings
-        - Access Token Lifespan: 3 minutes
 - Configure Client Scopes as shown below.
 
 ![image](https://user-images.githubusercontent.com/61259237/215214219-afd29c96-81db-403c-810e-abcb820fe987.png)
@@ -329,5 +323,7 @@ By default, if the identity provider does not provide all information to create 
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
         - http://localhost:8080 (do not add it for PROD)
     - Backchannel Logout Session Required: false
-    - Advanced Settings
-        - Access Token Lifespan: 3 minutes
+- Configure Client Scopes as shown below.
+
+![image](https://user-images.githubusercontent.com/61259237/215215072-ad6b93f5-d931-46a2-b935-42461b7e9ef7.png)
+
