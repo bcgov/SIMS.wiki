@@ -175,8 +175,16 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Name: BCeID Business Guid
             - Mapper Type: User Attribute
             - Token Claim Name: bceid_business_guid
-    
-
+- client-roles
+    - Settings
+        - Name: client-roles
+        - Protocol: openid-connect
+    - Mappers
+        - client-roles
+            - Name: BCeID Business Guid
+            - Mapper Type: User Client Role
+            - Token Claim Name: resource_access.${client_id}.roles
+   
 
 ### Clients
 
