@@ -184,6 +184,23 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Name: BCeID Business Guid
             - Mapper Type: User Client Role
             - Token Claim Name: resource_access.${client_id}.roles
+- identity-provider
+    - Settings
+        - Name: identity-provider
+        - Protocol: openid-connect
+    - Mappers
+        - idpUsername
+            - Name: idpUsername
+            - Mapper Type: User Attribute
+            - User Attribute: idp_user_name
+            - Token Claim Name: idp_user_name
+            - Claim JSON Type: String
+        - Identity Provider
+            - Name: Identity Provider
+            - Mapper Type: User Attribute
+            - User Attribute: identity_provider
+            - Token Claim Name: identity_provider
+            - Claim JSON Type: String
 - default-name-scope
     - Settings
         - Name: default-name-scope
@@ -201,6 +218,17 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Property: firstName
             - Token Claim Name: givenNames
             - Claim JSON Type: String
+- username
+    - Settings
+        - Name: username
+        - Protocol: openid-connect
+    - Mappers
+        - userName
+            - Name: userName
+            - Mapper Type: User Property
+            - Property: username
+            - Token Claim Name: userName
+            - Claim JSON Type: String
 - sims-api-audience-scope
     - Settings
         - Name: sims-api-audience-scope
@@ -210,6 +238,8 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Name: lastName
             - Mapper Type: Audience
             - Included Custom Audience: sims-api
+
+
 
 ## Allowing mononymous names
 
