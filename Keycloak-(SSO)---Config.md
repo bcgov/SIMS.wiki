@@ -13,6 +13,9 @@
 - Wiki: https://github.com/bcgov/sso-keycloak/wiki
 - BCeID - Common Hosted Single Sign-on (CSS): https://bcgov.github.io/sso-requests
 
+## BSCS Integration
+- https://stackoverflow.developer.gov.bc.ca/questions/512/515#515
+
 # Configuring a Keycloak instance
 
 ## Getting access
@@ -124,8 +127,8 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Token URL: https://idtest.gov.bc.ca/oauth2/token
     - User Info URL: https://idtest.gov.bc.ca/oauth2/userinfo
     - Client Authentication: Client secret sent as post
-    - Client ID: to be checked.
-    - Client Secret: to be checked.
+    - Client ID: saved to "DeltaDocs" by "Tang, Jason AEST:EX"
+    - Client Secret: saved to "DeltaDocs" by "Tang, Jason AEST:EX"
     - Issuer: https://idtest.gov.bc.ca/oauth2/
     - Default Scopes: openid profile email address
     - Validate Signatures: true
