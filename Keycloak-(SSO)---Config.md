@@ -9,7 +9,8 @@
     - Console: https://test.loginproxy.gov.bc.ca/auth/admin/aestsims/console/#/realms/aestsims/users
 
 ## SSO Team
-- https://github.com/bcgov/sso-keycloak/wiki
+- Rocketchat: https://chat.developer.gov.bc.ca/channel/sso
+- Wiki: https://github.com/bcgov/sso-keycloak/wiki
 - BCeID - Common Hosted Single Sign-on (CSS): https://github.com/bcgov/sso-keycloak/wiki
 
 # Configuring a Keycloak instance
