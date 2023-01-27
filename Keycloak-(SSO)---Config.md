@@ -49,4 +49,6 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
 ##### Where to find credentials (Client ID/Secret)
 
+Access the BCeID - Common Hosted Single Sign-on (CSS) and look for the below information.
+
 ![image](https://user-images.githubusercontent.com/61259237/214982374-5b86cc38-305e-46e9-a32f-bd56a9d47c50.png)
