@@ -24,12 +24,6 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
 # Identity Providers
 
-## Allowing mononymous names
-
-By default, if the identity provider does not provide all information to create an account, the user will be redirected to a screen to provide the missing information. To allow users with mononymous names (where the first name is not present), we should disable this behavior, as shown below.
-
-![image](https://user-images.githubusercontent.com/61259237/215205612-7f325edd-3fef-4960-9249-03282191b3d9.png)
-
 ## IDIR
 
 **This is the only IDP that must be configured while in the master instance.**
@@ -216,6 +210,12 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Name: lastName
             - Mapper Type: Audience
             - Included Custom Audience: sims-api
+
+## Allowing mononymous names
+
+By default, if the identity provider does not provide all information to create an account, the user will be redirected to a screen to provide the missing information. To allow users with mononymous names (where the first name is not present), we should disable this behavior, as shown below.
+
+![image](https://user-images.githubusercontent.com/61259237/215205612-7f325edd-3fef-4960-9249-03282191b3d9.png)
 
 # Clients
 
