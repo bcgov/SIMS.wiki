@@ -239,8 +239,6 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Mapper Type: Audience
             - Included Custom Audience: sims-api
 
-
-
 ## Allowing mononymous names
 
 By default, if the identity provider does not provide all information to create an account, the user will be redirected to a screen to provide the missing information. To allow users with mononymous names (where the first name is not present), we should disable this behavior, as shown below.
@@ -272,7 +270,7 @@ By default, if the identity provider does not provide all information to create 
 
 - Configure Client Scopes as shown below.
 
-# Image to be added
+![image](https://user-images.githubusercontent.com/61259237/215212819-54e92c43-9ef9-4ac5-a5e7-92b77e25bedb.png)
 
 ## Institution
 
@@ -291,6 +289,9 @@ By default, if the identity provider does not provide all information to create 
     - Backchannel Logout Session Required: false
     - Advanced Settings
         - Access Token Lifespan: 3 minutes
+- Configure Client Scopes as shown below.
+
+![image](https://user-images.githubusercontent.com/61259237/215213695-61ebba8b-7319-49a2-b689-db86b2ddb7c3.png)
 
 ## Students
 
@@ -309,6 +310,9 @@ By default, if the identity provider does not provide all information to create 
     - Backchannel Logout Session Required: false
     - Advanced Settings
         - Access Token Lifespan: 3 minutes
+- Configure Client Scopes as shown below.
+
+![image](https://user-images.githubusercontent.com/61259237/215214219-afd29c96-81db-403c-810e-abcb820fe987.png)
 
 ## Supporting Users (Parent/Partners)
 
