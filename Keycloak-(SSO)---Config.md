@@ -164,6 +164,20 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Mapper Type: Username Template Importer
     - Template: ${CLAIM.sub}@bcsc
 
+### Client Scopes
+
+- business-bceid
+    - Settings
+        - Name: business-bceid
+        - Protocol: openid-connect
+    - Mappers
+        - BCeID Business Guid
+            - Name: BCeID Business Guid
+            - Mapper Type: User Attribute
+            - Token Claim Name: bceid_business_guid
+    
+
+
 ### Clients
 
 #### Ministry (AEST)
