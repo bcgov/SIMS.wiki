@@ -34,8 +34,8 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 - Logout URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
 - User Info URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
 - Client Authentication: Client secret sent as post
-- Client ID: provided using the `Common Hosted Single Sign-on` portal.
-- Client Secret: provided using the `Common Hosted Single Sign-on` portal.
+- Client ID: provided using the `Common Hosted Single Sign-on` portal (see below).
+- Client Secret: provided using the `Common Hosted Single Sign-on` portal (see below).
 - Validate Signatures: true
 - Use JWKS URL: true
 - JWKS URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
