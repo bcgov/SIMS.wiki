@@ -28,6 +28,7 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 - Alias: idir
 - Display name: idir
 - First login flow: first broker login
+- Sync Mode: force
 - Authorization URl: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
 - Token URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
 - Logout URL: https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
