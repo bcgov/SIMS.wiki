@@ -75,7 +75,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
 
 ![image](https://user-images.githubusercontent.com/61259237/214947937-74f2207f-b449-4150-8137-81e051f5f877.png)
 
-- Set the below properties and leave the others with the default values. **As per team decision DEV/TEST are pointing to TEST**.
+- Set the below properties and leave the others with the default values. **As per team decision DEV/TEST is pointing to TEST**.
     - Alias: bceidboth
     - Display name: bceidboth
     - First login flow: first broker login
@@ -118,7 +118,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
 
 ![image](https://user-images.githubusercontent.com/61259237/214995149-182e71c2-54f0-4a65-bc94-fcb2c6796970.png)
 
-- Set the below properties and leave the others with the default values. **As per team decision DEV/TEST are pointing to TEST**.
+- Set the below properties and leave the others with the default values. **DEV/TEST is pointing to TEST**.
     - Alias: bcsc
     - Display name: bcsc
     - First login flow: first broker login
