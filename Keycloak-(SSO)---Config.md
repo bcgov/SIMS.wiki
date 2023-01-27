@@ -22,18 +22,18 @@
 
 Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
-### Adding the IDIR identity provider (while in the master instance).
+### Adding the IDIR identity provider (while in the master instance)
 
 - Create a new identity provider as shown below.
 
 ![image](https://user-images.githubusercontent.com/61259237/214947937-74f2207f-b449-4150-8137-81e051f5f877.png)
 
-- Set the below properties and leave the others with the default values.
+- Set the below properties and leave the others with the default values, **setting [dev/test] accordingly to the environment**.
     - Alias: idir
     - Display name: idir
     - First login flow: first broker login
     - Sync Mode: force
-    - Authorization URl: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
+    - Authorization URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
     - Token URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
     - Logout URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
     - User Info URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
@@ -52,3 +52,25 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 Access the BCeID - Common Hosted Single Sign-on (CSS) and look for the below information.
 
 ![image](https://user-images.githubusercontent.com/61259237/214982374-5b86cc38-305e-46e9-a32f-bd56a9d47c50.png)
+
+### Adding the BCeID (basic/business) identity provider (while in the console instance)
+
+- Create a new identity provider as shown below.
+
+![image](https://user-images.githubusercontent.com/61259237/214947937-74f2207f-b449-4150-8137-81e051f5f877.png)
+
+- Set the below properties and leave the others with the default values. **As per team decision DEV/TEST are pointing to TEST**.
+    - Alias: bceidboth
+    - Display name: bceidboth
+    - First login flow: first broker login
+    - Sync Mode: force
+    - Authorization URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
+    - Token URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
+    - Logout URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
+    - User Info URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
+    - Client Authentication: Client secret sent as post
+    - Client ID: provided using the `Common Hosted Single Sign-on` portal (see below).
+    - Client Secret: provided using the `Common Hosted Single Sign-on` portal (see below).
+    - Validate Signatures: true
+    - Use JWKS URL: true
+    - JWKS URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
