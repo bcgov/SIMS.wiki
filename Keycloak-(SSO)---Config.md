@@ -22,7 +22,9 @@
 
 Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
-### Adding the IDIR identity provider 
+### Identity Providers
+
+#### IDIR
 
 **This is the only IDP that must be configured while in the master instance.**
 
@@ -49,13 +51,13 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 ![image](https://user-images.githubusercontent.com/61259237/214992568-0b105ea6-ac45-48aa-8ce8-16d80be08f3b.png)
 - The remaining configurations can be done using the console link.
 
-##### Where to find credentials (Client ID/Secret)
+###### Where to find credentials (Client ID/Secret)
 
 Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/sso-requests) and look for the below information.
 
 ![image](https://user-images.githubusercontent.com/61259237/214982374-5b86cc38-305e-46e9-a32f-bd56a9d47c50.png)
 
-#### Configuring mappers
+##### Configuring mappers
 
 - identity_provider
     - name: identity_provider
@@ -64,7 +66,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Claim: identity_provider
     - User Attribute Name: identity_provider
 
-### Adding the BCeID (basic/business) identity provider
+#### BCeID (basic/business)
 
 - Create a new identity provider as shown below.
 
@@ -86,7 +88,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Use JWKS URL: true
     - JWKS URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
 
-#### Configuring mappers
+##### Configuring mappers
 
 - identity_provider
     - name: identity_provider
@@ -107,7 +109,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Claim: bceid_business_guid
     - User Attribute Name: bceid_business_guid
 
-### Adding the BCSC identity provider
+#### BCSC
 
 - Create a new identity provider as shown below.
 
@@ -130,7 +132,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Use JWKS URL: true
     - JWKS URL: https://idtest.gov.bc.ca/oauth2/jwk.json
 
-#### Configuring mappers
+##### Configuring mappers
 
 - identity_provider
     - name: identity_provider
