@@ -55,6 +55,15 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
 
 ![image](https://user-images.githubusercontent.com/61259237/214982374-5b86cc38-305e-46e9-a32f-bd56a9d47c50.png)
 
+#### Configuring mappers
+
+- identity_provider
+    - name: identity_provider
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: identity_provider
+    - User Attribute Name: identity_provider
+
 ### Adding the BCeID (basic/business) identity provider
 
 - Create a new identity provider as shown below.
