@@ -163,3 +163,21 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Sync Mode: force,
     - Mapper Type: Username Template Importer
     - Template: ${CLAIM.sub}@bcsc
+
+### Clients
+
+#### Ministry (AEST)
+
+- Create the client as below.
+
+![image](https://user-images.githubusercontent.com/61259237/215000291-015e4552-8c6c-4ca3-907b-54be8fb1cd6c.png)
+
+- Set the below properties
+    - Valid Redirect URIs:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - http://localhost:8080/* (do not add it for PROD)
+    - Web Origins:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - http://localhost:8080/* (do not add it for PROD)
+    - Advanced Settings
+        - Access Token Lifespan: 3 minutes
