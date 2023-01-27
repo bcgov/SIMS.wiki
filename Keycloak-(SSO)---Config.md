@@ -22,7 +22,9 @@
 
 Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
-### Adding the IDIR identity provider (while in the master instance)
+### Adding the IDIR identity provider 
+
+**This is the only IDP that must be configured while in the master instance.**
 
 - Create a new identity provider as shown below.
 
@@ -53,7 +55,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
 
 ![image](https://user-images.githubusercontent.com/61259237/214982374-5b86cc38-305e-46e9-a32f-bd56a9d47c50.png)
 
-### Adding the BCeID (basic/business) identity provider (while in the console instance)
+### Adding the BCeID (basic/business) identity provider
 
 - Create a new identity provider as shown below.
 
@@ -75,7 +77,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Use JWKS URL: true
     - JWKS URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
 
-### Adding the BCSC identity provider (while in the console instance)
+### Adding the BCSC identity provider
 
 - Create a new identity provider as shown below.
 
