@@ -11,7 +11,7 @@
 ## SSO Team
 - Rocketchat: https://chat.developer.gov.bc.ca/channel/sso
 - Wiki: https://github.com/bcgov/sso-keycloak/wiki
-- BCeID - Common Hosted Single Sign-on (CSS): https://github.com/bcgov/sso-keycloak/wiki
+- BCeID - Common Hosted Single Sign-on (CSS): https://bcgov.github.io/sso-requests
 
 # Configuring a Keycloak instance
 
@@ -49,7 +49,7 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
 
 ##### Where to find credentials (Client ID/Secret)
 
-Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://github.com/bcgov/SIMS/wiki/Keycloak-(SSO)---Config#sso-team) and look for the below information.
+Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/sso-requests) and look for the below information.
 
 ![image](https://user-images.githubusercontent.com/61259237/214982374-5b86cc38-305e-46e9-a32f-bd56a9d47c50.png)
 
