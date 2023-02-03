@@ -278,6 +278,11 @@ By default, if the identity provider does not provide all information to create 
 The Ministry client is the only one currently using Keycloak groups and roles.
 The list of groups and roles is kept in the internal Microsoft Teams files `General>Files>Analisys>SIMS Users Profiles and Access Permissions`.
 
+The below mappers must be created to have "groups" presents on the token.
+
+![image](https://user-images.githubusercontent.com/61259237/216729023-5e57f385-bf15-4976-b6c3-699257ae79e0.png)
+![image](https://user-images.githubusercontent.com/61259237/216729104-141491e7-358c-44a4-8b06-7e6ad540c36b.png)
+
 The roles must be created as shown below.
 
 ![image](https://user-images.githubusercontent.com/61259237/215225765-64716e37-4950-4245-9d8d-13e34e8f1a6d.png)
