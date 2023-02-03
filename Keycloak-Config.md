@@ -45,7 +45,7 @@ Reference: https://stackoverflow.developer.gov.bc.ca/questions/939/940
     - Logout URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
     - User Info URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
     - Client Authentication: Client secret sent as post
-    - Client ID: provided using the `Common Hosted Single Sign-on` portal ([how to get client/secret](https://github.com/bcgov/SIMS/wiki/Keycloak-(SSO)---Config#where-to-find-credentials-client-idsecret)).
+    - Client ID: provided using the `Common Hosted Single Sign-on` portal ([how to get client/secret](#where-to-find-credentials-client-idsecret)).
     - Client Secret: provided using the `Common Hosted Single Sign-on` portal ([how to get client/secret](https://github.com/bcgov/SIMS/wiki/Keycloak-(SSO)---Config#where-to-find-credentials-client-idsecret)).
     - Validate Signatures: true
     - Use JWKS URL: true
