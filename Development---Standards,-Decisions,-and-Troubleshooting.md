@@ -12,10 +12,13 @@ To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/blob/m
 * Make/Test CMD
 
 ### Plugins to be installed
+* [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) 
 * [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) (optional but recommended)
+* [JavaScript Debugger (Nightly)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug-nightly)
+* [SQL Formatter](https://marketplace.visualstudio.com/items?itemName=adpyke.vscode-sql-formatter)
 
 ### VS Code settings to use LF for end of line as default
 
