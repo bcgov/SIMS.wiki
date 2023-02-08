@@ -24,37 +24,24 @@ N.B: ROOT means repository root directory
 1. OpenShift namespace
 2. [OpenShift Client (OC CLI)](https://docs.openshift.com/container-platform/4.2/cli_reference/openshift_cli/getting-started-cli.html#cli-installing-cli_cli-developer-commands)
 3. Keycloak realm
-4. [Docker](https://store.docker.com/search?type=edition&offering=community) (For local development only)
-5. Make cmd (For local development only - windows users)
-   6.Test cmd (You can comment out when using as well - windows users)
+4. [Docker](https://store.docker.com/search?type=edition&offering=community) (for local development only)
+5. Make cmd (for local development only - windows users)
+6. Test cmd (you can comment out when using as well - windows users)
 
 ## Local Development
 
-1. Clone Repo to local machine
-   `git clone https://github.com/bcgov/SIMS`
-
-2. Create .env file in repo Root dir, for reference check /config/env-example for env reference. Change directory to `ROOT/sources/` and
-
-3. To build application: `make local-build`
-
+1. Clone repo to the local machine `git clone https://github.com/bcgov/SIMS`
+2. Create a .env file in the repository root dir, for reference check /config/env-example on Microsoft Teams files.
+3. To build the application: `make local-build`
 4. To run all web+api+DB: `make local`
-
 5. To stop all application stack: `make stop`
-
-6. To clean all application including storage: `make local-clean`
-
+6. To clean all applications including storage: `make local-clean`
 7. To run database only: `make postgres`
-
 8. To run api with database: `make local-api`
-
 9. Shell into local api container: `make api`
-
 10. Run api test on Docker: `make test-api`
-
 11. To run local redis: `make local-redis` or `make redis` (local redis is required to run the application)
-
 12. To run queue-consumers in local docker: `make queue-consumers`
-
 13. To run forms in local docker: `make forms`
 
 ## For Camunda
@@ -72,12 +59,6 @@ N.B: ROOT means repository root directory
 
 1. run `npm i` from packages/backend
 2. `npm run start:[dev][debug] [workers][api][other]`
-
-
-
-
-
-
 
 ## OpenShift
 
