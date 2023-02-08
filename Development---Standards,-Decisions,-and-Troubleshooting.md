@@ -304,14 +304,6 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 
 ![image](https://user-images.githubusercontent.com/61259237/172932089-42979c44-713b-46c5-b6b5-60a0a2209bd0.png)
 
-### DEV Sync up Meeting Topics
-- Reorganize components folder structure
-    - Suggest a new structure
-    - Move models to types folder?
-- DTOs Input/Output naming conventions
-- Follow the typescript standards to eventually remove noImplicitAny, noImplicitThis and useUnknownInCatchVariables from tsconfig.json.
-- Formio neeeds to use proper variable from vue editmode or createmode instead of ClientType
-
 ## Using BPMNs and DMNs
 * Download Camnuda modeler
 
@@ -322,14 +314,6 @@ https://camunda.com/download/modeler/
 * Create PR with changed BPMNs and DMNs;
 * Use this Git repo for the latest copy;
 * Do not hardcode environment-specific data. Use Env variables for environment-specific data;
-
-### Deployment
-
-* The Camunda Modeler can be used to deploy the workflow definitions to the DEV env. Other environments should be updated using the CI/CD;
-* Provide a _Deployment Name_ that follows the `SIMS-<TicketNumber>-NiceDescription`, as shown in the image below;
-* If during development multiple deployments were made, try to clean up the not necessary ones and leave only the most meaningful one, probably the last upload.
-
-![image](https://user-images.githubusercontent.com/61259237/162821292-90646680-170a-46ae-989b-af63a8211c80.png)
 
 ## Artifactory Info
 * Artifactory Reference: https://github.com/BCDevOps/developer-experience/blob/master/apps/artifactory/DEVHUB-README.md#docker-images
@@ -349,7 +333,7 @@ curl -u username:password -X GET "https://artifacts.developer.gov.bc.ca/artifact
 ```
 docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<REPO_NAME>
 ```
-## Adding date pickers in Form-IO with Text field component
+## Adding date pickers in Form-IO with a Text field component
 
 **Step 1**: Drag and drop the given component into the form
 
