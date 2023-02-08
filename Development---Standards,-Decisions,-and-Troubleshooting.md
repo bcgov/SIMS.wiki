@@ -46,32 +46,9 @@ Now validate again with `git config --get core.autocrlf` to ensure your command 
 
 ### How to debug the API
 
-#### Setting up for the first time
+The GitHub repository contains the VS Code `launch.json` that will enable the debug option as shown below.
 
-1. Navigate to the debug option on VS Code (item 1 in the image below).
-2. Create a debug config using the settings button (item 2 in the image below).
-3. Create a config like the one on item 3 in the image below using the below sample.
-4. The configuration should be displayed on the option to debug (item 4 in the image below).
-
-```json
-{
-  "version": "0.2.0",
-  "configurations": [
-    {
-      "name": "Attach Nest JS",
-      "request": "attach",
-      "sourceMapPathOverrides": {
-        "webpack:///./~/*": "${workspaceFolder}/sources/packages/backend/node_modules/*",
-        "webpack://?:*/*": "${workspaceFolder}/sources/packages/backend/*"
-      },
-      "type": "node",
-      "sourceMaps": true
-    }
-  ]
-}
-```
-
-![image](https://user-images.githubusercontent.com/61259237/163240410-8525e357-414f-4d42-92eb-2d416119ee8a.png)
+![image](https://user-images.githubusercontent.com/61259237/217410487-8ff887c9-3250-4907-a163-77f146b1ce33.png)
 
 #### Debugging
 
@@ -79,7 +56,6 @@ Now validate again with `git config --get core.autocrlf` to ensure your command 
 2. Navigate to VSCode debug menu and attach the debug to the process.
 
 ![image](https://user-images.githubusercontent.com/61259237/163241192-01f252c6-2037-428e-8423-ac4b12d6917c.png)
-
 
 ### Coding typescript
 
@@ -259,14 +235,13 @@ URN
 /students/assessment/{assessmentId}/noa
 /students/assessment/{assessmentId}/award
 
-
 1. Resources should always be collections (except abbreviations like aest) and not singletons as seen in the example above.
 2. Resources and subresources should always be in lowercase.
-3. Complex resource or subresource names should be seperated with a hyphen character.
-4. Path parameters should always be camelcase e.g assessmentId.
-
+3. Complex resource or subresource names should be separated with a hyphen character.
+4. Path parameters should always be camelcase e.g `assessmentId`.
 
 ### Error Handling
+
 Try to have the exception typed with unknown. More information on [unknown on catch Clause Bindings](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-0.html#unknown-on-catch-clause-bindings)
 
 ```typescript
@@ -285,22 +260,22 @@ try {
 ```
 
 ## Adding client root
-* When calling an API from the vue, to add the client root, call `addClientRoot`
-eg, 
+* When calling an API from the vue, to add the client root, call `addClientRoot`, as shown below.
+
 ![image](https://user-images.githubusercontent.com/77353155/155813359-0152bb1b-b12b-4b86-ab82-1c523f3cb034.png)
 
-here if the client type is `aest`, then the `addClientRoot` will translate the URL as `api/aest/supporting-user/application/${applicationId}`
-
+If the client type is `aest`, then the `addClientRoot` will translate the URL as `api/aest/supporting-user/application/${applicationId}`
 
 ## PR review
 
 ### General
-* PR title must follow the pattern "[web][api][openshift][SIMS #999] Nice Description"
+* PR title must follow the pattern "#<Ticket_number>-Nice Description (#<PR Number>)".
+* Add appropriate labels that also indicate the applications being impacted by the PR, for instance `SIMS Api` or `Queue-Consumers`.
 * Connect the issue using the button "Connect Issue", if not available install the Chrome Extension [ZenHub for GitHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) or similar.
 * If you are the author of the PR avoid resolving the comments, instead reply to them to let the reviewer be aware of your thoughts.
 * If you are a reviewer try to mark the comments as resolved to help the PR author to identify easily what is still missing.
-* Comments and conversation on the PR are good to let everyone be aware of what is happening but a quick call can also save a lot of time.
-* Once a review is raised, a reviewer should do the best effort to try to find a good moment to start in the next 3 business hours. It does not mean to finish it in the 3 hours, just to try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable.
+* Comments and conversations on the PR are good to let everyone be aware of what is happening but a quick call can also save a lot of time.
+* Once a review is raised, a reviewer should do the best effort to try to find a good moment to start in the next 3 business hours. It does not mean finishing it in the 3 hours, just try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable.
 * PRs are about code review (**not people review**)
 * **Squash the commits before merging to keep the main timeline clean.**
 * Delete the branch after the merge is done (after merged **do not reuse the branch**).
@@ -309,11 +284,9 @@ here if the client type is `aest`, then the `addClientRoot` will translate the U
 
 ### Migration Rollback Scripts
 The rollback scripts must be tested prior to PR creation.
-This could be done by connecting to the API container and executing the Typeorm migration commands.
-1. Run the DB and the API using `make local-api`
-2. Connect to API container using `make api`
-3. Execute the Typeorm migration revert command `npx typeorm migration:revert` as many times as needed. The command will revert the last migration, so if there are more than one to be tested the command needed to executed multiple times.
-4. Execute the Typeorm migration command `npx typeorm migration:run`
+1. Navigate to the backend folder.
+2. Execute the `npm run migration:revert` as many times as needed to test all migrations added on the current PR.
+3. Execute the `npm run migration:run` to have all migration applied again.
 
 ### SQL Files
 * Comments must be present for every column.
