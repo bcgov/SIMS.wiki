@@ -25,7 +25,15 @@ N.B: ROOT means repository root directory
 2. [OpenShift Client (OC CLI)](https://docs.openshift.com/container-platform/4.2/cli_reference/openshift_cli/getting-started-cli.html#cli-installing-cli_cli-developer-commands)
 3. Keycloak realm
 4. [Docker](https://store.docker.com/search?type=edition&offering=community) (for local development only)
-5. Make cmd (for local development only - windows users)
+5. Make cmd (for local development only - windows users) 
+  - 5.1 Install Chocolatey first in order to install 'make'. In a PowerShell terminal execute:
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('[https://community.chocolatey.org/install.ps1'))](https://community.chocolatey.org/install.ps1%27)))
+```
+  - 5.2 Install make using the commmand: 
+```
+choco install make
+```
 6. Test cmd (you can comment out when using as well - windows users)
 
 ## Local Development
