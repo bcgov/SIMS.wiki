@@ -1,6 +1,6 @@
 ## What it is?
 
-A complete history of money amounts that the student owned one day alongside what was paid back by the same student.
+A complete history of money amounts that the student owned one day(or still owns) alongside what was paid back by the same student.
 
 ## Which types of records are kept
 
