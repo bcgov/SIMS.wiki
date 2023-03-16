@@ -144,3 +144,7 @@ The below example is completely decoupled from the previous ones above just to g
 | e-Cert Amount          | Disbursement/e-Cert generation |
 
 Please note that prior to the **Overaward deducted** and **e-Cert Amount** columns are finally calculated, the system will also apply any restriction that can potentially affect the final amounts, for instance, any restriction that _stops the BC funding_ or when the student reach some maximum allowed award for his lifetime.
+
+## Reference tickets
+- #1346
+- #1662
