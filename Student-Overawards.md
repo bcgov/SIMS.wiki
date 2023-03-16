@@ -14,7 +14,7 @@ A complete history of money amounts that the student owned one day alongside wha
 
 ## Overawards creation during reassessments
 
-### Assuming the below disbursements for an application **ABC**, assuming that the application **ABC** was never reassessed, and assuming the first disbursement was already sent.
+Assuming the below disbursements for an application **ABC**, assuming that the application **ABC** was never reassessed, and assuming the first disbursement was already sent.
 
 | Application ABC | Loan | $ Amount | e-Cert  |
 | --------------- | ---- | -------: | ------- |
@@ -28,7 +28,7 @@ Total money already received by the student
 - **CSLF**: 5000
 - **BCSL**: 750
 
-### Assuming that the application **ABC** needed to be reassessed, the new values are shown below.
+Assuming that the application **ABC** needed to be reassessed, the new values are shown below.
 
 | Application ABC | Loan | $ Amount | Money already received |
 | --------------- | ---- | -------: | ---------------------: |
@@ -45,7 +45,7 @@ While calculating the new values, the $5000 already paid for the CSLF will be de
 
 ## Overawards deductions during e-Cert generation
 
-### Assuming a student with the below balance history already in place.
+Assuming a student with the below balance history already in place.
 
 | Type                   | $ amount | Loan |                                     |
 | ---------------------- | -------: | ---- | ----------------------------------- |
@@ -59,7 +59,7 @@ Current total balance per loan
 - **CSLF**: $800
 - **BCSL**: $1750
 
-### Assuming the below disbursements for an application **ABC** waiting to be disbursed.
+Assuming the below disbursements for an application **ABC** waiting to be disbursed.
 
 | Application ABC | Loan | $ Amount | e-Cert  |
 | --------------- | ---- | -------: | ------- |
@@ -68,7 +68,7 @@ Current total balance per loan
 | Disbursement 2  | CSLF |     2000 | Pending |
 |                 | BCSL |     1000 | Pending |
 
-### Assuming the below disbursements for an application **ABC** when the **first disbursement** was already sent.
+Assuming the below disbursements for an application **ABC** when the **first disbursement** was already sent.
 
 | Application ABC | Loan | $ Amount | Overaward deducted | e-Cert  | e-Cert Amount |
 | --------------- | ---- | -------: | -----------------: | ------- | ------------: |
@@ -77,7 +77,7 @@ Current total balance per loan
 | Disbursement 2  | CSLF |     2000 |                    | Pending |               |
 |                 | BCSL |     1000 |                    | Pending |               |
 
-### How the student overaward balance is impacted.
+How the student overaward balance is impacted.
 
 | Type                   | $ amount | Loan | Application                          |
 | ---------------------- | -------: | ---- | ------------------------------------ |
@@ -93,7 +93,7 @@ Updated student balance after **first disbursement**.
 - **CSLF**: $0
 - **BCSL**: $750
 
-### Assuming the below disbursements for an application **ABC** when the **second disbursement** was already sent.
+Assuming the below disbursements for an application **ABC** when the **second disbursement** was already sent.
 
 | Application ABC | Loan | $ Amount | Overaward deducted | e-Cert | e-Cert Amount |
 | --------------- | ---- | -------: | -----------------: | ------ | ------------: |
