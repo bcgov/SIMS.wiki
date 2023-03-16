@@ -148,4 +148,4 @@ Please note that prior to the **Overaward deducted** and **e-Cert Amount** colum
 ## Reference tickets
 - [#1346 - Determine and calculate Overawards](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1346)
 - [#1692 - Implement Ministry Overaward Interface](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1692)
-- [#1677- Implement Ministry Overaward Interface](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1677)
+- [#1677 - Implement Ministry Overaward Interface](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1677)
