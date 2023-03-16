@@ -1,6 +1,6 @@
 ## What it is
 
-Complete history of money amounts that the student own(or owned) one day alongside with what was paid back by the same student.
+A complete history of money amounts that the student owned one day alongside what was paid back by the same student.
 
 ## Which types of records are kept
 
@@ -8,11 +8,42 @@ Complete history of money amounts that the student own(or owned) one day alongsi
    - When the student creates his account
    - When the student already has an account and SFAS tells SIMS that there was a change
 2. Manual entries added by the Ministry
-   - Allow to add deductions once the student paid his debt
-   - Allow fix an wrong entered value
-3. Overawards generated during reassessments where the student already received more money then it was entitled to.
+   - Allow adding deductions once the student paid his debt
+   - Allow fixing a wrong entered value
+3. Overawards generated during reassessments where the student already received more money than he was entitled to.
 
-## Sample Deduction Scenario (overawards deductions during e-Cert generation)
+## Overawards creation during reassessments
+
+### Assuming the below disbursements for an application **ABC**, assuming that the application **ABC** was never reassessed, and assuming the first disbursement was already sent.
+
+| Application ABC | Loan | $ Amount | e-Cert  |
+| --------------- | ---- | -------: | ------- |
+| Disbursement 1  | CSLF |     5000 | Sent    |
+|                 | BCSL |      750 | sent    |
+| Disbursement 2  | CSLF |     5000 | Pending |
+|                 | BCSL |      750 | Pending |
+
+Total money already received by the student
+
+- **CSLF**: 5000
+- **BCSL**: 750
+
+### Assuming that the application **ABC** needed to be reassessed, the new values are shown below.
+
+| Application ABC | Loan | $ Amount | Money already received |
+| --------------- | ---- | -------: | ---------------------: |
+| Disbursement 1  | CSLF |     2000 |                   2000 |
+|                 | BCSL |     1000 |                    750 |
+| Disbursement 2  | CSLF |     2000 |                   2000 |
+|                 | BCSL |     1000 |                Pending |
+
+While calculating the new values, the $5000 already paid for the CSLF will be deducted from newly generated disbursements. In the event that the student already received more money than what he is now entitled to receive, the extra money received will generate an entry in the overawards table.
+
+| Type                   | $ amount | Loan |                              |
+| ---------------------- | -------: | ---- | ---------------------------- |
+| Reassessment overaward |     1000 | CSLF | Application ABC reassessment |
+
+## Overawards deductions during e-Cert generation
 
 ### Assuming a student with the below balance history already in place.
 
@@ -28,7 +59,7 @@ Current total balance per loan
 - **CSLF**: $800
 - **BCSL**: $1750
 
-### Assuming the below disbursements for an application **ABC** waiting to b disbursed.
+### Assuming the below disbursements for an application **ABC** waiting to be disbursed.
 
 | Application ABC | Loan | $ Amount | e-Cert  |
 | --------------- | ---- | -------: | ------- |
