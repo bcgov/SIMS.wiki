@@ -11,6 +11,7 @@ A complete history of money amounts that the student owned one day(or still owns
    - Allow adding deductions once the student paid his debt
    - Allow fixing a wrong entered value
 3. Overawards generated during reassessments where the student already received more money than he was entitled to.
+4. Deductions executed when e-Certs are generated and the student has some overaward balance.
 
 ## Overawards creation during reassessments
 
