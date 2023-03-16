@@ -1,4 +1,4 @@
-## What it is?
+## What it is
 
 A complete history of money amounts that the student owned one day alongside what was paid back by the same student.
 
@@ -14,12 +14,14 @@ A complete history of money amounts that the student owned one day alongside wha
 
 ## Overawards creation during reassessments
 
+_Please note that the examples below are considering that CSLF and BCSL can potentially be part of the first and second disbursements even that in the real-world scenario, accordingly to the Ministry policies, they can be part of only the first one or only the second one._
+
 Assuming the below disbursements for an application **ABC**, assuming that the application **ABC** was never reassessed, and assuming the first disbursement was already sent.
 
 | Application ABC | Loan | $ Amount | e-Cert  |
 | --------------- | ---- | -------: | ------- |
 | Disbursement 1  | CSLF |     5000 | Sent    |
-|                 | BCSL |      750 | sent    |
+|                 | BCSL |      750 | Sent    |
 | Disbursement 2  | CSLF |     5000 | Pending |
 |                 | BCSL |      750 | Pending |
 
@@ -44,6 +46,8 @@ While calculating the new values, the $5000 already paid for the CSLF will be de
 | Reassessment overaward |     1000 | CSLF | Application ABC reassessment |
 
 ## Overawards deductions during e-Cert generation
+
+_Please note that the examples below are considering that CSLF and BCSL can potentially be part of the first and second disbursements even that in the real-world scenario, accordingly to the Ministry policies, they can be part of only the first one or only the second one._
 
 Assuming a student with the below balance history already in place.
 
@@ -118,3 +122,25 @@ Updated student balance after **second disbursement**.
 
 - **CSLF**: $0
 - **BCSL**: $0
+
+## How the disbursement records looks like for a reassessments with overawards deductions
+
+The below example is completely decoupled from the previous ones above just to give an idea about how the final award amount can be impacted.
+
+| Application ABC | Loan | $ Amount | Money already received | Overaward deducted | e-Cert | e-Cert Amount |
+| --------------- | ---- | -------: | ---------------------: | -----------------: | ------ | ------------: |
+| Disbursement 1  | CSLF |     2000 |                    750 |               1000 | Sent   |           350 |
+|                 | BCSL |     1000 |                   1000 |                  0 | Sent   |             0 |
+| Disbursement 2  | CSLF |     2000 |                    250 |                  0 | Sent   |          1750 |
+|                 | BCSL |     1000 |                      0 |                  0 | Sent   |          1000 |
+
+### When the amounts and deductions are calculated
+
+| Column name            | Process                        |
+| ---------------------- | ------------------------------ |
+| Amount                 | Assessment calculation         |
+| Money already received | Assessment calculation         |
+| Overaward deducted     | Disbursement/e-Cert generation |
+| e-Cert Amount          | Disbursement/e-Cert generation |
+
+Please note that prior to the **Overaward deducted** and **e-Cert Amount** columns are finally calculated, the system will also apply any restriction that can potentially affect the final amounts, for instance, any restriction that _stops the BC funding_ or when the student reach some maximum allowed award for his lifetime.
