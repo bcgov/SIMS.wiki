@@ -146,5 +146,5 @@ The below example is completely decoupled from the previous ones above just to g
 Please note that prior to the **Overaward deducted** and **e-Cert Amount** columns are finally calculated, the system will also apply any restriction that can potentially affect the final amounts, for instance, any restriction that _stops the BC funding_ or when the student reaches some maximum allowed award for his lifetime.
 
 ## Reference tickets
-- [#1346](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1346)
-- [#1662](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1662)
+- [#1346 - Determine and calculate Overawards](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1346)
+- [#1662 - Implement Ministry Overaward Interface](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/1662)
