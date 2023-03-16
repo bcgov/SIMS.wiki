@@ -35,7 +35,7 @@ Total money already received by the student
 | Disbursement 1  | CSLF |     2000 |                   2000 |
 |                 | BCSL |     1000 |                    750 |
 | Disbursement 2  | CSLF |     2000 |                   2000 |
-|                 | BCSL |     1000 |                Pending |
+|                 | BCSL |     1000 |                      0 |
 
 While calculating the new values, the $5000 already paid for the CSLF will be deducted from newly generated disbursements. In the event that the student already received more money than what he is now entitled to receive, the extra money received will generate an entry in the overawards table.
 
