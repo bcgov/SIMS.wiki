@@ -1,4 +1,4 @@
-## What it is
+## What it is?
 
 A complete history of money amounts that the student owned one day alongside what was paid back by the same student.
 
@@ -102,7 +102,7 @@ Assuming the below disbursements for an application **ABC** when the **second di
 | Disbursement 2  | CSLF |     2000 |                  0 | Sent   |          2000 |
 |                 | BCSL |     1000 |                750 | Sent   |           350 |
 
-### How the student overaward balance is impacted.
+How the student overaward balance is impacted.
 
 | Type                   | $ amount | Loan | Application                           |
 | ---------------------- | -------: | ---- | ------------------------------------- |
