@@ -12,7 +12,7 @@ To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/blob/m
 * Make/Test CMD
 
 ### Plugins to be installed
-* [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
+* [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar)
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) 
