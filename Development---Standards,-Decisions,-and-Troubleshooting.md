@@ -13,6 +13,7 @@ To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/blob/m
 
 ### Plugins to be installed
 * [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar)
+* [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin)
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) 
