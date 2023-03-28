@@ -73,6 +73,7 @@ The B.C. Government defaults to "Canadian spelling" which is a combination of Am
 
 | **Word in question** | **Word to use instead** | **Notes** |
 | --- | --- | --- |
+| Canceled | Cancelled | Use British spelling with two "l's"
 | Dependents | Dependants | Use British spelling with "a"
 | Enrollment | Enrolment | Use British spelling with one "l"
 | Legal signing authority | Legal Signing Authority | Capitalize as it is a noun
