@@ -367,7 +367,59 @@ docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<RE
 ```
 ![image](https://user-images.githubusercontent.com/54600590/196316484-81a920ed-b456-4de7-bcc5-3c9ad4fe61fb.png)
 
+## Code to enhance SFTPIntegrationBase to search file names recursively(Use only when there is a requirement)
 
+```ts
+async getResponseFilesFullPath(
+    remoteDownloadFolder: string,
+    fileRegexSearch: RegExp,
+    recursiveSearch = false,
+  ): Promise<string[]> {
+    let filesToProcess: Client.FileInfo[];
+    const client = await this.getClient();
+    try {
+      if (recursiveSearch) {
+        return await this.getFilePathsRecursively(
+          client,
+          remoteDownloadFolder,
+          fileRegexSearch,
+        );
+      }
+      filesToProcess = await client.list(remoteDownloadFolder, fileRegexSearch);
+    } finally {
+      await SshService.closeQuietly(client);
+    }
+
+    return filesToProcess
+      .map((file) => path.join(remoteDownloadFolder, file.name))
+      .sort();
+  }
+
+  private async getFilePathsRecursively(
+    client: Client,
+    remoteDownloadFolder: string,
+    fileRegexSearch: RegExp,
+  ) {
+    const filePaths: string[] = [];
+    const files = await client.list(remoteDownloadFolder);
+    for (const file of files) {
+      if (file.type === "d") {
+        const subDirectoryFiles = await this.getFilePathsRecursively(
+          client,
+          path.join(remoteDownloadFolder, file.name),
+          fileRegexSearch,
+        );
+        filePaths.push(...subDirectoryFiles);
+      } else {
+        console.log(path.join(remoteDownloadFolder, file.name));
+        filePaths.push(path.join(remoteDownloadFolder, file.name));
+      }
+    }
+    return filePaths.filter((filePath) =>
+      fileRegexSearch.test(filePath.replace(/\\/g, "/")),
+    );
+  }
+```
 # Troubleshooting
 
 ## Patroni
