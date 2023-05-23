@@ -22,14 +22,15 @@ Deploying applications in containerized environments like OpenShift provides fle
    - Ensure you have backups of any critical data or configuration files that might be affected during the rollback.
 
 4. Revert the database migrations:
-   - Identify the database migration scripts associated with the release that needs to be reverted.
-   - Utilize your preferred database management tool to apply the appropriate down migration scripts or revert changes made by the release.
+   - Identify the database migration scripts associated with the release that needs to be reverted, particularly the number of scripts that ran for the release.
+   - Utilize the github action to do the migration revert (TODO, need to be created) to apply the appropriate down migration scripts or revert changes made by the release.
    - Ensure the database schema is consistent with the previous version before proceeding.
 
 5. Revert the application code:
    - Using the OpenShift CLI (oc), identify the deployment associated with the release to be reverted.
-   - Roll back the deployment to the previous version by using the oc rollout undo command or by manually modifying the deployment configuration file.
-   - Monitor the deployment status to ensure the rollback completes successfully.
+   - Login to Openshift
+> > > Select the appropriate namespace for the revert.
+
 
 6. Validate the rollback:
    - Thoroughly test the application to ensure the rollback has resolved the issue or restored the expected behavior.
