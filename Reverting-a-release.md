@@ -31,7 +31,6 @@ Deploying applications in containerized environments like OpenShift provides fle
    - Roll back the deployment to the previous version by using the oc rollout undo command or by manually modifying the deployment configuration file.
    - Monitor the deployment status to ensure the rollback completes successfully.
 
-
 6. Validate the rollback:
    - Thoroughly test the application to ensure the rollback has resolved the issue or restored the expected behavior.
    - Validate data integrity and consistency in the database after applying the down migrations.
