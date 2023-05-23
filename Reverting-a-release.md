@@ -34,15 +34,26 @@ Deploying applications in containerized environments like OpenShift provides fle
 
 5. Revert the database migrations:
    - Identify the database migration scripts associated with the release that needs to be reverted, particularly the number of scripts that ran for the release.
-   - Utilize the github action to do the migration revert (TODO, need to be created) to apply the appropriate down migration scripts or revert changes made by the release.
+   - Utilize the github action revert-db-migraion to do the migration revert (TODO, need to be created) to apply the appropriate down migration scripts or revert changes made by the release.
    - Ensure the database schema is consistent with the previous version before proceeding.
 
-6. Validate the rollback:
+6. Revert the database migrations:
+   - Use the github action - (Deploy to OpenShift/Camunda) to deploy all the application in the openshift environment.
+   - Click on Run workflow and select the values before the workflow run
+     - Branch - Release
+     - Git Ref (e.g. v1.0.0 or v1.0.0-prerelease.1) - The release to be reverted
+     - Environment - Prod / appropriate environment
+     - Deploy Camunda BPMN/DMN from main - Checked
+     - Deploy Form.io forms from main - Checked
+<img width="1294" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/3cc20cc1-75a5-451e-b9e2-692c1084afcf">
+   - Login to Openshift go to the appropriate project and check if the pods are deploying with the required number of pods.
+
+7. Validate the rollback:
    - Thoroughly test the application to ensure the rollback has resolved the issue or restored the expected behavior.
    - Validate data integrity and consistency in the database after applying the down migrations.
    - Involve QA and user acceptance testing (UAT) teams to verify the application's functionality.
 
-7. Post-rollback tasks:
+8. Post-rollback tasks:
    - Communicate the successful rollback to relevant stakeholders.
    - Document the reasons for the rollback, steps taken, and lessons learned for future reference.
    - Update the release plan and consider any necessary changes to prevent similar issues in future deployments.
