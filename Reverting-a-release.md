@@ -30,7 +30,7 @@ Deploying applications in containerized environments like OpenShift provides fle
      - prod-web-sims
      - prod-queue-consumers
      - prod-workers
-<img width="1214" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/1f0058bf-cf87-4a7f-a04a-4ec898f6116a">
+   - <img width="1214" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/1f0058bf-cf87-4a7f-a04a-4ec898f6116a">
 
 5. Revert the database migrations:
    - Identify the database migration scripts associated with the release that needs to be reverted, particularly the number of scripts that ran for the release.
@@ -45,9 +45,10 @@ Deploying applications in containerized environments like OpenShift provides fle
      - Environment - Prod / appropriate environment
      - Deploy Camunda BPMN/DMN from main - Checked
      - Deploy Form.io forms from main - Checked
-<img width="1294" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/3cc20cc1-75a5-451e-b9e2-692c1084afcf">
-
+  - Click the button "Run workflow"
+  - <img width="1294" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/3cc20cc1-75a5-451e-b9e2-692c1084afcf">
   - Login to Openshift go to the appropriate project and check if the pods are deploying with the required number of pods.
+
 
 7. Validate the rollback:
    - Thoroughly test the application to ensure the rollback has resolved the issue or restored the expected behavior.
