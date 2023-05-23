@@ -1,12 +1,11 @@
-## Introduction:
 Deploying applications in containerized environments like OpenShift provides flexibility and scalability, allowing developers to streamline their release processes. However, sometimes it becomes necessary to revert a release due to issues or unexpected behavior. Reverting a release involves rolling back both the application code and any associated database migrations. In this write-up, we will explore the steps involved in reverting a release for an application deployed in OpenShift that includes database migrations.
 
-- Prerequisites:
+## Prerequisites:
 1. Access to the OpenShift cluster.
 2. Familiarity with OpenShift CLI (oc) and database management tools.
 3. Knowledge of the application's release history and associated database migration scripts.
 
- - Procedure:
+## Procedure:
 
 1. Assess the need for reverting:
    - Identify the reason for reverting the release, such as critical bugs, data integrity issues, or performance degradation.
@@ -44,5 +43,5 @@ Deploying applications in containerized environments like OpenShift provides fle
    - Document the reasons for the rollback, steps taken, and lessons learned for future reference.
    - Update the release plan and consider any necessary changes to prevent similar issues in future deployments.
 
-Conclusion:
+## Conclusion:
 Reverting a release in an OpenShift environment, which includes both application code and database migrations, requires a careful and systematic approach. By following the steps outlined in this write-up, you can ensure a smooth rollback process and minimize disruption to your application and its associated data. Regular backups, effective communication, and thorough testing are essential elements to successfully revert a release in OpenShift.
