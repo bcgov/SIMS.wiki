@@ -46,7 +46,8 @@ Deploying applications in containerized environments like OpenShift provides fle
      - Deploy Camunda BPMN/DMN from main - Checked
      - Deploy Form.io forms from main - Checked
 <img width="1294" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/3cc20cc1-75a5-451e-b9e2-692c1084afcf">
-   - Login to Openshift go to the appropriate project and check if the pods are deploying with the required number of pods.
+
+  - Login to Openshift go to the appropriate project and check if the pods are deploying with the required number of pods.
 
 7. Validate the rollback:
    - Thoroughly test the application to ensure the rollback has resolved the issue or restored the expected behavior.
