@@ -25,19 +25,18 @@ Deploying applications in containerized environments like OpenShift provides fle
    - Using the OpenShift CLI (oc), identify the deployment associated with the release to be reverted.
    - Login to Openshift
    - Select the appropriate project to revert
-   - Remove all the pods by right clicking and delete deployment config of all the pods listed below
+   - Stop all the pods below, by clicking and bringing down to zero
      - prod-api-sims
      - prod-web-sims
      - prod-queue-consumers
      - prod-workers
-   - <img width="1214" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/1f0058bf-cf87-4a7f-a04a-4ec898f6116a">
 
 5. Revert the database migrations:
    - Identify the database migration scripts associated with the release that needs to be reverted, particularly the number of scripts that ran for the release.
    - Utilize the github action revert-db-migraion to do the migration revert (TODO, need to be created) to apply the appropriate down migration scripts or revert changes made by the release.
    - Ensure the database schema is consistent with the previous version before proceeding.
 
-6. Revert the database migrations:
+6. Revert the release:
    - Use the github action - (Deploy to OpenShift/Camunda) to deploy all the application in the openshift environment.
    - Click on Run workflow and select the values before the workflow run
      - Branch - Release
