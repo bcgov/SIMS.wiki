@@ -91,6 +91,8 @@ OpenShift is cloud-native deployment platform to run all our application stacks.
 
 - All application secrets and configs are kept in OpenShift Secret and config maps. Theses values are injected to target application through deployment config.
 
+- [BC Government OpenShift DevOps Security Considerations](https://docs.developer.gov.bc.ca/devops-security-considerations/)
+
 ### OpenShift Template files
 
 Under `ROOT/devops/openshift/`, all the OpenShift related template file are stored.
@@ -129,7 +131,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Login and select namespace
 
-- Setup network and security policy [BC Government OpenShift DevOps Security Considerations](https://docs.developer.gov.bc.ca/devops-security-considerations/): `make init-oc`
+- Setup network and security policy [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure): `make init-oc`
 
 - Build Patroni: `make oc-build-patroni`
 
