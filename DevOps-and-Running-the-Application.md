@@ -129,7 +129,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Login and select namespace
 
-- Setup network and security policy: `make init-oc`
+- Setup network and security policy [BC Government OpenShift DevOps Security Considerations](https://docs.developer.gov.bc.ca/devops-security-considerations/): `make init-oc`
 
 - Build Patroni: `make oc-build-patroni`
 
