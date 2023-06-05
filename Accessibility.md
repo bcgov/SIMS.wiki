@@ -1,6 +1,6 @@
 # Accessibility within SIMS
 
-The SIMS project works with GDX (Government Digital Experience Division) accessibility experts to ensure our system and applications are up to accessibility standards. This is an ongoing process as new features are added to SIMS.
+The SIMS project works with GDX (Government Digital Experience Division) accessibility experts to ensure the SIMS system and applications are up to accessibility standards. This is an ongoing process as new features are added to SIMS.
 
 # Accessibility quality assurance
 
