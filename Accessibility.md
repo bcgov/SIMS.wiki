@@ -1,32 +1,26 @@
 # Accessibility within SIMS
 
-The SIMS project works with GDX (Government Digital Experience Division) accessibility experts to ensure the SIMS system and applications are up to accessibility standards. This is an ongoing process as new features are added to SIMS.
+The SIMS project works with GDX (Government Digital Experience Division) accessibility experts to ensure the SIMS system and applications are up to accessibility standards. The sections below outline our accessibility practices within SIMS. 
 
-# Accessibility quality assurance
+# Accessibility QA
 
-The items listed below ensure SIMS accessibility standards are up-to-date as new features are added and the product line grows.
+The items listed below ensure SIMS accessibility standards are up-to-date as new features are added.
 
 ## Technology
 
-Modern development technology and frameworks are used (and should be continue to be used) to ensure new accessibility technologies are included out of the box. Most of the time a custom build for accessibility considerations aren't required.
+Modern development technology and frameworks are used (and should be continue to be used) within SIMS to ensure new accessibility technologies are included during development. Most of the time custom builds for accessibility features aren't required as they are already included OOTB (out of the box).
 
 ## Design
 
-Design system, pattern libraries, and reusable components include accessibility standards as part of the UI design process
-
-* Colour contrast checking
-* Clear headers for content hierarchy (h1, h2, h3)
+The SIMS design system, pattern libraries, and reusable components include accessibility standards as part of the UI design process such as colour contrast checking, ensuring headers are clearly outlined in the design for content hierarchy (h1, h2, h3), etc.
 
 ## Content
 
-Content writing in plain language (grade 6 reading level)
-
-
-## Accessibility scans
-* Accessibility scans completed by an accessibility expert
+Content within the SIMS is written in plain language for a grade 6 reading level, if possible. There may be some words used in SIMS that reach a post-graduate level. To ensure we can keep the language accessible, a tooltip is presented beside the word to help explain its function, purpose, or meaning.
 
 # Accessibility audits
 
-An accessibility scan of our system and applications are reviewed by an accessibility expert from GDX. The findings are added to the reports below.
+An accessibility audit of our system and applications are reviewed by an accessibility expert from GDX. The findings are added to the reports below and solutions are implemented after.
 
 * [March 2022 - Accessibility Audit for Institution Portal](https://bcgov.sharepoint.com/:b:/t/03177/EaxxsbP6c3lGgbyh7feSXJcBrzQvkRgfN6Hjr5eNkvi0XA?e=CTfdok)
+* July 2023 - Accessibility Audit for Student Portal
