@@ -24,3 +24,5 @@ An accessibility audit of our system and applications are reviewed by an accessi
 
 * [Accessibility Audit for Institution Portal (March 2022)](https://bcgov.sharepoint.com/:b:/t/03177/EaxxsbP6c3lGgbyh7feSXJcBrzQvkRgfN6Hjr5eNkvi0XA?e=CTfdok)
 * Accessibility Audit for Student Portal (July 2023)
+
+_If you can't access the audit reports, you'll need to ask for permission from someone on the SIMS team or lynn.nguyen@gov.bc.ca. These documents are stored in the SIMS team channel._
