@@ -17,6 +17,7 @@ N.B: ROOT means repository root directory
       - [Database Backups](#database-backups)
     - [OpenShift Setup](#openshift-setup)
       - [SFTP Setup](#sftp-setup)
+      - [Secrets Setup](#secrets-setup)
       - [FORMS Setup](#forms-setup)
       - [Database Backups New Setup](#database-backups-new-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
@@ -169,6 +170,8 @@ We have created a setup of make helper commands, Now we can perform following st
 - Add the private key for the zone B sftp server in the file `ROOT/devops/openshift/zone-b-private-key.cer`
 
 - Setup Zone B SFTP secrets: `make init-zone-b-sftp-secret`
+
+#### Secrets Setup
 
 - Github action `Env Setup - Deploy SIMS Secrets to Openshift` automatically deploys all the secrets to openshift, this requires a prerequisite of adding the appropriate variables in the Github Secrets -> Environments
 
