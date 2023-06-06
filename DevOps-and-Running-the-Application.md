@@ -17,6 +17,7 @@ N.B: ROOT means repository root directory
       - [Database Backups](#database-backups)
     - [OpenShift Setup](#openshift-setup)
       - [FORMS Setup](#forms-setup)
+      - [Database Backups New Setup](#database-backups-new-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
   - [Troubleshooting](#troubleshooting)
     - [Patroni](#patroni)
@@ -157,28 +158,11 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Setup Zone B SFTP secrets: `make init-zone-b-sftp-secret`
 
-- Build API: `make oc-build-api`
-
-- Build Web app: `make oc-build-web`
-
-- Deploy API: `make oc-deploy-api`
-
-- Deploy Web app: `make oc-deploy-web`
-
-- Create backup config (shared for Postgres and Mongo): `make oc-db-backup-configmap-init`
-
-- Build and deploy Postgress DB backup structure: `make oc-db-backup-init-postgresql`
-
-- Build and deploy Mongo DB backup structure: `make oc-db-backup-init-mongodb`
-
-#### FORMS Setup
+#### FORMIO Setup
 
 ##### New Environment Setup
 
-We have created a setup of make helper commands to setup new formio server setup.
-Now we can perform following steps to setup any namespace.
-
-- Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
+- Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables for formio setup
 
   1. NAMESPACE
   2. HOST_PREFIX
@@ -212,6 +196,22 @@ We currently use 2 workflows
 1. Github action automatically deploying to "dev" once a PR is merged
 
 2. Github action manually triggered to deploy to test based off an image tag provided that was built by #
+
+#### Database Backups New Setup
+
+- Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
+
+  1. NAMESPACE
+  2. BUILD_NAMESPACE
+  3. HOST_PREFIX (optional)
+  4. BUILD_REF (optional, git brach/tag to use for building images)
+  5. BUILD_ID (optional, default is 1)
+
+- Create backup config (shared for Postgres and Mongo): `make oc-db-backup-configmap-init`
+
+- Build and deploy Postgress DB backup structure: `make oc-db-backup-init-postgresql`
+
+- Build and deploy Mongo DB backup structure: `make oc-db-backup-init-mongodb`
 
 ## Troubleshooting
 ### Patroni
