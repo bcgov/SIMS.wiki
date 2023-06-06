@@ -133,11 +133,13 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Setup network and security policy [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure): `make init-oc`
 
-- Build Patroni: `make oc-build-patroni`
-
 - Setup Patroni secrets: `make init-patroni`
 
 - Deploy Patroni: `make oc-deploy-patroni`
+
+## Patroni
+
+In case of problems with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
 
 - Setup API prerequisites (e.g. secrets): `make init-api`
 
