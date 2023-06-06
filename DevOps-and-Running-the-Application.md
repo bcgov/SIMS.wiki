@@ -154,7 +154,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 #### Patroni Setup
 
-- Add to the existing your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
+- Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
 
   1. PVC_SIZE (optional, else the Patroni PVC_SIZE of the each pod will be defaulted to 2Gi)
 
@@ -164,7 +164,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 #### SFTP Setup
 
-- Add to the existing your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
+- Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
 
   1. INIT_ZONE_B_SFTP_SERVER=
   2. INIT_ZONE_B_SFTP_SERVER_PORT=
@@ -177,19 +177,65 @@ We have created a setup of make helper commands, Now we can perform following st
 
 #### Secrets Setup
 
-- Github action `Env Setup - Deploy SIMS Secrets to Openshift` automatically deploys all the secrets to openshift, this requires a prerequisite of adding the appropriate variables in the Github Secrets -> Environments
+- Add the appropriate openshift secrets in the Github Secrets -> Environments, the list of variables to be populated are:
+* * API_PORT
+* * ATBC_APP
+* * ATBC_ENDPOINT
+* * ATBC_LOGIN_ENDPOINT
+* * ATBC_PASSWORD
+* * ATBC_USERNAME
+* * BCEID_WEB_SERVICE_AUTH_USER_NAME
+* * BCEID_WEB_SERVICE_AUTH_USER_PASSWORD
+* * BCEID_WEB_SERVICE_ONLINE_SERVICE_ID
+* * BCEID_WEB_SERVICE_REQUESTER_USER_GUID
+* * BCEID_WEB_SERVICE_WSDL
+* * BYPASS_APPLICATION_SUBMIT_VALIDATIONS
+* * BYPASS_CRA_INCOME_VERIFICATION
+* * CRA_ENVIRONMENT_CODE
+* * CRA_PROGRAM_AREA_CODE
+* * CRA_REQUEST_FOLDER
+* * CRA_RESPONSE_FOLDER
+* * DATABASE_NAME_KEY
+* * ESDC_ENVIRONMENT_CODE
+* * ESDC_REQUEST_FOLDER
+* * ESDC_RESPONSE_FOLDER
+* * FORMS_SA_PASSWORD
+* * FORMS_SA_USER_NAME
+* * FORMS_SECRET_NAME
+* * FORMS_URL
+* * GC_NOTIFY_API_KEY
+* * GC_NOTIFY_TO_ADDRESS
+* * GC_NOTIFY_URL
+* * HOST_PREFIX
+* * INSTITUTION_REQUEST_FOLDER
+* * INSTITUTION_RESPONSE_FOLDER
+* * KEYCLOAK_AUTH_URL
+* * MONGODB_URI
+* * OPENSHIFT_ENV_NAMESPACE
+* * OPENSHIFT_SIMS_CREDS_NAME
+* * QUEUE_PREFIX
+* * SFAS_RECEIVE_FOLDER
+* * SIMS_API_CLIENT_ID
+* * SIMS_API_CLIENT_SECRET
+* * SITE_MINDER_LOGOUT_URL
+* * WEB_PORT
+* * WORKFLOW_SA_PASSWORD
+* * WORKFLOW_SA_USER_NAME
+* * ZEEBE_ADDRESS
+* * ZEEBE_AUTHORIZATION_SERVER_URL
+* * ZEEBE_CLIENT_ID
+* * ZEEBE_CLIENT_SECRET
+- Github action `Env Setup - Deploy SIMS Secrets to Openshift` automatically deploys all the secrets to openshift,
+
 
 
 #### FORMIO Setup
 
 ##### New Environment Setup
 
-- Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables for formio setup
+- Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`.
 
-  1. NAMESPACE
-  2. HOST_PREFIX
-  3. BUILD_TAG
-  4. MONGODB_URI
+  1. MONGODB_URI
 
 - Create Mongo DB: `make oc-deploy-ha-mongo NAMESPACE=${NAMESPACE}`
 
