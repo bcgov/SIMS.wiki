@@ -226,8 +226,10 @@ We have created a setup of make helper commands, Now we can perform following st
    - ZEEBE_CLIENT_ID
    - ZEEBE_CLIENT_SECRET
 
-- Github action `Env Setup - Deploy SIMS Secrets to Openshift` automatically deploys all the secrets to openshift,
-
+- Run Github action `Env Setup - Deploy SIMS Secrets to Openshift` to create all the secrets in openshift. 
+  - <img width="405" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/3954742d-83fb-409a-a273-2d9c65d706ad">
+  - Select the `Environment` to create the secret to.
+  - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
 
 #### FORMIO Setup
