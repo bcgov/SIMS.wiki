@@ -150,10 +150,6 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Deploy Patroni: `make oc-deploy-patroni`
 
-## Patroni
-
-In case of problems with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
-
 - Setup API prerequisites (e.g. secrets): `make init-api`
 
 - Setup Zone B SFTP secrets: `make init-zone-b-sftp-secret`
@@ -213,3 +209,7 @@ We currently use 2 workflows
 1. Github action automatically deploying to "dev" once a PR is merged
 
 2. Github action manually triggered to deploy to test based off an image tag provided that was built by #
+
+## Troubleshooting
+### Patroni
+In case of problems with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
