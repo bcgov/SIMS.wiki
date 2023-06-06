@@ -16,6 +16,7 @@ N.B: ROOT means repository root directory
     - [OpenShift Template files](#openshift-template-files)
       - [Database Backups](#database-backups)
     - [OpenShift Setup](#openshift-setup)
+      - [SFTP Setup](#sftp-setup)
       - [FORMS Setup](#forms-setup)
       - [Database Backups New Setup](#database-backups-new-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
@@ -144,15 +145,28 @@ We have created a setup of make helper commands, Now we can perform following st
   3. HOST_PREFIX (optional)
   4. BUILD_REF (optional, git brach/tag to use for building images)
   5. BUILD_ID (optional, default is 1)
-  6. PVC_SIZE (optional, else the Patroni PVC_SIZE of the each pod will be defaulted to 2Gi)
 
 - Login and select namespace
 
 - Setup network and security policy [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure): `make init-oc`
 
+#### Patroni Setup
+
 - Setup Patroni secrets: `make init-patroni`
 
 - Deploy Patroni: `make oc-deploy-patroni`
+
+#### SFTP Setup
+
+- Add to the existing your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
+
+  1. PVC_SIZE (optional, else the Patroni PVC_SIZE of the each pod will be defaulted to 2Gi)
+  2. INIT_ZONE_B_SFTP_SERVER=
+  3. INIT_ZONE_B_SFTP_SERVER_PORT=
+  4. INIT_ZONE_B_SFTP_USER_NAME=
+  5. INIT_ZONE_B_SFTP_PRIVATE_KEY_PASSPHRASE=
+
+- Add the private key for the zone B sftp server in the file `ROOT/devops/openshift/zone-b-private-key.cer`
 
 - Setup Zone B SFTP secrets: `make init-zone-b-sftp-secret`
 
