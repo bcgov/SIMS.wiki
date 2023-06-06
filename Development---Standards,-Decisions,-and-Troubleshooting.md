@@ -420,14 +420,3 @@ async getResponseFilesFullPath(
     );
   }
 ```
-# Troubleshooting
-
-## Patroni
-
-In case of problems with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
-
-
-
-
-
-
