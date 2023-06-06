@@ -143,6 +143,7 @@ We have created a setup of make helper commands, Now we can perform following st
   3. HOST_PREFIX (optional)
   4. BUILD_REF (optional, git brach/tag to use for building images)
   5. BUILD_ID (optional, default is 1)
+  6. PVC_SIZE (optional, else the Patroni PVC_SIZE of the each pod will be defaulted to 2Gi)
 
 - Login and select namespace
 
