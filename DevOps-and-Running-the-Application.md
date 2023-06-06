@@ -99,25 +99,25 @@ Under `ROOT/devops/openshift/`, all the OpenShift related template files are sto
 - `api-deploy.yml`: Api deployment config template.
 - `db-migrations-job.yml`: DB migrations job template.
 - `docker-build.yml`: Generic builder template.
-- `forms-build`: Formio builder template.
-- `forms-deploy`: Formio deployment config template.
-- `init-secrets`: Init secrets to setup the initial environment setup on Openshift.
-- `networkpolicy`: Security on the network policy on openshift template.
-- `queue-consumers-deploy`: Queue Consumers deployment config template.
+- `forms-build.yml`: Formio builder template.
+- `forms-deploy.yml`: Formio deployment config template.
+- `init-secrets.yml`: Init secrets to setup the initial environment setup on Openshift.
+- `networkpolicy.yml`: Security on the network policy on openshift template.
+- `queue-consumers-deploy.yml`: Queue Consumers deployment config template.
 - `security-init.yml`: Network and security polices template to enable any namespace for application dev.
 - `web-deploy.yml`: Web app deployment config template.
-- `workers-deploy`: Workers deployment config template.
+- `workers-deploy.yml`: Workers deployment config template.
 
 #### Database
 
 Under `ROOT/devops/openshift/database/`, all the database related template files are stored.
 - `createdb-job.yml`: Job template to create separate database in patroni postgres database.
-- `mongo-ha-param`: Parameter file to run  mongo template file mongo-ha.yml.
-- `mongo-ha`: HA Mongo State-full-state deployment config template.
-- `patroni-deploy.yml`: Patroni(Postgres) State-full-state deployment template (Enhanced from BCGov sample (deploy.yml) [https://github.com/bcgov/patroni-postgres-container/blob/master/samples/deploy.yaml]).
+- `mongo-ha-param.yml`: Parameter file to run  mongo template file mongo-ha.yml.
+- `mongo-ha.yml`: HA Mongo State-full-state deployment config template.
+- `patroni-deploy.yml`: Patroni(Postgres) State-full-state deployment template (Enhanced from BCGov sample [deploy.yml](https://github.com/bcgov/patroni-postgres-container/blob/master/samples/deploy.yaml)).
 - `patroni-pre-req.yml`: OpenShit secret creation template for Patroni app.
-- `redis-ha-deploy`: Redis State-full-state deployment config template.
-- `redis-secrets`: Redis secrets template.
+- `redis-ha-deploy.yml`: Redis State-full-state deployment config template.
+- `redis-secrets.yml`: Redis secrets template.
 
 #### Database Backups
 
