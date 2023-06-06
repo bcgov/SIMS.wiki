@@ -154,9 +154,10 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Deploy Patroni: `make oc-deploy-patroni`
 
-- Setup API prerequisites (e.g. secrets): `make init-api`
-
 - Setup Zone B SFTP secrets: `make init-zone-b-sftp-secret`
+
+- Github action `Env Setup - Deploy SIMS Secrets to Openshift` automatically deploys all the secrets to openshift, this requires a prerequisite of adding the appropriate variables in the Github Secrets -> Environments
+
 
 #### FORMIO Setup
 
