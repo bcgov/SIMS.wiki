@@ -18,6 +18,8 @@ N.B: ROOT means repository root directory
     - [OpenShift Setup](#openshift-setup)
       - [FORMS Setup](#forms-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
+  - [Troubleshooting](#troubleshooting)
+    - [Patroni](#patroni)
 
 ## Prerequisites
 
