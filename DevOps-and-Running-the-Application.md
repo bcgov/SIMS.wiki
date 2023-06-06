@@ -95,16 +95,29 @@ OpenShift is cloud-native deployment platform to run all our application stacks.
 
 ### OpenShift Template files
 
-Under `ROOT/devops/openshift/`, all the OpenShift related template file are stored.
-
-- `docker-build.yml`: Generic builder template.
-- `api-pre-req.yml`: Api deployment template that contains prerequisits that need to be executed manually in the Open Shift namespace where the `api-deploy.yml` will be executed.
+Under `ROOT/devops/openshift/`, all the OpenShift related template files are stored.
 - `api-deploy.yml`: Api deployment config template.
-- `we-deploy.yml`: Web app deployment config template.
-- `patroni-deploy.yml`: Patroni(Postgres) State-full-state deployment template.
-- `patroni-pre-req.yml`: OpenShit secret creation template for Patroni app.
+- `db-migrations-job.yml`: DB migrations job template.
+- `docker-build.yml`: Generic builder template.
+- `forms-build`: Formio builder template.
+- `forms-deploy`: Formio deployment config template.
+- `init-secrets`: Init secrets to setup the initial environment setup on Openshift.
+- `networkpolicy`: Security on the network policy on openshift template.
+- `queue-consumers-deploy`: Queue Consumers deployment config template.
 - `security-init.yml`: Network and security polices template to enable any namespace for application dev.
+- `web-deploy.yml`: Web app deployment config template.
+- `workers-deploy`: Workers deployment config template.
+
+#### Database
+
+Under `ROOT/devops/openshift/database/`, all the database related template files are stored.
 - `createdb-job.yml`: Job template to create separate database in patroni postgres database.
+- `mongo-ha-param`: Parameter file to run  mongo template file mongo-ha.yml.
+- `mongo-ha`: HA Mongo State-full-state deployment config template.
+- `patroni-deploy.yml`: Patroni(Postgres) State-full-state deployment template (Enhanced from BCGov sample (deploy.yml) [https://github.com/bcgov/patroni-postgres-container/blob/master/samples/deploy.yaml]).
+- `patroni-pre-req.yml`: OpenShit secret creation template for Patroni app.
+- `redis-ha-deploy`: Redis State-full-state deployment config template.
+- `redis-secrets`: Redis secrets template.
 
 #### Database Backups
 
