@@ -177,54 +177,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 #### Secrets Setup
 
-- Add the appropriate openshift secrets in the Github Secrets -> Environments, the list of variables to be populated are:
-   - API_PORT
-   - ATBC_APP
-   - ATBC_ENDPOINT
-   - ATBC_LOGIN_ENDPOINT
-   - ATBC_PASSWORD
-   - ATBC_USERNAME
-   - BCEID_WEB_SERVICE_AUTH_USER_NAME
-   - BCEID_WEB_SERVICE_AUTH_USER_PASSWORD
-   - BCEID_WEB_SERVICE_ONLINE_SERVICE_ID
-   - BCEID_WEB_SERVICE_REQUESTER_USER_GUID
-   - BCEID_WEB_SERVICE_WSDL
-   - BYPASS_APPLICATION_SUBMIT_VALIDATIONS
-   - BYPASS_CRA_INCOME_VERIFICATION
-   - CRA_ENVIRONMENT_CODE
-   - CRA_PROGRAM_AREA_CODE
-   - CRA_REQUEST_FOLDER
-   - CRA_RESPONSE_FOLDER
-   - DATABASE_NAME_KEY
-   - ESDC_ENVIRONMENT_CODE
-   - ESDC_REQUEST_FOLDER
-   - ESDC_RESPONSE_FOLDER
-   - FORMS_SA_PASSWORD
-   - FORMS_SA_USER_NAME
-   - FORMS_SECRET_NAME
-   - FORMS_URL
-   - GC_NOTIFY_API_KEY
-   - GC_NOTIFY_TO_ADDRESS
-   - GC_NOTIFY_URL
-   - HOST_PREFIX
-   - INSTITUTION_REQUEST_FOLDER
-   - INSTITUTION_RESPONSE_FOLDER
-   - KEYCLOAK_AUTH_URL
-   - MONGODB_URI
-   - OPENSHIFT_ENV_NAMESPACE
-   - OPENSHIFT_SIMS_CREDS_NAME
-   - QUEUE_PREFIX
-   - SFAS_RECEIVE_FOLDER
-   - SIMS_API_CLIENT_ID
-   - SIMS_API_CLIENT_SECRET
-   - SITE_MINDER_LOGOUT_URL
-   - WEB_PORT
-   - WORKFLOW_SA_PASSWORD
-   - WORKFLOW_SA_USER_NAME
-   - ZEEBE_ADDRESS
-   - ZEEBE_AUTHORIZATION_SERVER_URL
-   - ZEEBE_CLIENT_ID
-   - ZEEBE_CLIENT_SECRET
+- Add the appropriate openshift secrets in the Github Secrets -> Environments.
 
 - Run Github action `Env Setup - Deploy SIMS Secrets to Openshift` to create all the secrets in openshift. 
   - <img width="405" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/3954742d-83fb-409a-a273-2d9c65d706ad">
