@@ -83,16 +83,16 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Display name: bceidboth
     - First login flow: first broker login
     - Sync Mode: force
-    - Authorization URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=idir
-    - Token URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
-    - Logout URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
-    - User Info URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
+    - Authorization URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/auth?kc_idp_hint=bceidboth
+    - Token URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/token
+    - Logout URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/logout
+    - User Info URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/userinfo
     - Client Authentication: Client secret sent as post
     - Client ID: provided using the `Common Hosted Single Sign-on` portal ([how to get client/secret](#where-to-find-credentials-client-idsecret)).
     - Client Secret: provided using the `Common Hosted Single Sign-on` portal ([how to get client/secret](#where-to-find-credentials-client-idsecret)).
     - Validate Signatures: true
     - Use JWKS URL: true
-    - JWKS URL: https://test.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
+    - JWKS URL: https://[dev/test].loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect/certs
 
 ### Configuring mappers
 
