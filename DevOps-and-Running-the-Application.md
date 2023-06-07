@@ -17,6 +17,7 @@ N.B: ROOT means repository root directory
       - [Database](#database)
       - [Database Backups](#database-backups)
     - [OpenShift Setup](#openshift-setup)
+      - [Initial Setup](#initial-setup)
       - [SFTP Setup](#sftp-setup)
       - [Patroni Setup](#patroni-setup)
       - [Secrets Setup](#secrets-setup)
@@ -149,9 +150,11 @@ We have created a setup of make helper commands, Now we can perform following st
   4. BUILD_REF (optional, git brach/tag to use for building images)
   5. BUILD_ID (optional, default is 1)
 
+#### Initial Setup
+
 - Login and select namespace
 
-- Setup network and security policy [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure): `make init-oc`
+- Setup network, security policies [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure), ClusterRole addition for image puller and github-action rolebinding : `make init-oc`
 
 #### Patroni Setup
 
