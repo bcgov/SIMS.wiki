@@ -19,10 +19,15 @@ Once the release/hotfix is deployed it should be merged back to the `main branch
 
 1. Decide which tag from the `main` branch will be used to create the release/hotfix.
 2. Execute the GitHub action [Release - Create Branch](https://github.com/bcgov/SIMS/actions/workflows/release-create-branch.yml) to create the new branch.
+
 ![image](https://github.com/bcgov/SIMS/assets/61259237/361d0537-2ebc-4d28-b96f-875e8f4df033)
+
 3. Execute the GutHub action [Release - Build All](https://github.com/bcgov/SIMS/actions/workflows/release-build-all.yml) to generate the tag and the release build.
+
 ![image](https://github.com/bcgov/SIMS/assets/61259237/3ac9499a-9d11-4fc8-9fb7-38a8ce077527)
+
 4. Once the build is done it can be deployed as needed to DEV/TEST/PROD.
+
 ![image](https://github.com/bcgov/SIMS/assets/61259237/94164dad-a5b3-4672-8a76-7fb90cfbfabd)
 
 _Every new pull request merged into the release/hotfix branches will generate a new tag that can be deployed._
