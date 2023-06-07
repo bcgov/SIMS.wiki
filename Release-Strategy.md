@@ -14,3 +14,11 @@ Developers must create pull requests once the work is done to have it merged int
 Temporary branches created from `main branch`, prefixed with `release/` or `hotfix/` to allow the stabilization and manual tests to be executed and signed off by the business. They are intended to be short-lived. More than one release branch can exist at a given time but it is not desirable.
 The developers should create branches to work in any release/hotfix last-minute change or fix. Once the work is done it should be merged into the release/hotfix branch through a pull request and using the `Squash and merge` option.
 Once the release/hotfix is deployed it should be merged back to the `main branch` using the `Create merge and commit` option. If any conflict happens the suggested approach is to create an intermediate branch for the conflict resolution and then merge it back to the `main`.
+
+## How to start a release/hotfix
+
+1. Decide which tag from the `main` branch will be used to create the release/hotfix.
+2. Execute the GitHub action [Release - Create Branch](https://github.com/bcgov/SIMS/actions/workflows/release-create-branch.yml) to create the new branch.
+![image](https://github.com/bcgov/SIMS/assets/61259237/35fc5148-a40d-4fec-9e86-f330268c0448)
+3. Execute the GutHub action [Release - Build All](https://github.com/bcgov/SIMS/actions/workflows/release-build-all.yml) to generate the tag and the release build.
+![image](https://github.com/bcgov/SIMS/assets/61259237/4f62202f-2fff-4b79-b896-b26a374d9a77)
