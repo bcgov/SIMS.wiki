@@ -7,6 +7,9 @@
 - TEST
     - Master: https://test.loginproxy.gov.bc.ca/auth/admin/master/console/#/realms/aestsims
     - Console: https://test.loginproxy.gov.bc.ca/auth/admin/aestsims/console/#/realms/aestsims/users
+- PRO
+    - Master: https://loginproxy.gov.bc.ca/auth/admin/master/console/#/realms/aestsims
+    - Console: https://loginproxy.gov.bc.ca/auth/admin/aestsims/console/#/realms/aestsims/users 
 
 ## SSO Team
 - Rocketchat: https://chat.developer.gov.bc.ca/channel/sso
