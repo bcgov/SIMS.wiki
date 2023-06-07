@@ -1,0 +1,16 @@
+The release strategy follows the below workflow.
+
+![image](https://github.com/bcgov/SIMS/assets/61259237/25602958-797d-46ef-83cf-9e99231131c0)
+
+## Branches
+
+### main (permanent)
+
+Contains all the history of the developed tickets and from where developers create new branches to work on tickets.
+Developers must create pull requests once the work is done to have it merged into `main`. The pull requests are merged using the `Squash and merge` option. Every time that a pull request is merged it will generate a build with a tag, for instance, `main-123` and this will be automatically deployed to the DEV environment.
+
+### release/hotfix (temporary)
+
+Temporary branches created from `main branch`, prefixed with `release/` or `hotfix/` to allow the stabilization and manual tests to be executed and signed off by the business. They are intended to be short-lived. More than one release branch can exist at a given time but it is not desirable.
+The developers should create branches to work in any release/hotfix last-minute change or fix. Once the work is done it should be merged into the release/hotfix branch through a pull request and using the `Squash and merge` option.
+Once the release/hotfix is deployed it should be merged back to the `main branch` using the `Create merge and commit` option. If any conflict happens the suggested approach is to create an intermediate branch for the conflict resolution and then merge it back to the `main`.
