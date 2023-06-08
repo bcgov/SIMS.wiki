@@ -193,6 +193,8 @@ We have created a setup of make helper commands, Now we can perform following st
 
 ##### New Environment Setup
 
+- Popluate the mongo-ha-param.yml with the required values for mongo db creation.
+
 - Create Mongo DB: `make oc-deploy-ha-mongo`
 
 - Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`.
