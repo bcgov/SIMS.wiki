@@ -23,6 +23,8 @@ N.B: ROOT means repository root directory
       - [Secrets Setup](#secrets-setup)
       - [FORMS Setup](#forms-setup)
         - [Build and Deploy](#build-and-deploy)
+          - [Build Forms](#build-forms)
+          - [Deploy Forms](#deploy-forms)
         - [Formio Definition Deployment](#formio-definition-deployment)
       - [Database Backups New Setup](#database-backups-new-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
@@ -199,10 +201,22 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Create Mongo DB: `make oc-deploy-ha-mongo`
 
+
+Note: For a fresh install we may need to [Build Forms](#build-forms) in the tools namespace and then deploy, else for deploying into a new environment, where the build is already available [Deploy Forms](#deploy-forms) is enough.
+
+###### Build Forms
+
+- Run Github action `Env Setup - Build Forms Server` to build the formio(Forms server) in tools namespace of openshift. 
+  - <img width="340" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/caa8283b-ccf7-4e2c-8010-27f98d326dd5">
+  - The minimum version of the formio server to be deployed is `v2.5.3`. Please refer the formio tag url for any updates needed.
+  - Input the tag as `Build Ref` in the workflow and `Run workflow'.
+
+###### Deploy Forms
+
 - Fetch the `mongo-url` secret from the `mongodb-ha-creds` created as part of the previous `oc-deploy-ha-mongo` make command and update the `GITHUB secrets` -> Environment -> MONGODB_URI
 
-- Run Github action `Env Setup - Build and Deploy Forms Server` to build and deploy the formio(Forms server) in openshift. 
-  - ![image](https://github.com/bcgov/SIMS/assets/62901416/50ffd1ce-09cf-440a-bc76-c24c71f31c4a)
+- Run Github action `Env Setup - Deploy Forms Server` to deploy the formio(Forms server) in tools namespace of openshift. 
+  - <img width="364" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/7a45e05b-4154-4809-8ba8-0210880cf622">
   - Select the `Environment` to build, deploy the Forms server and its related secrets, service and routes.
   - The minimum version of the formio server to be deployed is `v2.5.3`. Please refer the formio tag url for any updates needed.
   - Input the tag as `Build Ref` in the workflow and `Run workflow'.
