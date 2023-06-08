@@ -193,11 +193,11 @@ We have created a setup of make helper commands, Now we can perform following st
 
 ##### New Environment Setup
 
+- Create Mongo DB: `make oc-deploy-ha-mongo NAMESPACE=${NAMESPACE}`
+
 - Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`.
 
   1. MONGODB_URI
-
-- Create Mongo DB: `make oc-deploy-ha-mongo NAMESPACE=${NAMESPACE}`
 
 - Fetch the MONGODB_URI from the mongo secrets.
 
