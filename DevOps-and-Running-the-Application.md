@@ -22,6 +22,8 @@ N.B: ROOT means repository root directory
       - [Patroni Setup](#patroni-setup)
       - [Secrets Setup](#secrets-setup)
       - [FORMS Setup](#forms-setup)
+        - [Build and Deploy](#build-and-deploy)
+        - [Formio Definition Deployment][#formio-definition-deployment)
       - [Database Backups New Setup](#database-backups-new-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
   - [Troubleshooting](#troubleshooting)
@@ -191,7 +193,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 #### FORMIO Setup
 
-##### New Environment Setup
+##### Build and Deploy
 
 - Popluate the mongo-ha-param.yml with the required values for mongo db creation.
 
@@ -203,6 +205,19 @@ We have created a setup of make helper commands, Now we can perform following st
   - ![image](https://github.com/bcgov/SIMS/assets/62901416/50ffd1ce-09cf-440a-bc76-c24c71f31c4a)
   - Select the `Environment` to build, deploy the Forms server and its related secrets, service and routes.
   - The minimum version of the formio server to be deployed is `v2.5.3`. Please refer the formio tag url for any updates needed.
+  - Input the tag as `Build Ref` in the workflow and `Run workflow'.
+
+##### Formio Definition Deployment
+
+- Fetch the secrets from the `{HOST-PREFI}-forms` created as part of the previous Github action and update the `GITHUB secrets` -> Environment -> 
+  - FORMIO_ROOT_EMAIL : FORMS_SA_USER_NAME
+  - FORMIO_ROOT_PASSWORD : FORMS_SA_PASSWORD
+  - FORMS_URL : FORMS_URL
+  - FORMS_SECRET_NAME : {HOST-PREFI}-forms
+
+- Run Github action `Release - Deploy Form.io resources` to deploy the forms resources to the formio server. 
+  - ![image](https://github.com/bcgov/SIMS/assets/62901416/70868806-56f2-4686-ba1d-f02042619f7e)
+  - Select the `Environment` to build, deploy the Forms server and its related secrets, service and routes.
   - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
 Some additional commands,
