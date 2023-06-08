@@ -197,15 +197,13 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Create Mongo DB: `make oc-deploy-ha-mongo`
 
-- Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`.
+- Fetch the `mongo-url` secret from the `mongodb-ha-creds` created as part of the previous `oc-deploy-ha-mongo` make command and add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`.
 
   1. MONGODB_URI
 
-- Fetch the MONGODB_URI from the mongo secrets.
+- Build the formio server : `make oc-build-forms` (You can skip this step if the tools environment is already built and just the deployment is required in a new namespace)
 
-- Build the formio server : `make oc-build-forms HOST_PREFIX=${HOST_PREFIX}`
-
-- Deploy the formio server : ` make oc-deploy-forms NAMESPACE=${NAMESPACE} BUILD_TAG=${BUILD_TAG} HOST_PREFIX=${HOST_PREFIX} MONGODB_URI=${MONGODB_URI}`
+- Deploy the formio server : `make oc-deploy-forms NAMESPACE=${NAMESPACE} BUILD_TAG=${BUILD_TAG} HOST_PREFIX=${HOST_PREFIX} MONGODB_URI=${MONGODB_URI}`
 
 Some additional commands,
 
