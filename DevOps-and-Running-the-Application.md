@@ -23,7 +23,7 @@ N.B: ROOT means repository root directory
       - [Secrets Setup](#secrets-setup)
       - [FORMS Setup](#forms-setup)
         - [Build and Deploy](#build-and-deploy)
-        - [Formio Definition Deployment][#formio-definition-deployment)
+        - [Formio Definition Deployment](#formio-definition-deployment)
       - [Database Backups New Setup](#database-backups-new-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
   - [Troubleshooting](#troubleshooting)
