@@ -70,7 +70,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Sync Mode: force,
     - Mapper Type: Attribute Importer
     - Claim: identity_provider
-    - User Attribute Name: identity_provider
+    - User Attribute Name: identityProvider
 
 ## BCeID (basic/business)
 
