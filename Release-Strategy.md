@@ -2,6 +2,8 @@ The release strategy follows the below workflow.
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/25602958-797d-46ef-83cf-9e99231131c0)
 
+To edit the workflow, please go to [FigJam](https://www.figma.com/file/wlOEeHLUNLR88IEIlJnKcV/SIMS-Release-Strategy?type=whiteboard&node-id=0-1&t=Usv27onpN6ggqUvc-0) or contact the designer on the project.
+
 ## Branches
 
 ### main (permanent)
