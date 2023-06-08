@@ -241,7 +241,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
         - Protocol: openid-connect
     - Mappers
         - sims-api-audience
-            - Name: lastName
+            - Name: sims-api-audience
             - Mapper Type: Audience
             - Included Custom Audience: sims-api
 
