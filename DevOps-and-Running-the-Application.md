@@ -185,7 +185,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Run Github action `Env Setup - Deploy SIMS Secrets to Openshift` to create all the secrets in openshift. 
   - <img width="405" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/3954742d-83fb-409a-a273-2d9c65d706ad">
-  - Select the `Environment` to create the secret to.
+  - Select the `Environment` to create the secrets.
   - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
 
@@ -197,13 +197,13 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Create Mongo DB: `make oc-deploy-ha-mongo`
 
-- Fetch the `mongo-url` secret from the `mongodb-ha-creds` created as part of the previous `oc-deploy-ha-mongo` make command and add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`.
+- Fetch the `mongo-url` secret from the `mongodb-ha-creds` created as part of the previous `oc-deploy-ha-mongo` make command and update the `GITHUB secrets` -> Environment -> MONGODB_URI
 
-  1. MONGODB_URI
-
-- Build the formio server : `make oc-build-forms` (You can skip this step if the tools environment is already built and just the deployment is required in a new namespace)
-
-- Deploy the formio server : `make oc-deploy-forms NAMESPACE=${NAMESPACE} BUILD_TAG=${BUILD_TAG} HOST_PREFIX=${HOST_PREFIX} MONGODB_URI=${MONGODB_URI}`
+- Run Github action `Env Setup - Build and Deploy Forms Server` to build and deploy the formio(Forms server) in openshift. 
+  - ![image](https://github.com/bcgov/SIMS/assets/62901416/50ffd1ce-09cf-440a-bc76-c24c71f31c4a)
+  - Select the `Environment` to build, deploy the Forms server and its related secrets, service and routes.
+  - The minimum version of the formio server to be deployed is `v2.5.3`. Please refer the formio tag url for any updates needed.
+  - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
 Some additional commands,
 
