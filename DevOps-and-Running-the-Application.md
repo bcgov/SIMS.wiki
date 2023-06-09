@@ -238,6 +238,13 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ### Redis Setup
 
+- Setup Redis secrets : `make init-redis`
+
+- Deploy Redis with 6 replicas: `make deploy-redis`
+
+- Initialize the Redis Cluster
+  - Make sure that all the redis pods are up and running before initializing the cluster - `make init-redis-cluster`
+
 ### Database Backups
 
 - Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
