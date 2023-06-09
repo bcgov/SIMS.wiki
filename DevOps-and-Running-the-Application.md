@@ -30,6 +30,7 @@ N.B: ROOT means repository root directory
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
   - [Troubleshooting](#troubleshooting)
     - [Patroni](#patroni)
+    - [Some Additional Commands](#some-additional-commands)
 
 ## Prerequisites
 
@@ -234,15 +235,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Select the `Environment` to build, deploy the Forms server and its related secrets, service and routes.
   - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
-Some additional commands,
-
-- Create new database: `make create-new-db NEW_DB=newdbname JOB_NAME=openshift-jobname`
-
-- Delete the config map for databases config: `oc-db-backup-configmap-delete`
-
-- Delete the resources associate with Postgres database (PVCs are not deleted): `oc-db-backup-delete-postgresql`
-
-- Delete the resources associate with Mongo database (PVCs are not deleted): `oc-db-backup-delete-mongodb`
+### Redis Setup
 
 ## CI-CD Pipeline And Github Actions
 
@@ -273,3 +266,13 @@ We currently use 2 workflows
 ## Troubleshooting
 ### Patroni
 In case of problems with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
+
+### Some Additional Commands
+
+- Create new database: `make create-new-db NEW_DB=newdbname JOB_NAME=openshift-jobname`
+
+- Delete the config map for databases config: `oc-db-backup-configmap-delete`
+
+- Delete the resources associate with Postgres database (PVCs are not deleted): `oc-db-backup-delete-postgresql`
+
+- Delete the resources associate with Mongo database (PVCs are not deleted): `oc-db-backup-delete-mongodb`
