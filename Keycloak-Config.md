@@ -355,3 +355,12 @@ For every group, the specific roles must be configured under the specific client
 
 ![image](https://user-images.githubusercontent.com/61259237/215215072-ad6b93f5-d931-46a2-b935-42461b7e9ef7.png)
 
+## Allowing duplicated user emails
+
+Out-of-box Keycloak is configured to prevent two users to be created using the same email. If the second user is tried to be created and the same email is already associated with a different user, the below error will be displayed on the screen.
+
+![image](https://github.com/bcgov/SIMS/assets/61259237/c25f9a3f-3e3c-48d5-aa49-e3f915083192)
+
+For non-production environment tests users can share many times the same email. To allow the email duplication we need to explicitly have it configured as below.
+
+![image](https://github.com/bcgov/SIMS/assets/61259237/ca1595be-7905-4020-8f0d-4cfbc6f12642)
