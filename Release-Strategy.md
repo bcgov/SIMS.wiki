@@ -19,7 +19,7 @@ Once the release/hotfix is deployed it should be merged back to the `main branch
 
 ## Cherrying picking
 
-In the event that temporary branches (e.g. release/hotfix) are under development/stabilization and some feature/commit must be moved between them, the expectation is that a new branch should be created from the target branch and the git cherry-pick must be executed, to them allow a pull request to be created, reviewed and merged into the target branch using `Create merge and commit`.
+In the event that temporary branches (e.g. release/hotfix) are under development/stabilization and some feature/commit must be moved between them, the expectation is that a new branch should be created from the target branch and the git cherry-pick must be executed, to then allow a pull request to be created, reviewed and merged into the target branch using `Create merge and commit`.
 
 ## How to start a release/hotfix
 
