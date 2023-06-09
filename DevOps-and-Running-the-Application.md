@@ -28,10 +28,10 @@ N.B: ROOT means repository root directory
         - [Formio Definition Deployment](#formio-definition-deployment)
       - [redis Setup](#redis-setup)
       - [Database Backups New Setup](#database-backups-new-setup)
-  - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
-  - [Troubleshooting](#troubleshooting)
+  - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
+    - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
 
 ## Prerequisites
 
@@ -238,17 +238,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ### Redis Setup
 
-## CI-CD Pipeline And Github Actions
-
-Currently we are using Github action to build CI/CD pipeline.
-
-We currently use 2 workflows
-
-1. Github action automatically deploying to "dev" once a PR is merged
-
-2. Github action manually triggered to deploy to test based off an image tag provided that was built by #
-
-#### Database Backups New Setup
+### Database Backups New Setup
 
 - Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
 
@@ -264,7 +254,18 @@ We currently use 2 workflows
 
 - Build and deploy Mongo DB backup structure: `make oc-db-backup-init-mongodb`
 
-## Troubleshooting
+## Troubleshooting and Additional Context
+
+### CI-CD Pipeline And Github Actions
+
+Currently we are using Github action to build CI/CD pipeline.
+
+We currently use 2 workflows
+
+1. Github action automatically deploying to "dev" once a PR is merged
+
+2. Github action manually triggered to deploy to test based off an image tag provided that was built by #
+
 ### Patroni
 In case of problems with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
 
