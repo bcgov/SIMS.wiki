@@ -26,6 +26,7 @@ N.B: ROOT means repository root directory
           - [Build Forms](#build-forms)
           - [Deploy Forms](#deploy-forms)
         - [Formio Definition Deployment](#formio-definition-deployment)
+      - [redis Setup](#redis-setup)
       - [Database Backups New Setup](#database-backups-new-setup)
   - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
   - [Troubleshooting](#troubleshooting)
