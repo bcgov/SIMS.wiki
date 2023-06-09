@@ -27,7 +27,7 @@ N.B: ROOT means repository root directory
           - [Deploy Forms](#deploy-forms)
         - [Formio Definition Deployment](#formio-definition-deployment)
       - [Redis Setup](#redis-setup)
-      - [Database Backups New Setup](#database-backups-new-setup)
+      - [Database Backups](#database-backups)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
@@ -238,7 +238,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ### Redis Setup
 
-### Database Backups New Setup
+### Database Backups
 
 - Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
 
