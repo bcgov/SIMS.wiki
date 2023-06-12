@@ -289,15 +289,15 @@ We currently use 2 workflows
    - If its not starting or the master is not assigned, please follow the below commands to find the master.
      - This step will take a bit of guesswork, but we need to know which was the right master in order to recover correctly without losing data
      - One way to determine this is to manually start up Postgres out of band with `pg_ctl -D /home/postgres/pgdata/pgroot/data start`.
-     - If the node is able to start up without showing any errors, it is possible that node was formerly the master node. If it crashes or exhibits any other errors, it's likely that node is a corrupted replica.
-    - If there are still Kibana logs, you could search in there to try and determine which was the master before the cluster failed as an alternative.
-    - After finding the master, run command to Restart the Postgres DB manually on patroni-1 with `patronictl restart patroni patroni-1`
-    - Once patroni master is started Restore Patroni cluster management with patroni resume.
-    - With patroni-master-1 as the elected leader, we can let Patroni manage things again
-    - After running this command, some of the other cluster nodes will hopefully realign with the elected leader. Use patronictl list frequently to keep tabs on the situation.
-    - Else Hard reset the defective master patroni-1 with `patronictl reinit patroni patroni-1` and try the resume and list commands.
+       - If the node is able to start up without showing any errors, it is possible that node was formerly the master node. If it crashes or exhibits any other errors, it's likely that node is a corrupted replica.
+      - If there are still Kibana logs, you could search in there to try and determine which was the master before the cluster failed as an alternative.
+      - After finding the master, run command to Restart the Postgres DB manually on patroni-1 with `patronictl restart patroni patroni-1`
+      - Once patroni master is started Restore Patroni cluster management with patroni resume.
+      - With patroni-master-1 as the elected leader, we can let Patroni manage things again
+      - After running this command, some of the other cluster nodes will hopefully realign with the elected leader. Use patronictl list frequently to keep tabs on the situation.
+      - Else Hard reset the defective master patroni-1 with `patronictl reinit patroni patroni-1` and try the resume and list commands.
 
-In case of problems with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
+#### Note: In case still problems exists with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
 
 ### Some Additional Commands
 
