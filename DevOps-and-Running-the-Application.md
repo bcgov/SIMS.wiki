@@ -27,7 +27,7 @@ N.B: ROOT means repository root directory
           - [Deploy Forms](#deploy-forms)
         - [Formio Definition Deployment](#formio-definition-deployment)
       - [Redis Setup](#redis-setup)
-      - [Deploy API,Web,Workers,Queue-consumers](#deploy-apiwebworkersqueue-consumers)
+      - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
       - [Database Backups](#database-backups)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
@@ -247,14 +247,13 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Make sure that all the redis pods are up and running before initializing the cluster - `make init-redis-cluster`
   - When prompted, type 'yes'
 
-### Deploy API,Web,Workers,Queue-consumers
+### Deploy API, Web, Workers, Queue-consumers
 
 - Run Github action `Release - Deploy` to deploy the API Web Workers Queue-consumers in the namespace. 
   - <img width="358" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/c7b18f0c-cdc9-4e23-92fe-edc88017c054">
   - Input the tag as `Git Ref` in the workflow.
   - Select the `Environment` to deploy the API Web Workers Queue-consumers.
   - `Run workflow'.
-
 
 ### Database Backups
 
