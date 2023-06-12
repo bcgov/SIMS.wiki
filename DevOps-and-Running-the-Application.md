@@ -30,7 +30,6 @@ N.B: ROOT means repository root directory
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
       - [Database Backups](#database-backups)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
-    - [CI-CD Pipeline And Github Actions](#ci-cd-pipeline-and-github-actions)
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
 
