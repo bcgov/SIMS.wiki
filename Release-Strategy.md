@@ -38,5 +38,22 @@ In the event that temporary branches (e.g. release/hotfix) are under development
 
 _Every new pull request merged into the release/hotfix branches will generate a new tag that can be deployed._
 
+## How to create a release (release or hotfix)
+
+To provide additional info about the release, we can create a new "Release" on GitHub to point to the release tag and add the tickets related to the release.
+
+Once the version that will be deployed to TEST and other pre-prod environments is ready, we can create a new Release as below.
+
+1. Navigate to the [Releases page](https://github.com/bcgov/SIMS/releases) and click on "Draft new release".
+2. Search for the release tag, as shown below.
+![image](https://github.com/bcgov/SIMS/assets/61259237/d450611c-a94a-4571-b16e-ae543e9a8ad0)
+3. Generate the release content and publish it, as shown below (the release can be edited or deleted as many times as needed).
+![image](https://github.com/bcgov/SIMS/assets/61259237/f717eefe-417f-47f8-99a2-e2092f260190)
+
+### Adjusting the release for new changes on the release branch.
+
+If the release branch receives more changes and needs to be deployed again, the release previously created can be changed to point to the new tag and also have its content updated to reflect the new ticket added.
+
+
 
 
