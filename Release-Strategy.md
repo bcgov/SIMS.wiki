@@ -74,6 +74,7 @@ git checkout -b release-v1.0.0-to-main-merge
 3. Resolve any merge conflicts
 4. Request the approvals for the pull request.
 5. Merge using the `Create merge and commit` as mentioned also [release/hotfix section](#releasehotfix-temporary).
+6. Delete the release/hotfix branch.
 
 
 
