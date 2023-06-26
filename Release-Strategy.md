@@ -54,6 +54,27 @@ Once the version that will be deployed to TEST and other pre-prod environments i
 
 If the release branch receives more changes and needs to be deployed again, the release previously created can be changed to point to the new tag and also have its content updated to reflect the new ticket added.
 
+## Merge a release/hotfix back to the main branch
+
+Please find below an example of how to merge the release/hotfix back to the main branch. 
+Assuming that there is no merge conflicts a PR can be created directly from the release/hotfix into main.
+In case there are conflicts to be resolved, an intermediate branch can be create, as shown below.
+
+1. Get the latest changes from the release/hotfix. For the below example we will be using `release/v1.0.0`.
+```git
+git checkout release/v1.0.0
+git pull
+```
+2. Switch to the main branch, get the latest, and create a new branch to merge the release/hotfix.
+```git
+git checkout main
+git pull
+git checkout -b release-v1.0.0-to-main-merge
+```
+3. Resolve any merge conflicts
+4. Request the approvals for the pull request.
+5. Merge using the `Create merge and commit` as mentioned also [release/hotfix section](### release/hotfix (temporary)).
+
 
 
 
