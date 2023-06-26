@@ -17,8 +17,8 @@ The overall purpose of this document is to provide an overview of the SIMS appli
 
 Start by taking a look at the SIMS journey map. The journey map is a high-level overview of our users, interaction points, and features within SIMS.
 
-[Take a closer look on Figma](https://www.figma.com/file/9Om2tzLAVEoMQrjmrH4fhu/MOD-SIMS?type=design&node-id=6009-98128&mode=design&t=i83V1TB56vINzxWn-0)
+[See most recent version on Figma](https://www.figma.com/file/9Om2tzLAVEoMQrjmrH4fhu/MOD-SIMS?type=design&node-id=6009-98128&mode=design&t=i83V1TB56vINzxWn-0)
 
 ![image](https://github.com/bcgov/SIMS/assets/56935198/dfee724c-fb2b-46c9-a28f-2365db46bbfc)
 
-
+![SIMS Jouney Map - June 2023](https://github.com/bcgov/SIMS/assets/56935198/b88d81ed-c6fa-4aa2-a716-6b9201075c3e)
