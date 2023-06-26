@@ -1,7 +1,5 @@
-# DRAFT PAGE - Welcome to the StudentAid BC wiki!
+# Welcome to the StudentAid BC wiki!
 The team uses this space to share learnings as we create a brand new experience for students and designated institutions.  
-
-Draft for Application As-Built
 
 ## Introduction
 
@@ -14,3 +12,9 @@ Student Information Management System (SIMS) will replace the existing, SFAS and
 
 The overall purpose of this document is to provide an overview of the SIMS application features and functions, as built. It identifies the specific components of the solution and their relationships. This document will not define the inner workings of the system – it will not specify how the system functions are implemented.
 
+
+## Get familiar with SIMS
+
+Start by taking a look at the SIMS journey map. The journey map is a high-level overview of our users, interaction points, and features within SIMS.
+
+[Most recent version on Figma](https://www.figma.com/file/9Om2tzLAVEoMQrjmrH4fhu/MOD-SIMS?type=design&node-id=6009-98128&mode=design&t=i83V1TB56vINzxWn-0)
