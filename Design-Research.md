@@ -25,9 +25,7 @@ _From business intelligence team (Tableau)._
 
 ## Journey map
 
-A journey map is a visual representation of users' processes, needs, and perceptions throughout their interactions and relationship with an organization. It helps you understand the steps a user takes – the ones you see, and don't – when they interact with StudentAid BC.
-
-* Journey Map (June 2023)
+* [Journey Map (June 2023)](https://www.figma.com/file/9Om2tzLAVEoMQrjmrH4fhu/MOD-SIMS?type=design&node-id=6009-98128&mode=design&t=i83V1TB56vINzxWn-0)
 
 ## Satisfaction surveys
 
