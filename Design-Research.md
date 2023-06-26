@@ -23,6 +23,12 @@ _From business intelligence team (Tableau)._
 * [Institutions](https://bcgov.sharepoint.com/:p:/t/03177/Edwk_5Joh9BJmkSQ9u8rU3gB9tTeYjUxLeWAp-LyAV75LA?e=ghbHPW)
 * Staff
 
+## Journey map
+
+A journey map is a visual representation of users' processes, needs, and perceptions throughout their interactions and relationship with an organization. It helps you understand the steps a user takes – the ones you see, and don't – when they interact with StudentAid BC.
+
+* Journey Map (June 2023)
+
 ## Satisfaction surveys
 
 * [Students (April 2021)](https://bcgov.sharepoint.com/:p:/r/teams/03177/_layouts/15/Doc.aspx?sourcedoc=%7BE597C531-CED8-41BC-BB53-8667EA14916D%7D&file=Student%20Satisfaction%20Survey%20Report%20-%20March%202021.pptx&action=edit&mobileredirect=true)
