@@ -19,4 +19,4 @@ Start by taking a look at the SIMS journey map. The journey map is a high-level 
 
 ![image](https://github.com/bcgov/SIMS/assets/56935198/dfee724c-fb2b-46c9-a28f-2365db46bbfc)
 
-[Download Journey Map - June 2023](https://bcgov.sharepoint.com/:i:/t/03177/EbFVv0X699NMuQ1eSwDsLbEBf9nN16X1rcrFqOFjEZuf5A?e=jGheTn)
+[Download Journey Map (June 2023)](https://bcgov.sharepoint.com/:i:/t/03177/EbFVv0X699NMuQ1eSwDsLbEBf9nN16X1rcrFqOFjEZuf5A?e=jGheTn)
