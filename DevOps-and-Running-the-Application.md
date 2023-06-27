@@ -32,6 +32,7 @@ N.B: ROOT means repository root directory
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
+    - [Redis](#redis)
 
 ## Prerequisites
 
@@ -306,3 +307,5 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 - Delete the resources associate with Postgres database (PVCs are not deleted): `oc-db-backup-delete-postgresql`
 
 - Delete the resources associate with Mongo database (PVCs are not deleted): `oc-db-backup-delete-mongodb`
+
+### Redis
