@@ -25,7 +25,7 @@ Temporary branches created from `main branch`, prefixed with `release/` or `hotf
 The developers should create branches to work in any release/hotfix last-minute change or fix. Once the work is done it should be merged into the release/hotfix branch through a pull request and using the `Squash and merge` option.
 Once the release/hotfix is deployed it should be merged back to the `main branch` using the `Create merge and commit` option. If any conflict happens the suggested approach is to create an intermediate branch for the conflict resolution and then merge it back to the `main`.
 
-## Cherrying picking
+## Cherry picking
 
 In the event that temporary branches (e.g. release/hotfix) are under development/stabilization and some feature/commit must be moved between them, the expectation is that a new branch should be created from the target branch and the git cherry-pick must be executed, to then allow a pull request to be created, reviewed and merged into the target branch using `Create merge and commit`.
 
