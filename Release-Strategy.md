@@ -4,6 +4,14 @@ The release strategy follows the below workflow.
 
 To edit the workflow, please go to [FigJam](https://www.figma.com/file/wlOEeHLUNLR88IEIlJnKcV/SIMS-Release-Strategy?type=whiteboard&node-id=0-1&t=Usv27onpN6ggqUvc-0) or contact the designer on the project.
 
+## Versioning
+
+We try to follow the semantic version for the first part of the version (e.g. v1.0.0) and we opened an exception for the way that the build is currently appended to the semantic version using the `-build_number`, for instance, v1.0.0**-149**.
+So, in general, the `v1.0.0` follows the same stated on the https://semver.org, where:
+1. MAJOR version when you make incompatible API changes.
+2. MINOR version when you add functionality in a backward-compatible manner.
+3. PATCH version when you make backward-compatible bug fixes.
+
 ## Branches
 
 ### main (permanent)
