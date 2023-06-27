@@ -311,3 +311,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 ### Redis
 
 #### Redis cluster failing to recover
+
+When redis cluster is failing to recover gracefully in the openshift environment, we have to re-deloy the redis instances and create cluster again to make redis up and running normally. Follow the given set of instructions to deploy the redis instance and create cluster.
+
+- 
