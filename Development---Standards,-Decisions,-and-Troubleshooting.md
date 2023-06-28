@@ -270,8 +270,8 @@ If the client type is `aest`, then the `addClientRoot` will translate the URL as
 ## PR review
 
 ### General
-* PR title must follow the pattern "#<Ticket_number>-Nice Description (#<PR Number>)".
-* Add appropriate labels that also indicate the applications being impacted by the PR, for instance `SIMS Api` or `Queue-Consumers`.
+* PR title must follow the pattern "#<Ticket_number> - Nice Description (#<PR Number>)".
+* Add appropriate labels that also indicate the applications being impacted by the PR, for instance, `SIMS Api` or `Queue-Consumers`.
 * Connect the issue using the button "Connect Issue", if not available install the Chrome Extension [ZenHub for GitHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) or similar.
 * If you are the author of the PR avoid resolving the comments, instead reply to them to let the reviewer be aware of your thoughts.
 * If you are a reviewer try to mark the comments as resolved to help the PR author to identify easily what is still missing.
