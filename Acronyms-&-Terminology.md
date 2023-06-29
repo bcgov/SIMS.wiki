@@ -79,4 +79,5 @@ The B.C. Government defaults to "Canadian spelling" which is a combination of Am
 | Legal signing authority | Legal Signing Authority | Capitalize as it is a noun
 | Full time | Full-time | Use with a dash
 | Part time | Part-time | Use with a dash
+| Regulating | Regulatory | Wording is used in policy manuals
 | School | Institutions | Not changing at this time as it is a big change for SABC
