@@ -267,7 +267,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 - Deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy`
 
-#### Note: Additional commands to delete build and deploy containers dor DB backup
+#### Note: Additional commands to delete build and deploy containers for DB backup
 
 - Delete backup build for Postgres: `make oc-db-backup-patroni-simsdb-build-delete`
 
