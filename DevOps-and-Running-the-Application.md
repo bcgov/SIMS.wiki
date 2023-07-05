@@ -138,12 +138,12 @@ Under `ROOT/devops/openshift/database/`, all the database related template files
 
 Under `ROOT/devops/openshift/database-backup`, all the OpenShift database backups related templates file are stored. The templates were copied and adapted from [BCDevOps backup-container](https://github.com/BCDevOps/backup-container).
 
-The backups are executed using two different containers, one for Postgres databases and other for MongoDb databases. It follows what is decribed on [backup-container-options](https://github.com/BCDevOps/backup-container#backup-container-options) as a mixed environment where we have different containers to execute the backups for different databases types, but both are sharing the same backup configuration.
+The backups are executed in a container for Postgres databases. It follows different backup configurations where we have different containers to execute the different backups for different databases types.
 
-- `backup-build.yaml`: build template used by Postgres and Mongo DBs.
-- `backup-deploy.yaml`: deploy template used by Postgres and Mongo.
+- `backup-build.yaml`: build template used by Postgres.
+- `backup-deploy.yaml`: deploy template used by Postgres.
 - `backup-example.conf`: sample configuration for backups.
-- `backup.conf`: current backup configuration shared by Postgres and Mongo DBs.
+- `patroni-simsdb-backup`: current backup configuration shared by Postgres.
 
 ### OpenShift Setup
 
@@ -195,7 +195,6 @@ We have created a setup of make helper commands, Now we can perform following st
   - Select the `Environment` to create the secrets.
   - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
-
 #### FORMIO Setup
 
 ##### Build and Deploy
@@ -203,7 +202,6 @@ We have created a setup of make helper commands, Now we can perform following st
 - Popluate the mongo-ha-param.yml with the required values for mongo db creation.
 
 - Create Mongo DB: `make oc-deploy-ha-mongo`
-
 
 Note: For a fresh install we may need to [Build Forms](#build-forms) in the tools namespace and then deploy, else for deploying into a new environment, where the build is already available [Deploy Forms](#deploy-forms) is enough.
 
@@ -257,19 +255,16 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ### Database Backups
 
+- If you have the env variables as part of the previous steps, ignore the below step.
 - Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
 
   1. NAMESPACE
   2. BUILD_NAMESPACE
   3. HOST_PREFIX (optional)
-  4. BUILD_REF (optional, git brach/tag to use for building images)
-  5. BUILD_ID (optional, default is 1)
 
-- Create backup config (shared for Postgres and Mongo): `make oc-db-backup-configmap-init`
+- Create backup build for Postgres: `make oc-db-backup-patroni-simsdb-build`
 
-- Build and deploy Postgress DB backup structure: `make oc-db-backup-init-postgresql`
-
-- Build and deploy Mongo DB backup structure: `make oc-db-backup-init-mongodb`
+- Deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy`
 
 ## Troubleshooting and Additional Context
 
