@@ -30,6 +30,7 @@ N.B: ROOT means repository root directory
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
       - [Database Backups](#database-backups)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
+    - [Patroni Backup and Restore](#patroni-backup-and-restore)
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
     - [Redis](#redis)
@@ -274,12 +275,12 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ## Troubleshooting and Additional Context
 
-### Patroni backup and restore
+### Patroni Backup and Restore
  - Login to openshift and go to the backup-container `patroni-simsdb-backup`.
  - Select the pods running in the backup container and open the terminal.
  - Run `./backup.sh -l` to list the available backups.
- - Run `./backup.sh -s' to do a current backup of the db.
- - Run './backup.sh -r patroni-master/SIMSDB/postgres -f <specific backup filename from the backup list>`. Would use  the specific backup file.
+ - Run `./backup.sh -s` to do a current backup of the db.
+ - Run `./backup.sh -r patroni-master/SIMSDB/postgres -f <specific backup filename from the backup list>`. Would use  the specific backup file.
 
 ### Patroni
  - The key commands you will want to be familiar with patronictl are:
