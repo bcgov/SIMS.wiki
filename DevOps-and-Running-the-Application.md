@@ -266,6 +266,12 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 - Deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy`
 
+#### Note: Additional commands to delete build and deploy containers dor DB backup
+
+- Delete backup build for Postgres: `make oc-db-backup-patroni-simsdb-build-delete`
+
+- Delete deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy-delete`
+
 ## Troubleshooting and Additional Context
 
 ### Patroni
@@ -308,5 +314,3 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 #### Redis cluster failing to recover
 
 When redis cluster is failing to recover gracefully in the openshift environment, we have to re-deloy the redis instances and create cluster again to make redis up and running normally. Follow the given set of instructions to deploy the redis instance and create cluster.
-
-- 
