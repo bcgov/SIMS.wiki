@@ -15,7 +15,7 @@ N.B: ROOT means repository root directory
     - [OpenShift Infrastructure](#openshift-infrastructure)
     - [OpenShift Template files](#openshift-template-files)
       - [Database](#database)
-      - [Database Backups](#database-backups)
+        - [Backups](#backups)
     - [OpenShift Setup](#openshift-setup)
       - [Initial Setup](#initial-setup)
       - [SFTP Setup](#sftp-setup)
@@ -134,7 +134,7 @@ Under `ROOT/devops/openshift/database/`, all the database related template files
 - `redis-ha-deploy.yml`: Redis State-full-state deployment config template.
 - `redis-secrets.yml`: Redis secrets template.
 
-#### Database Backups
+##### Backups
 
 Under `ROOT/devops/openshift/database-backup`, all the OpenShift database backups related templates file are stored. The templates were copied and adapted from [BCDevOps backup-container](https://github.com/BCDevOps/backup-container).
 
