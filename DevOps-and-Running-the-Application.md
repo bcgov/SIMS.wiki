@@ -284,19 +284,19 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
 
 - Open the Query tool and run the below privilege assignment commands.
-`
-GRANT pg_read_all_settings TO "app_database_user";
 
-GRANT pg_read_all_stats TO "app_database_user";
+> > GRANT pg_read_all_settings TO "app_database_user";
 
-GRANT CONNECT ON DATABASE "SIMSDB" TO "app_database_user";
+> > GRANT pg_read_all_stats TO "app_database_user";
 
-GRANT USAGE ON SCHEMA sims TO "app_database_user";
+> > GRANT CONNECT ON DATABASE "SIMSDB" TO "app_database_user";
 
-GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "app_database_user";
+> > GRANT USAGE ON SCHEMA sims TO "app_database_user";
 
-GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
-`
+> > GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "app_database_user";
+
+> > GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
+
 
 ### Note: Additional commands to delete build and deploy containers for DB backup
 
@@ -318,19 +318,19 @@ GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
   - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
 
 - Open the Query tool and run the below revoke privilege assignment commands.
-`
-REVOKE pg_read_all_settings FROM "app_database_user";
 
-REVOKE pg_read_all_stats FROM "app_database_user";
+> > REVOKE pg_read_all_settings FROM "app_database_user";
 
-REVOKE CONNECT ON DATABASE "SIMSDB" FROM "app_database_user";
+> > REVOKE pg_read_all_stats FROM "app_database_user";
 
-REVOKE USAGE ON SCHEMA sims FROM "app_database_user";
+> > REVOKE CONNECT ON DATABASE "SIMSDB" FROM "app_database_user";
 
-REVOKE SELECT ON ALL TABLES IN SCHEMA sims FROM "app_database_user";
+> > REVOKE USAGE ON SCHEMA sims FROM "app_database_user";
 
-REVOKE USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims FROM "app_database_user";
-`
+> > REVOKE SELECT ON ALL TABLES IN SCHEMA sims FROM "app_database_user";
+
+> > REVOKE USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims FROM "app_database_user";
+
 
 ## Troubleshooting and Additional Context
 
