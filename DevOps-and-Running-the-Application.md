@@ -341,6 +341,21 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
  - Run `./backup.sh -s` to do a current backup of the db.
  - Run `./backup.sh -r patroni-master/SIMSDB -f <specific backup filename from the backup list>`, to restore the postgres SIMSDB from the specific backup file.
 
+ - Note: When a new patroni is spin up and restored by deleting the old Patroni including the PVC's then please follow the below troubleshooting.
+   - During the restore process, due to the mismatch in the database role previously created in patroni, the backup might have the old database role and the newly created will have the database role as app_database_user.
+   - Connect the new patroni using the local pgamin/dbweaver using the postgres user/pwd and run the below command. 
+   - > > > ALTER ROLE "app_database_user" RENAME TO "<Old_postgres_role>";
+   - > > > Old_postgres_role is the role name that is erroring when the restore was trying to run. If the name is not to be found, run `./backup.sh -r patroni-master/SIMSDB -f <specific backup filename from the backup list>`, it will throw an error stating the restore cannot be done with the role name not found. Note: Once you run the backup command, it might drop the 'SIMSDB' as the first command, so you may need to delete the old patroni and start again a new one.  
+   - Once the above role is rename is successful, run the restore, it should be successful. Try to run the below commands again to rename back the user to app_database_user with the changed new 'database-password' from openshift secrets 'patroni-creds'. 
+   - > > > ALTER ROLE "app_api_MUspRgoK"
+  RENAME TO "app_database_user";
+   - > > > ALTER ROLE "<Old_postgres_role>"
+WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
+
+   - Take a backup again `./backup.sh -s` to do a current backup of the db and remove any old backups, as it might have the old role.
+   - Verify the backup again by restoring.
+   - Sequential backups happening after this should have the new database role and it should work seamlessly.
+
 ### Patroni
  - The key commands you will want to be familiar with patronictl are:
    - failover
