@@ -20,3 +20,11 @@ Start by taking a look at the SIMS journey map. The journey map is a high-level 
 ![image](https://github.com/bcgov/SIMS/assets/56935198/dfee724c-fb2b-46c9-a28f-2365db46bbfc)
 
 [Download Journey Map (June 2023)](https://bcgov.sharepoint.com/:i:/t/03177/EbFVv0X699NMuQ1eSwDsLbEBf9nN16X1rcrFqOFjEZuf5A?e=jGheTn)
+
+## Onboarding with SIMS
+
+Please follow the SIMS onboarding quickstart guide, whether you are a new designer, developer, contractor, or a ministry SME joining the project.
+
+[SIMS onboarding quickstart guide](https://bcgov.sharepoint.com/:w:/t/03177/EZJUVxtLI7lBgQwctQAwzWUB52BUTrs9ZQV5tEbStkwGsA?e=WEOdlO)
+
+If you are not able to access the guide, please contact the Product Manager to get permissions.
