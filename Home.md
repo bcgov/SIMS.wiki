@@ -23,7 +23,7 @@ Start by taking a look at the SIMS journey map. The journey map is a high-level 
 
 ## Onboarding with SIMS
 
-Please follow the SIMS onboarding quickstart guide, whether you are a new designer, developer, contractor, or a ministry SME joining the project.
+Whether you are a new designer, developer, contractor, or a ministry SME joining the project -- please follow the SIMS onboarding quickstart guide to start.
 
 [SIMS Onboarding Quickstart Guide (July 2023)](https://bcgov.sharepoint.com/:w:/t/03177/EZJUVxtLI7lBgQwctQAwzWUB52BUTrs9ZQV5tEbStkwGsA?e=WEOdlO)
 
