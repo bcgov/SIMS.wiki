@@ -1,6 +1,6 @@
 # Design Research
 
-If you can't access the documents below, you'll need to ask for permission from the Product Manager (mod@gov.bc.ca). These documents are stored in the SIMS team channel and may require permission.
+If you can't access the documents below, you'll need to ask for permission from the Product Manager (mod@gov.bc.ca).
 
 ## Discovery
 
