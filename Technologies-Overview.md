@@ -20,7 +20,6 @@ Please find below some references to the main technologies being used on the app
 - Nestjs: https://docs.nestjs.com
 - TypeORM: https://typeorm.io
 - Camunda: https://camunda.com
-- Redis: https://redis.io/
 - Openshift: https://www.redhat.com/en/technologies/cloud-computing/openshift
 
 ### Testing
@@ -38,3 +37,4 @@ Please find below some references to the main database-related technologies bein
 
 - PostgreSQL: https://www.postgresql.org
 - Patroni: https://patroni.readthedocs.io/en/latest
+- Redis (Queue/caching): https://redis.io/
