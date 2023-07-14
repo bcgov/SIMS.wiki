@@ -25,6 +25,13 @@ Please find below some references to the main technologies being used on the app
 - Redis: https://redis.io/
 - Openshift: https://www.redhat.com/en/technologies/cloud-computing/openshift
 
+### Testing
+- jest: https://jestjs.io/docs/getting-started
+- https://github.com/ladjs/supertest
+
+## CI/CD
+- GitHub Actions: https://docs.github.com/en/actions
+
 ### Database
 
 A decision was made to use PostgreSQL as the main database for the project due to the large adoption of BC Gov projects. Alongside PostgreSQL, Patroni was adopted to provide a high availability database support.
