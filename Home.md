@@ -27,4 +27,4 @@ Whether you are a new designer, developer, contractor, or a ministry SME joining
 
 [SIMS Onboarding Quickstart Guide (July 2023)](https://bcgov.sharepoint.com/:w:/t/03177/EZJUVxtLI7lBgQwctQAwzWUB52BUTrs9ZQV5tEbStkwGsA?e=WEOdlO)
 
-_If you are not able to access the guide, please contact the Product Manager to get permissions. The guide is located in a private UIUX teams channel and it may require permissions to access._
+_If you are not able to access the guide, please contact the Product Manager to get permissions (mod@gov.bc.ca). The guide is located in a private UIUX teams channel and it may require permissions to access._
