@@ -1,8 +1,5 @@
 ## Frontend
 
-A decision was made to use Vue for the frontend due to the large adoption on BC Gov projects, alongside Typescript. Once Vue was the selected option there were ponderations about starting the project using Vue 2 vs Vue 3, and the final decision was to start with Vue 3.
-To deliver a basic UI/UX to the user, the project is using Prime Vue as a UI Framework because it is already supporting Vue 3 and have a nice set of components. The idea is to replace Prime Vue with Veutify (<https://vuetifyjs.com/en/introduction/roadmap/>) as soon as it reaches the alpha stage.
-
 Please find below some references to the main technologies being used on the application Frontend.
 
 - Typescript: https://www.typescriptlang.org
