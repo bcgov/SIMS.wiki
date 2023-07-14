@@ -23,6 +23,7 @@ Please find below some references to the main technologies being used on the app
 - Nestjs: v9 https://docs.nestjs.com
 - Camunda: v8 https://camunda.com
 - Redis: https://redis.io/
+- Openshift: https://www.redhat.com/en/technologies/cloud-computing/openshift
 
 ### Database
 
