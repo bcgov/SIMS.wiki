@@ -27,7 +27,7 @@ Please find below some references to the main technologies being used on the app
 
 ### Testing
 - jest: https://jestjs.io/docs/getting-started
-- https://github.com/ladjs/supertest
+- supertest: https://github.com/ladjs/supertest
 
 ## CI/CD
 - GitHub Actions: https://docs.github.com/en/actions
