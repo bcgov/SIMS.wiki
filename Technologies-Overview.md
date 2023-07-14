@@ -22,6 +22,7 @@ Please find below some references to the main technologies being used on the app
 - Node: v16 (<https://nodejs.org/en/>)
 - Nestjs: v9 (<https://docs.nestjs.com/>)
 - Camunda: v8 (<https://camunda.com/>)
+- Redis: https://redis.io/
 
 ### Database
 
