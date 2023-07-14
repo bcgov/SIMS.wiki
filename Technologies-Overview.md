@@ -6,7 +6,7 @@ Please find below some references to the main technologies being used on the app
 - Vuejs: https://v3.vuejs.org
 - Vuetify: https://vuetifyjs.com
 - Form.io: https://help.form.io/master/overview
-- PrimeVue: https://www.primefaces.org/primevue
+- PrimeVue: https://www.primefaces.org/primevue (used mainly for data tables, intended to be fully replaced by Vuetify once Vuetify is ready).
 
 ## Backend
 
