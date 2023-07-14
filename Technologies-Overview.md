@@ -18,6 +18,7 @@ Please find below some references to the main technologies being used on the app
 - Typescript: https://www.typescriptlang.org
 - Node: https://nodejs.org/en
 - Nestjs: https://docs.nestjs.com
+- TypeORM: https://typeorm.io
 - Camunda: https://camunda.com
 - Redis: https://redis.io/
 - Openshift: https://www.redhat.com/en/technologies/cloud-computing/openshift
@@ -36,5 +37,4 @@ A decision was made to use PostgreSQL as the main database for the project due t
 Please find below some references to the main database-related technologies being used on the application backend.
 
 - PostgreSQL: https://www.postgresql.org
-- TypeORM: https://typeorm.io
 - Patroni: https://patroni.readthedocs.io/en/latest
