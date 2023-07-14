@@ -6,10 +6,10 @@ To deliver a basic UI/UX to the user, the project is using Prime Vue as a UI Fra
 Please find below some references to the main technologies being used on the application Frontend.
 
 - Typescript: https://www.typescriptlang.org
-- Vuejs: v3 (https://v3.vuejs.org/)
-- Vuetify: v3 (https://vuetifyjs.com)
+- Vuejs: https://v3.vuejs.org
+- Vuetify: https://vuetifyjs.com
 - Form.io: https://help.form.io/master/overview
-- PrimeVue: v3 https://www.primefaces.org/primevue
+- PrimeVue: https://www.primefaces.org/primevue
 
 ## Backend
 
@@ -19,9 +19,9 @@ On top of Node, the project is using the Nestjs framework because it provides a 
 Please find below some references to the main technologies being used on the application backend.
 
 - Typescript: https://www.typescriptlang.org
-- Node: v16 https://nodejs.org/en
-- Nestjs: v9 https://docs.nestjs.com
-- Camunda: v8 https://camunda.com
+- Node: https://nodejs.org/en
+- Nestjs: https://docs.nestjs.com
+- Camunda: https://camunda.com
 - Redis: https://redis.io/
 - Openshift: https://www.redhat.com/en/technologies/cloud-computing/openshift
 
@@ -38,6 +38,6 @@ A decision was made to use PostgreSQL as the main database for the project due t
 
 Please find below some references to the main database-related technologies being used on the application backend.
 
-- PostgreSQL: <https://www.postgresql.org/>
-- TypeORM: <https://typeorm.io/>
-- Patroni: <https://patroni.readthedocs.io/en/latest/>
+- PostgreSQL: https://www.postgresql.org
+- TypeORM: https://typeorm.io
+- Patroni: https://patroni.readthedocs.io/en/latest
