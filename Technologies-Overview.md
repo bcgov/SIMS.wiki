@@ -37,4 +37,4 @@ Please find below some references to the main database-related technologies bein
 
 - PostgreSQL: https://www.postgresql.org
 - Patroni: https://patroni.readthedocs.io/en/latest
-- Redis (Queue/caching): https://redis.io/
+- Redis (Queue/caching): https://redis.io
