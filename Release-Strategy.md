@@ -84,6 +84,25 @@ git checkout -b release-v1.0.0-to-main-merge
 5. Merge using the `Create merge and commit` as mentioned also [release/hotfix section](#releasehotfix-temporary).
 6. Delete the release/hotfix branch.
 
+## Database Migrations
+
+For every release applying DB migrations, a rollback plan will be needed. To know the exact differences between production and release versions, the below folders from both tags can be compared.
+
+### GitHub URL with migrations. 
+https://github.com/bcgov/SIMS/tree/release_or_hotfix_tag/sources/packages/backend/apps/db-migrations/src/migrations
+
+For instance, the comparison between the below versions will result in the below image, where the highlighted green area represents the files added between the two versions.
+
+https://github.com/bcgov/SIMS/tree/v1.0.1-253/sources/packages/backend/apps/db-migrations/src/migrations
+and
+https://github.com/bcgov/SIMS/tree/v1.1.0-318/sources/packages/backend/apps/db-migrations/src/migrations
+
+
+![image](https://github.com/bcgov/SIMS/assets/61259237/1ef5e01d-9f86-47af-b547-d2a4883e3104)
+
+
+
+
 
 
 
