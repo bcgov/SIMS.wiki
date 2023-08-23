@@ -45,10 +45,11 @@ N.B: ROOT means repository root directory
 3. Keycloak realm
 4. [Docker](https://store.docker.com/search?type=edition&offering=community) (for local development only)
 5. Make cmd (for local development only - windows users) 
-  - 5.1 Install Chocolatey first in order to install 'make'. In a PowerShell terminal execute:
+  - 5.1 Install Chocolatey first in order to install 'make'. In a CMD terminal execute:
 ```
-Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "[System.Net.ServicePointManager]::SecurityProtocol = 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
 ```
+or refer to: https://docs.chocolatey.org/en-us/choco/setup
   - 5.2 Install make using the commmand: 
 ```
 choco install make
