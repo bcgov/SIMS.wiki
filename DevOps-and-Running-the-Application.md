@@ -75,8 +75,8 @@ choco install make
 ## For Camunda
 
 1. To make Camunda `make camunda` from sources
-2. run `npm i` from packages/workflows
-3. To deploy workflows `npm run deploy` from packages/workflows folder
+2. run `npm i` from packages/backend/workflows
+3. To deploy workflows `make deploy-camunda-definitions` from `SIMS/sources` or `npm run deploy` from packages/backend/workflows folder
 
 ## For Web (If not using `make local`)
 
