@@ -276,6 +276,7 @@ If the client type is `aest`, then the `addClientRoot` will translate the URL as
 * If you are the author of the PR avoid resolving the comments, instead reply to them to let the reviewer be aware of your thoughts.
 * If you are a reviewer try to mark the comments as resolved to help the PR author to identify easily what is still missing.
 * Comments and conversations on the PR are good to let everyone be aware of what is happening but a quick call can also save a lot of time.
+* Even if the ticket demands too many file changes, try to create small PRs to make it easier for reviewers to understand the changes. It also makes the PR review quicker.
 * Once a review is raised, a reviewer should do the best effort to try to find a good moment to start in the next 3 business hours. It does not mean finishing it in the 3 hours, just try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable.
 * PRs are about code review (**not people review**)
 * **Squash the commits before merging to keep the main timeline clean.**
