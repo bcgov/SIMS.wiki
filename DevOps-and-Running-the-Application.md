@@ -37,6 +37,7 @@ N.B: ROOT means repository root directory
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
     - [Redis](#redis)
+    - [Pod disruption budget and Pod replicas](pod-disruption-budget-and-pod-replicas)
 
 ## Prerequisites
 
@@ -397,3 +398,12 @@ WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
 #### Redis cluster failing to recover
 
 When redis cluster is failing to recover gracefully in the openshift environment, we have to re-deloy the redis instances and create cluster again to make redis up and running normally. Follow the given set of instructions to deploy the redis instance and create cluster.
+
+### Pod disruption budget and Pod replicas
+- All pods are created with 2 replicas and will go to a maximum of 10 replicas when load increases.
+- Pod disruption budget is set for all the deployment config pods (except the db backup container) with a maxUnavailable value of 1.
+- For the databases patroni and mongo has a maxUnavailable value of 1, but redis has a maxUnavailable of 2.
+- As per the configuration, when there is a drain of nodes or maintenance happening, only one node will be drained and the application will be live.
+- Sample PDB for our API is shown below:
+<img width="1006" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/a2860051-726c-4669-9f11-079ee1fd5d81">
+
