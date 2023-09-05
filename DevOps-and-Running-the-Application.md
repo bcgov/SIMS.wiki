@@ -37,7 +37,7 @@ N.B: ROOT means repository root directory
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
     - [Redis](#redis)
-    - [Pod disruption budget and Pod replicas](pod-disruption-budget-and-pod-replicas)
+    - [Pod disruption budget and Pod replicas](#pod-disruption-budget-and-pod-replicas)
 
 ## Prerequisites
 
