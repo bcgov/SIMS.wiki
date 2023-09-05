@@ -405,5 +405,4 @@ When redis cluster is failing to recover gracefully in the openshift environment
 - For the databases patroni and mongo has a maxUnavailable value of 1, but redis has a maxUnavailable of 2.
 - As per the configuration, when there is a drain of nodes or maintenance happening, only one node will be drained and the application will be live.
 - Sample PDB for our API is shown below:
-<img width="1006" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/a2860051-726c-4669-9f11-079ee1fd5d81">
-
+<img width="995" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/41807046-5123-4bbe-a896-e1dfbe19ea4e">
