@@ -40,7 +40,11 @@ In the event that temporary branches (e.g. release/hotfix) are under development
 
 ![image](https://github.com/bcgov/SIMS/assets/77353155/f680cd7c-f498-4363-975f-3eea7d38339b)
 
-4. Once the build is done it can be deployed as needed to DEV/TEST/PROD.
+4. Once the build is done, secrets can be deployed as needed to DEV/TEST/PROD if needed else skip to the next step (step 5).
+
+![image](https://github.com/bcgov/SIMS/assets/77353155/85efa038-0e70-4da7-87ae-4faa8cb12e0a)
+
+5. Once the build and secret deployment(only if needed) is done it can be deployed as needed to DEV/TEST/PROD.
 
 ![image](https://github.com/bcgov/SIMS/assets/77353155/1e49419c-41a8-48df-8407-b8f11f850903)
 
