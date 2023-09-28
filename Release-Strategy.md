@@ -38,11 +38,11 @@ In the event that temporary branches (e.g. release/hotfix) are under development
 
 3. Execute the GutHub action [Release - Build All](https://github.com/bcgov/SIMS/actions/workflows/release-build-all.yml) to generate the tag and the release build.
 
-![image](https://github.com/bcgov/SIMS/assets/77353155/1e49419c-41a8-48df-8407-b8f11f850903)
 
 4. Once the build is done it can be deployed as needed to DEV/TEST/PROD.
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/94164dad-a5b3-4672-8a76-7fb90cfbfabd)
+![image](https://github.com/bcgov/SIMS/assets/77353155/1e49419c-41a8-48df-8407-b8f11f850903)
 
 _Every new pull request merged into the release/hotfix branches will generate a new tag that can be deployed._
 
