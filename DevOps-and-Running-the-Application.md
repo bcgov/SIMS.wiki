@@ -261,10 +261,14 @@ This process will result in deleting all the redis data as we have to delete the
 
 Follow the given set of instructions to deploy the redis instance and create cluster.
 
-STEP 1: run the following command to delete the stateful set and other redis dependencies `make delete-redis NAMESPACE=$namespace`
+STEP 1: run the following command to delete the stateful set and other redis dependencies `make delete-redis NAMESPACE=$namespace` 
+
 STEP 2: Follow the instructions from the section above (Redis Setup) to setup redis.
+
 STEP 3: Restart queue-consumers and api. 
+
 STEP 4: If this activity is performed in DEV(!!ONLY DEV ENVIRONMENT!!) environment, please pause the schedulers used for file integrations. 
+
 
 ### Deploy API, Web, Workers, Queue-consumers
 
