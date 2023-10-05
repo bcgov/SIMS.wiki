@@ -399,6 +399,8 @@ WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
 
 When redis cluster is failing to recover gracefully in the openshift environment, we have to re-deloy the redis instances and create cluster again to make redis up and running normally. Follow the given set of instructions to deploy the redis instance and create cluster.
 
+STEP 1: run the following command to delete the stateful set and other redis dependencies `make delete-redis NAMESPACE=$namespace`
+
 ### Pod disruption budget and Pod replicas
 - All pods are created with 2 replicas and will go to a maximum of 10 replicas when load increases.
 - Pod disruption budget is set for all the deployment config pods (except the db backup container) with a maxUnavailable value of 1.
