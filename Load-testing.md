@@ -39,3 +39,9 @@
 - Every test can require sensitive information configuration. Look for files like `config.env.ts.sample` and follow the instructions.
 - Install K6 following the instructions here: https://k6.io/docs/get-started/installation
 - Execute one of the available tests. The list can be found in the `package.json` `scripts` section.
+
+### How a simple load test output looks like
+
+![image](https://github.com/bcgov/SIMS/assets/61259237/83053c55-7dd9-491c-b2e9-2fd14afd6b7e)
+
+To know more about these values please see: https://k6.io/docs/get-started/results-output/
