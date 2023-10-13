@@ -10,7 +10,7 @@
 - [K6](https://k6.io/docs/) will be used to execute the load tests to be created and be available in the GitHub repository.
 - The test scenarios should be available to be executed at any point.
 
-### Recommended reading to start the basics about the tests
+### Recommended reading to understand the basics about the tests
 
 - https://k6.io/docs/using-k6/k6-options
 - https://k6.io/docs/using-k6/test-lifecycle
