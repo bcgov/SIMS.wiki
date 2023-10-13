@@ -10,11 +10,6 @@
 - [K6](https://k6.io/docs/) will be used to execute the load tests to be created and be available in the GitHub repository.
 - The test scenarios should be available to be executed at any point.
 
-### Recommended reading to understand the basics about the tests
-
-- https://k6.io/docs/using-k6/k6-options
-- https://k6.io/docs/using-k6/test-lifecycle
-
 ### Reason to choose K6
 
 - It has an Open Souce version.
@@ -24,6 +19,11 @@
 - Tests can be written in javascript. "JavaScript is not generally well suited for high performance. To achieve maximum performance, the tool itself is written in Go, embedding a JavaScript runtime allowing for easy test scripting." (source https://k6.io/docs/).
   - The Javascript will be transpiled from Typescript keeping the overall test structure close to the other packages in SIMS.
 - More information can be found on the ticket that contains the initial effort to enable load testing #2407.
+
+### Recommended reading to understand the basics of the tests
+
+- https://k6.io/docs/using-k6/k6-options
+- https://k6.io/docs/using-k6/test-lifecycle
 
 # Source code structure
 
