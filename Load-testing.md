@@ -1,7 +1,9 @@
 # Goal
 
 - Anticipate possible production issues due to a high application load in main areas as much as possible.
+- Adjust PODs resources (CPU/Memory) and [HorizontalPodAutoscaler](https://docs.openshift.com/container-platform/3.11/dev_guide/pod_autoscaling.html#:~:text=A%20horizontal%20pod%20autoscaler%2C%20defined,replication%20controller%20or%20deployment%20configuration.) configurations.
 - Tests will initially be conducted on the DEV environment that has the same resources right now as production.
+- Tests will be initially executed from a local machine but they can also be executed from GitHub actions (K6 also has a [Cloud](https://k6.io/docs/results-output/real-time/cloud/) available to execute tests).
 
 ## Framework
 
@@ -23,3 +25,5 @@
 - Load tests are created under [sources/packages](https://github.com/bcgov/SIMS/tree/main/sources/packages).
 - The tests are created in specific folders using unique names that will later be used by [Webpack](https://webpack.js.org/) to create the javascript bundle to be executed.
 - Every new test scenario should have an associated `npm` command, for instance, `npm run application-submission`.
+
+## How to run a load
