@@ -26,4 +26,11 @@
 - The tests are created in specific folders using unique names that will later be used by [Webpack](https://webpack.js.org/) to create the javascript bundle to be executed.
 - Every new test scenario should have an associated `npm` command, for instance, `npm run application-submission`.
 
-## How to run a load
+## How to run a load test
+
+- Download the SIMS repository.
+- Navigate to the folder sources/packages/load-test
+- Execute `npm i`.
+- Every test can require sensitive information configuration. Look for files like `config.env.ts.sample` and follow the instructions.
+- Install K6 following the instructions here: https://k6.io/docs/get-started/installation
+- Execute one of the available tests. The list can be found in the `package.json` `scripts` section.
