@@ -32,9 +32,22 @@ In the event that temporary branches (e.g. release/hotfix) are under development
 Step 1: Create a new branch from target branch where your cherry picked commit must go into. 
 e.g. If you need to cherry-pick a commit from main branch into release branch, create a new branch from release branch.
 
-Step: Go to VS Code IDE and find the commit to cherry-pick and right click on the commit. Click on source control on the left side and expand the branches accordion to find the commit.
+Step 2: Go to VS Code IDE and find the commit to cherry-pick and right click on the commit and then execute the cherry pick. 
+Click on source control on the left side and expand the branches accordion to find the commit.
+
+To find commit and right click:
 
 ![image](https://github.com/bcgov/SIMS/assets/54600590/56fb539e-b726-48ee-9145-b78464d0deca)
+
+To execute cherry-pick
+
+![image](https://github.com/bcgov/SIMS/assets/54600590/c289dec9-ceec-490f-8b20-8d8aec4cc194)
+
+![image](https://github.com/bcgov/SIMS/assets/54600590/5a1462a8-6258-4971-be9e-e769f4a70dfd)
+
+
+Step 3: Once step 2 is done, the commit will become the part of new branch. So just push the commit to origin.
+
 
 
 ## How to start a release/hotfix
