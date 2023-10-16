@@ -29,6 +29,14 @@ Once the release/hotfix is deployed it should be merged back to the `main branch
 
 In the event that temporary branches (e.g. release/hotfix) are under development/stabilization and some feature/commit must be moved between them, the expectation is that a new branch should be created from the target branch and the git cherry-pick must be executed, to then allow a pull request to be created, reviewed and merged into the target branch using `Create merge and commit`.
 
+Step 1: Create a new branch from target branch where your cherry picked commit must go into. 
+e.g. If you need to cherry-pick a commit from main branch into release branch, create a new branch from release branch.
+
+Step: Go to VS Code IDE and find the commit to cherry-pick and right click on the commit. Click on source control on the left side and expand the branches accordion to find the commit.
+
+![image](https://github.com/bcgov/SIMS/assets/54600590/56fb539e-b726-48ee-9145-b78464d0deca)
+
+
 ## How to start a release/hotfix
 
 1. Decide which tag from the `main` branch will be used to create the release/hotfix.
