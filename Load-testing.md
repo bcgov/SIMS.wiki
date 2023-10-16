@@ -18,7 +18,7 @@
 - Extensive documentation and articles about it.
 - Tests can be written in javascript. "JavaScript is not generally well suited for high performance. To achieve maximum performance, the tool itself is written in Go, embedding a JavaScript runtime allowing for easy test scripting." (source https://k6.io/docs/).
   - The Javascript will be transpiled from Typescript keeping the overall test structure close to the other packages in SIMS.
-- More information can be found on the ticket that contains the initial effort to enable load testing #2407.
+- More information can be found on the ticket that contains the initial effort to enable load testing [#2407](https://github.com/bcgov/SIMS/pull/2407).
 
 ### Recommended reading to understand the basics of the tests
 
