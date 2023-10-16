@@ -37,7 +37,7 @@ Click on source control on the left side and expand the branches accordion to fi
 
 To find commit and right click:
 
-![image](https://github.com/bcgov/SIMS/assets/54600590/2c5a9822-99cf-4648-b514-1949c912fc3b)
+![image](https://github.com/bcgov/SIMS/assets/54600590/4886eafe-e54b-44fe-88e3-76550bb5d4c9)
 
 To execute cherry-pick
 
