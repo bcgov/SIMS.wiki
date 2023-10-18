@@ -29,7 +29,7 @@
 
 - Load tests are created under [sources/packages/load-test](https://github.com/bcgov/SIMS/tree/main/sources/packages/load-test).
 - The tests are created in specific folders using unique names that will later be used by [Webpack](https://webpack.js.org/) to create the javascript bundle to be executed.
-- Every new test scenario should have an associated `npm` command, for instance, `npm run application-submission`.
+- Every new test scenario should have an associated `npm` command, for instance, `npm run form-io-application-submission`.
 
 ## How to run a load test
 
