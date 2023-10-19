@@ -5,7 +5,7 @@ For B.C. Government or PSFS related acronyms, visit the [Acronyms](https://gww.a
 | **Acronym/Term** | **Meaning** | **Context/Notes** |
 | --- | --- | --- |
 | AEM | **Adobe Experience Manager** | Software used to create the FT application form.Content management system primarily used by StudentAidBC to build the forms for the current student loan application. |
-| AEST | **Ministry of Advanced Education, Skills and Training** | Current acronym for our ministry. Pronounced &#39;aced&#39;. |
+| AEST | **Ministry of Advanced Education, Skills and Training** | Previous acronym for our ministry. Pronounced &#39;aced&#39;. |
 | ASAP | **Association of Student Award Personnel** | Provincial professional association representing B.C.&#39;s public post secondary institution financial aid officers (FAOs). Have an annual AGM the branch attends and presents to as stakeholders. |
 | ATBC | **Assistive Technology BC** | SIMS connects with ATBC to help verify permanent disability status for students. We pass data to them but they will verify it and potentially give the students an effective date for PD status as some status' can be a temporary disability (e.g. broken arm). |
 | Attestation | **Attestation Form** | A form that witnesses a student loan applicant is who they say they are. This is required for people who want to apply for a student loan for part time studies IF they do not have a Photo BC Services Card.A person with an attestation has an identity Level of Assurance (LOA) of 2. |
