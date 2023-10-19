@@ -1,6 +1,6 @@
 # General
 
-For B.C. Government or AEST related acronyms, visit the [Acronyms](https://gww.aestintra.gov.bc.ca/resources/new-employees/acronyms) page on the ministry intranet.
+For B.C. Government or PSFS related acronyms, visit the [Acronyms](https://gww.aestintra.gov.bc.ca/resources/new-employees/acronyms) page on the ministry intranet.
 
 | **Acronym/Term** | **Meaning** | **Context/Notes** |
 | --- | --- | --- |
