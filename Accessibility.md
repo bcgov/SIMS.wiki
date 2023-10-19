@@ -23,6 +23,6 @@ Content within the SIMS is written in plain language for a grade 6 reading level
 An accessibility audit of our system and applications are reviewed by an accessibility expert from GDX. The findings are added to the reports below and solutions are implemented after. The same solutions are applied to the remaining users and portals to create a consistent user experience.
 
 * [Accessibility Audit for Institution Portal (March 2022)](https://bcgov.sharepoint.com/:b:/t/03177/EaxxsbP6c3lGgbyh7feSXJcBrzQvkRgfN6Hjr5eNkvi0XA?e=CTfdok)
-* Accessibility Audit for Student Portal (July 2023)
+* [Accessibility Audit for Student Portal (July 2023)](https://bcgov.sharepoint.com/:b:/r/teams/03177/Shared%20Documents/UIUX/07%20-%20Accessibility/Accessibility%20Audit%20(GDX)/22-059A1_StudentAidBC_Accessibility_Audit_due%20for%20signature.pdf?csf=1&web=1&e=zuMFXM)
 
 _If you can't access the audit reports, you'll need to ask for permission from someone on the SIMS team or lynn.nguyen@gov.bc.ca. These documents are stored in the SIMS team channel._
