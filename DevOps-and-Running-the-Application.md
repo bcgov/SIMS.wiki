@@ -35,9 +35,8 @@ N.B: ROOT means repository root directory
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Patroni Backup and Restore](#patroni-backup-and-restore)
     - [Patroni](#patroni)
-    - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
     - [Some Additional Commands](#some-additional-commands)
-    - [Redis](#redis)
+    - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
     - [Pod disruption budget and Pod replicas](#pod-disruption-budget-and-pod-replicas)
 
 ## Prerequisites
