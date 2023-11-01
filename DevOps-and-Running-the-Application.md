@@ -395,7 +395,16 @@ WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
 
 ### Redis cluster failing to recover
 
-When redis cluster is failing to recover gracefully in the openshift environment, we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
+#### Partial cluster failure recovery
+
+When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster. Please follow the below commands
+
+ - STEP 1: run the following command to tell one Redis node to connect to another node and join the cluster.  `make redis-cluster-meet NAMESPACE=$namespace` 
+
+ - STEP 3: Restart queue-consumers.
+
+#### Total cluster failure recovery
+When partial cluster failure recovery in the above steps didnt work and the redis nodes are unable to connect the cluster we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
 
 Note: This is just a temporary solution as we do not have a permanent solution in place to recover the redis cluster. 
 This process will result in deleting all the redis data as we have to delete the stateful set.
