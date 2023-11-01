@@ -37,6 +37,8 @@ N.B: ROOT means repository root directory
     - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
     - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
+      - [Partial cluster failure recovery](#partial-cluster-failure-recovery)
+      - [Total cluster failure recovery](#total-cluster-failure-recovery)
     - [Pod disruption budget and Pod replicas](#pod-disruption-budget-and-pod-replicas)
 
 ## Prerequisites
