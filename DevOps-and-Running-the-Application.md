@@ -27,7 +27,6 @@ N.B: ROOT means repository root directory
           - [Deploy Forms](#deploy-forms)
         - [Formio Definition Deployment](#formio-definition-deployment)
       - [Redis Setup](#redis-setup)
-      - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
       - [Database Backups](#database-backups)
         - [Assign Privileges for Database User for Backup and restore](#assign-privileges-for-database-user-for-backup-and-restore)
@@ -36,6 +35,7 @@ N.B: ROOT means repository root directory
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Patroni Backup and Restore](#patroni-backup-and-restore)
     - [Patroni](#patroni)
+    - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
     - [Some Additional Commands](#some-additional-commands)
     - [Redis](#redis)
     - [Pod disruption budget and Pod replicas](#pod-disruption-budget-and-pod-replicas)
@@ -252,24 +252,6 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Make sure that all the redis pods are up and running before initializing the cluster - `make init-redis-cluster`
   - When prompted, type 'yes'
 
-#### Redis cluster failing to recover
-
-When redis cluster is failing to recover gracefully in the openshift environment, we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
-
-Note: This is just a temporary solution as we do not have a permanent solution in place to recover the redis cluster. 
-This process will result in deleting all the redis data as we have to delete the stateful set.
-
-Follow the given set of instructions to deploy the redis instance and create cluster.
-
- - STEP 1: run the following command to delete the stateful set and other redis dependencies `make delete-redis NAMESPACE=$namespace` 
-
- - STEP 2: Follow the instructions from the section above (Redis Setup) to setup redis.
-
- - STEP 3: Restart queue-consumers and api. 
-
- - STEP 4: If this activity is performed in DEV(!!ONLY DEV ENVIRONMENT!!) environment, please pause the schedulers used for file integrations. 
-
-
 ### Deploy API, Web, Workers, Queue-consumers
 
 - Run Github action `Release - Deploy` to deploy the API Web Workers Queue-consumers in the namespace. 
@@ -412,6 +394,22 @@ WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
 
 - Delete the resources associate with Mongo database (PVCs are not deleted): `oc-db-backup-delete-mongodb`
 
+### Redis cluster failing to recover
+
+When redis cluster is failing to recover gracefully in the openshift environment, we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
+
+Note: This is just a temporary solution as we do not have a permanent solution in place to recover the redis cluster. 
+This process will result in deleting all the redis data as we have to delete the stateful set.
+
+Follow the given set of instructions to deploy the redis instance and create cluster.
+
+ - STEP 1: run the following command to delete the stateful set and other redis dependencies `make delete-redis NAMESPACE=$namespace` 
+
+ - STEP 2: Follow the instructions from the section above (Redis Setup) to setup redis.
+
+ - STEP 3: Restart queue-consumers and api. 
+
+ - STEP 4: If this activity is performed in DEV(!!ONLY DEV ENVIRONMENT!!) environment, please pause the schedulers used for file integrations. 
 
 ### Pod disruption budget and Pod replicas
 - All pods are created with 2 replicas and will go to a maximum of 10 replicas when load increases.
