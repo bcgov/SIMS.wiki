@@ -401,7 +401,7 @@ WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
 
 When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster. Please follow the below make commands.
 
- - STEP 1: run the following command to tell one Redis node to connect to another node and join the cluster.  `make redis-cluster-meet NAMESPACE=$namespace` 
+ - STEP 1: run the following Github action `Env Setup - Redis recovery in Openshift` 
 
  - STEP 2: Restart queue-consumers.
 
