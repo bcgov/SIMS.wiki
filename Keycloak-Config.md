@@ -355,6 +355,25 @@ For every group, the specific roles must be configured under the specific client
 
 ![image](https://user-images.githubusercontent.com/61259237/215215072-ad6b93f5-d931-46a2-b935-42461b7e9ef7.png)
 
+## Load test gateway (!!STRICTLY FOR DEV ENVIRONMENT ONLY!!)
+
+- Create the client as below.
+
+![image](https://user-images.githubusercontent.com/61259237/215003804-827aeade-6a59-4bda-9ad1-7402fbc5fdff.png)
+
+- Set the below properties
+    - Access Type: public
+    - Valid Redirect URIs:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - http://localhost:8080/* (do not add it for PROD)
+    - Web Origins:
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - http://localhost:8080 (do not add it for PROD)
+    - Backchannel Logout Session Required: false
+- Configure Client Scopes as shown below.
+
+![image](https://user-images.githubusercontent.com/61259237/215215072-ad6b93f5-d931-46a2-b935-42461b7e9ef7.png)
+
 ## Allowing duplicated user emails
 
 Out-of-box Keycloak is configured to prevent two users to be created using the same email. If the second user is tried to be created and the same email is already associated with a different user, the below error will be displayed on the screen.
