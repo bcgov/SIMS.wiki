@@ -366,9 +366,12 @@ For every group, the specific roles must be configured under the specific client
     - Service Accounts Enabled: ON
     - Valid Redirect URIs:
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+- Make sure in credentials tab the right client authenticator is selected
+![image](https://github.com/bcgov/SIMS/assets/54600590/bbc1b547-a086-497c-95f7-7a7025bc6e07)
+
 - Configure Client Scopes as shown below.
 
-![image](https://user-images.githubusercontent.com/61259237/215215072-ad6b93f5-d931-46a2-b935-42461b7e9ef7.png)
+![image](https://github.com/bcgov/SIMS/assets/54600590/ecf1afb3-f688-4d73-b36a-ce00ae0e561d)
 
 ## Allowing duplicated user emails
 
