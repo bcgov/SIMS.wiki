@@ -52,9 +52,9 @@ Load tests for workflow happen through load-test-gateway a non prod environment 
 
 - Please go though the above section [How to run a load test](#How-to-run-a-load-test) to have k6 installed in your machine and source code downloaded from sims repository.
 - Make sure that following properties are set to right values in `config.env.ts`(rename the sample file)
-* KEY_CLOAK_TOKEN_URL
-* BASE_LOAD_TEST_GATEWAY_URL(To run a load test use a non prod openshift environment)
-* LOAD_TEST_GATEWAY_CLIENT_SECRET(This secret will be available in keycloak for the client `load-test-gateway`)
+    KEY_CLOAK_TOKEN_URL
+    BASE_LOAD_TEST_GATEWAY_URL(To run a load test use a non prod openshift environment)
+    LOAD_TEST_GATEWAY_CLIENT_SECRET(This secret will be available in keycloak for the client `load-test-gateway`)
 - Navigate to the folder sources/packages/load-test
 - Execute `npm i`.
 - Execute `npm run workflow-assessment-submission`
