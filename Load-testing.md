@@ -50,7 +50,11 @@ To know more about these values please see: https://k6.io/docs/get-started/resul
 Running workflow load test means, load testing the whole workflow process ecosystem which has camunda workflows, workers and the sims database. 
 Load tests for workflow happen through load-test-gateway a non prod environment application which hosts APIs which are used by K6 framework to load test.
 
-- Please go though the above section [How to run a load test](#How-to-run-a-load-test) to have k6 installed in your machine and source code is downloaded from sims repository.
+- Please go though the above section [How to run a load test](#How-to-run-a-load-test) to have k6 installed in your machine and source code downloaded from sims repository.
+- Make sure that following properties are set to right values in `config.env.ts`(rename the sample file)
+* KEY_CLOAK_TOKEN_URL
+* BASE_LOAD_TEST_GATEWAY_URL(To run a load test use a non prod openshift environment)
+* LOAD_TEST_GATEWAY_CLIENT_SECRET(This secret will be available in keycloak for the client `load-test-gateway`)
 - Navigate to the folder sources/packages/load-test
 - Execute `npm i`.
 - Execute `npm run workflow-assessment-submission`
