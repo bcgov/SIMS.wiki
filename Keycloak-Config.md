@@ -244,6 +244,15 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - Name: sims-api-audience
             - Mapper Type: Audience
             - Included Custom Audience: sims-api
+- load-test-gateway-audience-scope(!!STRICTLY FOR DEV ENVIRONMENT ONLY!!)
+    - Settings
+        - Name: load-test-gateway-audience-scope
+        - Protocol: openid-connect
+    - Mappers
+        - load-test-gateway
+            - Name: load-test-gateway
+            - Mapper Type: Audience
+            - Included Custom Audience: load-test-gateway
 
 ## Allowing mononymous names
 
