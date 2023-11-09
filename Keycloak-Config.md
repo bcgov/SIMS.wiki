@@ -359,17 +359,13 @@ For every group, the specific roles must be configured under the specific client
 
 - Create the client as below.
 
-![image](https://user-images.githubusercontent.com/61259237/215003804-827aeade-6a59-4bda-9ad1-7402fbc5fdff.png)
+![image](https://github.com/bcgov/SIMS/assets/54600590/78aab97e-9945-491e-991f-c929f85640b6)
 
 - Set the below properties
-    - Access Type: public
+    - Access Type: confidential
+    - Service Accounts Enabled: ON
     - Valid Redirect URIs:
         - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
-        - http://localhost:8080/* (do not add it for PROD)
-    - Web Origins:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
-        - http://localhost:8080 (do not add it for PROD)
-    - Backchannel Logout Session Required: false
 - Configure Client Scopes as shown below.
 
 ![image](https://user-images.githubusercontent.com/61259237/215215072-ad6b93f5-d931-46a2-b935-42461b7e9ef7.png)
