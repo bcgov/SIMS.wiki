@@ -45,3 +45,12 @@
 ![image](https://github.com/bcgov/SIMS/assets/61259237/83053c55-7dd9-491c-b2e9-2fd14afd6b7e)
 
 To know more about these values please see: https://k6.io/docs/get-started/results-output/
+
+## How to run workflow load test
+Running workflow load test means, load testing the whole workflow process ecosystem which has camunda workflows, workers and the sims database. 
+Load tests for workflow happen through load-test-gateway a non prod environment application which hosts APIs which are used by K6 framework to load test.
+
+- Please go though the above sections to have k6 installed in your machine and source code is downloaded from sims repository.
+- Navigate to the folder sources/packages/load-test
+- Execute `npm i`.
+- Execute `npm run workflow-assessment-submission`
