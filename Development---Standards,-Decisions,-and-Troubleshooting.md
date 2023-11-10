@@ -4,7 +4,7 @@ This page is intended to define decisions about code, patterns and whatever else
 
 ### Setup for DevOps
 
-To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/blob/main/docs/howto/devops.md).
+To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/wiki/DevOps-and-Running-the-Application#devops).
 
 * OpenShift
 * Keyclock
