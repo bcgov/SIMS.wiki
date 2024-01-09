@@ -103,6 +103,7 @@ git pull
 git checkout main
 git pull
 git checkout -b release-v1.0.0-to-main-merge
+git merge release/v1.0.0
 ```
 3. Resolve any merge conflicts
 4. Request the approvals for the pull request.
