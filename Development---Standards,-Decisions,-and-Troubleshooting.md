@@ -20,7 +20,7 @@ To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/wiki/D
 * [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) (optional but recommended)
 * [JavaScript Debugger (Nightly)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug-nightly)
 * [SQL Formatter](https://marketplace.visualstudio.com/items?itemName=adpyke.vscode-sql-formatter)
-* [YAML] (https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) - Plugin to format YAML files
+* [YAML]([YAML] (https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)) - Plugin to format YAML files
 
 ### VS Code settings to use LF for end of line as default
 
