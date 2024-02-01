@@ -260,6 +260,18 @@ try {
   // Do something else.
 }
 ```
+#### Add a `cause` when appropriate:
+When catching an error and throwing a higher lever error, add a cause. This way the line where the origin was thrown will be logged as well.
+```typescript
+    try {
+      // Do something...
+    } catch (error: unknown) {
+      throw new Error(
+        "Error while doing xyz.",
+        { cause: error },
+      );
+    }
+```
 
 ## Adding client root
 * When calling an API from the vue, to add the client root, call `addClientRoot`, as shown below.
