@@ -181,6 +181,35 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Deploy Patroni: `make oc-deploy-patroni`
 
+#### Assign privileges for Database user
+
+- Connect the openshift terminal using the openshift token.
+- Go to the appropriate project `oc project $(NAMESPACE)`
+- Connect patroni service using the port-forward command `oc port-forward services/patroni-master 5453:5432`
+- Go to your local pgadmin/DbWeaver applications in your local machine and connect the database using the below connection parameters
+  - Host name - localhost
+  - Port - 5433 
+  - Database - SIMSDB
+  - Username - postgres
+  - Password -  Login to openshift -> go to the assigned Namespace -> Secrets -> patroni-creds -> Copy superuser-password
+  - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
+
+- Open the Query tool and run the below privilege assignment commands.
+
+> > GRANT pg_read_all_settings TO "app_database_user";
+
+> > GRANT pg_read_all_stats TO "app_database_user";
+
+> > GRANT CONNECT ON DATABASE "SIMSDB" TO "app_database_user";
+
+> > GRANT USAGE ON SCHEMA sims TO "app_database_user";
+
+> > GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "app_database_user";
+
+> > GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
+
+> > GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA sims TO "app_database_user
+
 #### SFTP Setup
 
 - Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
@@ -274,67 +303,11 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 - Deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy`
 
-#### Assign privileges for Database user for backup and restore
-
-- Connect the openshift terminal using the openshift token.
-- Go to the appropriate project `oc project $(NAMESPACE)`
-- Connect patroni service using the port-forward command `oc port-forward services/patroni-master 5453:5432`
-- Go to your local pgadmin/DbWeaver applications in your local machine and connect the database using the below connection parameters
-  - Host name - localhost
-  - Port - 5433 
-  - Database - SIMSDB
-  - Username - postgres
-  - Password -  Login to openshift -> go to the assigned Namespace -> Secrets -> patroni-creds -> Copy superuser-password
-  - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
-
-- Open the Query tool and run the below privilege assignment commands.
-
-> > GRANT pg_read_all_settings TO "app_database_user";
-
-> > GRANT pg_read_all_stats TO "app_database_user";
-
-> > GRANT CONNECT ON DATABASE "SIMSDB" TO "app_database_user";
-
-> > GRANT USAGE ON SCHEMA sims TO "app_database_user";
-
-> > GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "app_database_user";
-
-> > GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
-
-
 ### Note: Additional commands to delete build and deploy containers for DB backup
 
 - Delete backup build for Postgres: `make oc-db-backup-patroni-simsdb-build-delete`
 
 - Delete deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy-delete`
-
-#### Revoke privileges for Database user for backup and restore
-
-- Connect the openshift terminal using the openshift token.
-- Go to the appropriate project `oc project $(NAMESPACE)`
-- Connect patroni service using the port-forward command `oc port-forward services/patroni-master 5453:5432`
-- Go to your local pgadmin/DbWeaver applications in your local machine and connect the database using the below connection parameters
-  - Host name - localhost
-  - Port - 5433 
-  - Database - SIMSDB
-  - Username - postgres
-  - Password -  Login to openshift -> go to the assigned Namespace -> Secrets -> patroni-creds -> Copy superuser-password
-  - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
-
-- Open the Query tool and run the below revoke privilege assignment commands.
-
-> > REVOKE pg_read_all_settings FROM "app_database_user";
-
-> > REVOKE pg_read_all_stats FROM "app_database_user";
-
-> > REVOKE CONNECT ON DATABASE "SIMSDB" FROM "app_database_user";
-
-> > REVOKE USAGE ON SCHEMA sims FROM "app_database_user";
-
-> > REVOKE SELECT ON ALL TABLES IN SCHEMA sims FROM "app_database_user";
-
-> > REVOKE USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims FROM "app_database_user";
-
 
 ## Troubleshooting and Additional Context
 
