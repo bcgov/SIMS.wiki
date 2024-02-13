@@ -208,7 +208,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 > > GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
 
-> > GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA sims TO "app_database_user
+> > GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA sims TO "app_database_user";
 
 #### SFTP Setup
 
