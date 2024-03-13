@@ -18,6 +18,14 @@ For instance, in the below DMN, the last two rows were duplicated from the previ
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/0ef144bc-b87a-4aa4-94fc-9ec5cbbee827)
 
+### Copy and rename the below form.io definitions
+1. `sfaa2023-24.json` to `sfaa2024-25.json`.
+2. `supportingusersparent2022-2023.json` to `supportingusersparent2024-2025.json`.
+3. `supportinguserspartner2022-2023.json` to `supportinguserspartner2024-2025.json`.
+4. Update the name and path to reflect the new program year in the above forms, as shown below.
+
+![image](https://github.com/bcgov/SIMS/assets/61259237/33f04b2d-055e-43c4-8102-0e2dda1765a9)
+
 ## Reference tickets
 
 - [#2705 - Program Year 24/25 Updates](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/2705)
