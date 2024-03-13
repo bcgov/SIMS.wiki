@@ -26,8 +26,7 @@ For instance, in the below DMN, the last two rows were duplicated from the previ
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/33f04b2d-055e-43c4-8102-0e2dda1765a9)
 
-### Create the new program year entry in DB.
-
+### Create the new program year entry in DB
 Create a migration to insert the new Program Year record in `sims.program_years`.
 - program_year: 2024-2025
 - program_year_desc: Study starting between August 01, 2024 and July 31, 2025
@@ -39,6 +38,15 @@ Create a migration to insert the new Program Year record in `sims.program_years`
 - partner_form_name: supportinguserspartner2024-2025
 - program_year_prefix: 2024
 - max_lifetime_bc_loan_amount: 50000
+
+### Create a new suite of E2E tests for the new program year
+
+1. Duplicate the folder from sources\packages\backend\workflow\test\2023-2024 and rename it to 2024-2025.
+2. Update the const under sources\packages\backend\workflow\test\2024-2025\constants\program-year.constants.ts to 2024-2025
+3. Ensure that all tests are passing for the new program year.
+4. Ensure new student applications can be submitted selecting the new program year and has its NOA generated.
+5. Ensure supporting users can submit information for a new Student Application created for the new program year.
+
 
 ## Reference tickets
 
