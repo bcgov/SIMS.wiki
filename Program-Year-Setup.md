@@ -26,6 +26,20 @@ For instance, in the below DMN, the last two rows were duplicated from the previ
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/33f04b2d-055e-43c4-8102-0e2dda1765a9)
 
+### Create the new program year entry in DB.
+
+Create a migration to insert the new Program Year record in `sims.program_years`.
+- program_year: 2024-2025
+- program_year_desc: Study starting between August 01, 2024 and July 31, 2025
+- form_name: SFAA2024-25
+- is_active: true
+- start_date: 2024-08-01
+- end_date: 2025-07-31
+- parent_form_name: supportingusersparent2024-2025
+- partner_form_name: supportinguserspartner2024-2025
+- program_year_prefix: 2024
+- max_lifetime_bc_loan_amount: 50000
+
 ## Reference tickets
 
 - [#2705 - Program Year 24/25 Updates](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/2705)
