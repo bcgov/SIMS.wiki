@@ -10,6 +10,14 @@ The example below will assume that the current program year is 2023-2024 and the
 3. Ensure to update the internal variable names previously referencing the source year (`name`, `processRef`, and `id`) on the above BPMNs. Please see the example below.
 ![image](https://github.com/bcgov/SIMS/assets/61259237/15759e57-5bfa-46bf-8fcc-61f34f2d6ab2)
 
+### Add new 2024-2025 Values in the DMN tables (copy existing 2023-2024 values)
+1. Open the file `fulltime-assessment-decisions.dmn` and for every program year-related condition entry a new one for the new program year.
+2. Repeat the same for the `parttime-assessment-decisions.dmn`.
+
+For instance, in the below DMN, the last two rows were duplicated from the previous year. The tool allows copy and paste the entire rows, no need to copy the values of the individual columns.
+
+![image](https://github.com/bcgov/SIMS/assets/61259237/0ef144bc-b87a-4aa4-94fc-9ec5cbbee827)
+
 ## Reference tickets
 
 - [#2705 - Program Year 24/25 Updates](https://app.zenhub.com/workspaces/student-information-management-system-5fce9df5aa1b45000e937014/issues/gh/bcgov/sims/2705)
