@@ -283,19 +283,22 @@ If the client type is `aest`, then the `addClientRoot` will translate the URL as
 ## PR review
 
 ### General
-* PR title must follow the pattern "#<Ticket_number> - Nice Description (#<PR Number>)".
-* Add appropriate labels that also indicate the applications being impacted by the PR, for instance, `SIMS Api` or `Queue-Consumers`.
-* Connect the issue using the button "Connect Issue", if not available install the Chrome Extension [ZenHub for GitHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) or similar.
-* If you are the author of the PR avoid resolving the comments, instead reply to them to let the reviewer be aware of your thoughts.
-* If you are a reviewer try to mark the comments as resolved to help the PR author to identify easily what is still missing.
-* Comments and conversations on the PR are good to let everyone be aware of what is happening but a quick call can also save a lot of time.
-* Even if the ticket demands too many file changes, try to create small PRs to make it easier for reviewers to understand the changes. It also makes the PR review quicker.
-* Once a review is raised, a reviewer should do the best effort to try to find a good moment to start in the next 3 business hours. It does not mean finishing it in the 3 hours, just try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable.
-* PRs are about code review (**not people review**)
-* **Squash the commits before merging to keep the main timeline clean.**
-* Delete the branch after the merge is done (after merged **do not reuse the branch**).
-
-![image](https://user-images.githubusercontent.com/61259237/158855135-7a7a6d25-88f5-44c0-9d92-4416dbfc6805.png)
+- PR title must follow the pattern "#<Ticket_number> - Nice Description (#<PR Number>)".
+- Add appropriate labels that also indicate the applications being impacted by the PR, for instance, `SIMS Api` or `Queue-Consumers`.
+- Connect the issue using the button "Connect Issue", if not available install the Chrome Extension [ZenHub for GitHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) or similar.
+- If you are the author of the PR avoid resolving the comments, instead reply to them to let the reviewer be aware of your thoughts.
+- If you are a reviewer try to mark the comments as resolved to help the PR author to identify easily what is still missing.
+- Comments and conversations on the PR are good to let everyone be aware of what is happening but a quick call can also save a lot of time.
+- Even if the ticket demands too many file changes, try to create small PRs to make it easier for reviewers to understand the changes. It also makes the PR review quicker.
+- Once a review is raised, three reviewers are expected to be assigned to provide feedback and approve it.
+  - The developers should take turns associating themselves across the PR and trying to balance the workload.
+  - Ideally, 3 developers should be associated with the PR within an hour after it was raised and posted in the DEV Teams chat. The commitment is not to have the review finalized within one hour, it is about having developers associated with the review.
+  - The team, as it is right now, will have two main reviewers assigned.
+  - The 3 reviewers group must contain at least one main reviewer plus 2 developers.
+  - The main reviewers should do the review after the other 2 reviewers provided the feedback. The idea is that the review level achieves a point where we have more main reviewers or a main reviewer is no longer needed.
+  - The first reviewer should do the best effort to try to find a good moment to start in the next 3 business hours. It does not mean finishing it in the 3 hours, just try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable. The goal is to allow the PR owner to start working on possible modifications sooner rather than later.
+- PRs are about code review (**not people review**).
+- Delete the branch after the merge is done (after merging **do not reuse the branch**).
 
 ### Migration Rollback Scripts
 The rollback scripts must be tested prior to PR creation.
