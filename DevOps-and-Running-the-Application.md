@@ -374,9 +374,11 @@ WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
 
 When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster. Please follow the below make commands.
 
- - STEP 1: run the following Github action `Env Setup - Redis recovery in Openshift` 
+ - Step 1: Bring down the slave pods: Make the redis pods from 6 to 3 by into openshift.
 
- - STEP 2: Restart queue-consumers.
+ - STEP 2: run the following Github action `Env Setup - Redis recovery in Openshift` - Check if the masters are Cluster meet successfully.
+
+ - STEP 3: Make the redis pods replicas to 6 -  This should automatically pass the queue-consumers.
 
 #### Total cluster failure recovery
 When partial cluster failure recovery in the above steps didnt work and the redis nodes are unable to connect the cluster we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
