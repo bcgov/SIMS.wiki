@@ -275,14 +275,14 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 ### Redis Setup
 
 - Setup Redis secrets: 
-  `make init-redis NAMESPACE=$namespace`
+  - `make init-redis NAMESPACE=$namespace`
 
 - Deploy Redis with 6 replicas: 
-  `make deploy-redis NAMESPACE=$namespace`
+  - `make deploy-redis NAMESPACE=$namespace`
 
 - Initialize the Redis Cluster
   - Make sure that all the redis pods are up and running before initializing the cluster:
-  `make init-redis-cluster NAMESPACE=$namespace REDIS_PORT=$redis_port`
+    - `make init-redis-cluster NAMESPACE=$namespace REDIS_PORT=$redis_port`
   - When prompted, type 'yes'
 
 ### Deploy API, Web, Workers, Queue-consumers
