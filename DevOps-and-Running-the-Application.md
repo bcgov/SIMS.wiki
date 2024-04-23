@@ -406,6 +406,8 @@ This process will result in deleting all the redis data as we have to delete the
 Follow the given set of instructions to deploy the redis instance and create cluster.
 
  - STEP 1: run the following command to delete the stateful set and other redis dependencies `make delete-redis NAMESPACE=$namespace` 
+   Or go to [Env Setup - Delete Redis in Openshift](https://github.com/bcgov/SIMS/actions/workflows/env-setup-delete-redis.yml), select a branch or tag, select the environment and click on "Run Workflow" like the image below:
+![image](https://github.com/bcgov/SIMS/assets/78114138/cc3650ee-e68c-450a-aed2-f3b511f3c7dc)
 
  - STEP 2: Follow the instructions from the section above (Redis Setup) to setup redis.
 
