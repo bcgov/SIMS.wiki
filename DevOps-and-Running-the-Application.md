@@ -297,7 +297,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Make sure that all the redis pods are up and running before initializing the cluster.
   - Go to [Env Setup - Initialize Redis Cluster in Openshift](https://github.com/bcgov/SIMS/actions/workflows/env-setup-init-redis-cluster-redis.yml). Select branch or tag and the environment. Click on "Run Workflow".
 
-![image](https://github.com/bcgov/SIMS/assets/78114138/be48facd-f899-4197-acd3-c38940afbe16)
+![image](https://github.com/bcgov/SIMS/assets/78114138/42889495-809d-4e16-a732-5bce66135a7e)
 
 ### Deploy API, Web, Workers, Queue-consumers
 
