@@ -272,7 +272,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Select the `Environment` to build, deploy the Forms server and its related secrets, service and routes.
   - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
-### Redis Setup
+### Redis Setup through Make
 
 - Setup Redis secrets: 
   - `make init-redis NAMESPACE=$namespace`
@@ -284,6 +284,17 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Make sure that all the redis pods are up and running before initializing the cluster:
     - `make init-redis-cluster NAMESPACE=$namespace REDIS_PORT=$redis_port`
   - When prompted, type 'yes'
+
+### Redis Setup through Github Actions
+
+- Setup Redis: 
+  - Go to [Env Setup - Deploy Redis in Openshift](https://github.com/bcgov/SIMS/actions/workflows/env-setup-deploy-redis.yml). Select branch or tag and the environment. Click on "Run Workflow".
+![image](https://github.com/bcgov/SIMS/assets/78114138/1cca4452-1f13-4e75-a583-5393658b1c6a)
+
+- Initialize Redis Cluster:
+  - Make sure that all the redis pods are up and running before initializing the cluster.
+  - Go to [Env Setup - Initialize Redis Cluster in Openshift](https://github.com/bcgov/SIMS/actions/workflows/env-setup-init-redis-cluster-redis.yml). Select branch or tag and the environment. Click on "Run Workflow".
+![image](https://github.com/bcgov/SIMS/assets/78114138/be48facd-f899-4197-acd3-c38940afbe16)
 
 ### Deploy API, Web, Workers, Queue-consumers
 
