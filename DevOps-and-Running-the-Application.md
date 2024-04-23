@@ -27,6 +27,7 @@ N.B: ROOT means repository root directory
           - [Deploy Forms](#deploy-forms)
         - [Formio Definition Deployment](#formio-definition-deployment)
       - [Redis Setup through Make](#redis-setup-through-make)
+      - [Redis Setup through Github Actions](#redis-setup-through-github-actions)
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
       - [Database Backups](#database-backups)
         - [Assign Privileges for Database User for Backup and restore](#assign-privileges-for-database-user-for-backup-and-restore)
