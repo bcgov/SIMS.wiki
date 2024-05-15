@@ -357,11 +357,11 @@ If the credentials to use the artifactory `artifacts.developer.gov.bc.ca` are up
 
 Executing the following steps will update the openshift secret to have the most updated credentials to connect the artifactory.
 
-** STEP 1(Find the source): ** Find the most updated docker config secret present in the tools namespace. This is the source to copy the credentials. 
+**STEP 1(Find the source)** Find the most updated docker config secret present in the tools namespace. This is the source to copy the credentials. 
 
 ![image](https://github.com/bcgov/SIMS/assets/54600590/19864095-6225-41b3-82e7-a0d90d35cc68)
 
-**Step 2**: Use the values from the secret found in STEP 1 and update the values in the secret `artifactory-secret-credential`
+**STEP 2(Update the referenced secret)**: Use the values from the secret found in STEP 1 and update the values in the secret `artifactory-secret-credential`
 Note: `artifactory-secret-credential` is the secret used by our build yml to connect artifactory. 
 
 To update the values in the secret use Edit Secret option.
