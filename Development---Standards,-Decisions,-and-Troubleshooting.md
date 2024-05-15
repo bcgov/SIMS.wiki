@@ -351,6 +351,15 @@ curl -u username:password -X GET "https://artifacts.developer.gov.bc.ca/artifact
 ```
 docker login -u <USER_NAME> -p <USER_PASSWORD> artifacts.developer.gov.bc.ca/<REPO_NAME>
 ```
+## Update Artifactory Credentials
+
+If the credentials to use the artifactory `artifacts.developer.gov.bc.ca` are updated, then the builds will fail to pull the docker images from the artifactory.
+
+Executing the following steps will update the openshift secret to have the most updated credentials to connect the artifactory.
+
+**STEP 1(Find the source): ** Find the most updated secret present in the build namespace. This is the source to copy the crese 
+
+
 ## Adding date pickers in Form-IO with a Text field component
 
 **Step 1**: Drag and drop the given component into the form
