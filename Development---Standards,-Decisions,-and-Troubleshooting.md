@@ -361,18 +361,20 @@ Executing the following steps will update the openshift secret to have the most 
 
 ![image](https://github.com/bcgov/SIMS/assets/54600590/19864095-6225-41b3-82e7-a0d90d35cc68)
 
-## Adding date pickers in Form-IO with a Text field component
-
-**Step 1**: Drag and drop the given component into the form
-
-![image](https://user-images.githubusercontent.com/54600590/196315840-70a8a4b9-586c-408a-b277-890f04017199.png)
-
 **Step 2**: Use the values from the secret found in STEP 1 and update the values in the secret `artifactory-secret-credential`
 Note: `artifactory-secret-credential` is the secret used by our build yml to connect artifactory. 
 
 To update the values in the secret use Edit Secret option.
 
 ![image](https://github.com/bcgov/SIMS/assets/54600590/d7f65c44-2202-43fe-b288-e27798245c3e)
+
+**Please be careful NOT to update the source secret from where the credentials were copied from**
+
+## Adding date pickers in Form-IO with a Text field component
+
+**Step 1**: Drag and drop the given component into the form
+
+![image](https://user-images.githubusercontent.com/54600590/196315840-70a8a4b9-586c-408a-b277-890f04017199.png)
 
 
 **Step 2**: Select calendar picker from the widget options in the display tab
