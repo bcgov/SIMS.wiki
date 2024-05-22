@@ -170,7 +170,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Login and select namespace
 
-- Setup network, security policies [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure), ClusterRole addition for image puller and github-action rolebinding : `make init-oc`
+- Setup network, security policies [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure), ClusterRole addition for image puller and github-action rolebinding : `make init-oc NAMESPACE=$namespace`
 
 #### Patroni Setup
 
@@ -178,9 +178,9 @@ We have created a setup of make helper commands, Now we can perform following st
 
   1. PVC_SIZE (optional, else the Patroni PVC_SIZE of the each pod will be defaulted to 2Gi)
 
-- Setup Patroni secrets: `make init-patroni`
+- Setup Patroni secrets: `make init-patroni NAMESPACE=$namespace`
 
-- Deploy Patroni: `make oc-deploy-patroni`
+- Deploy Patroni: `make oc-deploy-patroni NAMESPACE=$namespace`
 
 #### Assign privileges for Database user
 
@@ -222,7 +222,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Add the private key for the zone B sftp server in the file `ROOT/devops/openshift/zone-b-private-key.cer`
 
-- Setup Zone B SFTP secrets: `make init-zone-b-sftp-secret`
+- Setup Zone B SFTP secrets: `make init-zone-b-sftp-secret NAMESPACE=$namespace`
 
 #### Secrets Setup
 
@@ -239,7 +239,7 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Popluate the mongo-ha-param.yml with the required values for mongo db creation.
 
-- Create Mongo DB: `make oc-deploy-ha-mongo`
+- Create Mongo DB: `make oc-deploy-ha-mongo NAMESPACE=$namespace`
 
 Note: For a fresh install we may need to [Build Forms](#build-forms) in the tools namespace and then deploy, else for deploying into a new environment, where the build is already available [Deploy Forms](#deploy-forms) is enough.
 
@@ -262,11 +262,11 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ##### Formio Definition Deployment
 
-- Fetch the secrets from the `{HOST-PREFI}-forms` created as part of the previous Github action and update the `GITHUB secrets` -> Environment -> 
+- Fetch the secrets from the `{HOST-PREFIX}-forms` created as part of the previous Github action and update the `GITHUB secrets` -> Environment -> 
   - FORMIO_ROOT_EMAIL : FORMS_SA_USER_NAME
   - FORMIO_ROOT_PASSWORD : FORMS_SA_PASSWORD
   - FORMS_URL : FORMS_URL
-  - FORMS_SECRET_NAME : {HOST-PREFI}-forms
+  - FORMS_SECRET_NAME : {HOST-PREFIX}-forms
 
 - Run Github action `Release - Deploy Form.io resources` to deploy the forms resources to the formio server. 
   - ![image](https://github.com/bcgov/SIMS/assets/62901416/70868806-56f2-4686-ba1d-f02042619f7e)
