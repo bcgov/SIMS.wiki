@@ -195,6 +195,8 @@ We have created a setup of make helper commands, Now we can perform following st
   - Password -  Login to openshift -> go to the assigned Namespace -> Secrets -> patroni-creds -> Copy superuser-password
   - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
 
+- NOTE: 'sims' schema should be created before the assignment of the privileges commands below.
+
 - Open the Query tool and run the below privilege assignment commands.
 
 > > GRANT pg_read_all_settings TO "app_database_user";
