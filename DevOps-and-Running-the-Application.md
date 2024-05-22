@@ -29,10 +29,9 @@ N.B: ROOT means repository root directory
       - [Redis Setup through Make](#redis-setup-through-make)
       - [Redis Setup through Github Actions](#redis-setup-through-github-actions)
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
+        - [Assign privileges for Database user](#assignprivilegesfor-databaseuser)
       - [Database Backups](#database-backups)
-        - [Assign Privileges for Database User for Backup and restore](#assign-privileges-for-database-user-for-backup-and-restore)
       - [NOTE : Additional commands to delete build and deploy containers for DB backup](#note-additional-commands-to-delete-build-and-deploy-containers-for-db-backup)
-        - [Revoke privileges for Database user for backup and restore](#revoke-privileges-for-database-user-for-backup-and-restore)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Patroni Backup and Restore](#patroni-backup-and-restore)
     - [Patroni](#patroni)
@@ -182,37 +181,6 @@ We have created a setup of make helper commands, Now we can perform following st
 
 - Deploy Patroni: `make oc-deploy-patroni NAMESPACE=$namespace`
 
-#### Assign privileges for Database user
-
-- Connect the openshift terminal using the openshift token.
-- Go to the appropriate project `oc project $(NAMESPACE)`
-- Connect patroni service using the port-forward command `oc port-forward services/patroni-master 5453:5432`
-- Go to your local pgadmin/DbWeaver applications in your local machine and connect the database using the below connection parameters
-  - Host name - localhost
-  - Port - 5433 
-  - Database - SIMSDB
-  - Username - postgres
-  - Password -  Login to openshift -> go to the assigned Namespace -> Secrets -> patroni-creds -> Copy superuser-password
-  - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
-
-- NOTE: 'sims' schema should be created before the assignment of the privileges commands below.
-
-- Open the Query tool and run the below privilege assignment commands.
-
-> > GRANT pg_read_all_settings TO "app_database_user";
-
-> > GRANT pg_read_all_stats TO "app_database_user";
-
-> > GRANT CONNECT ON DATABASE "SIMSDB" TO "app_database_user";
-
-> > GRANT USAGE ON SCHEMA sims TO "app_database_user";
-
-> > GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "app_database_user";
-
-> > GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
-
-> > GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA sims TO "app_database_user";
-
 #### SFTP Setup
 
 - Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
@@ -308,6 +276,37 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Input the tag as `Git Ref` in the workflow.
   - Select the `Environment` to deploy the API Web Workers Queue-consumers.
   - `Run workflow'.
+
+- Note: API might not start for the first time, as the database user might not have proper privileges, please follow the below steps to assign privileges once the run-db-migration is complete in the github actions.
+
+#### Assign privileges for Database user
+
+- Connect the openshift terminal using the openshift token.
+- Go to the appropriate project `oc project $(NAMESPACE)`
+- Connect patroni service using the port-forward command `oc port-forward services/patroni-master 5453:5432`
+- Go to your local pgadmin/DbWeaver applications in your local machine and connect the database using the below connection parameters
+  - Host name - localhost
+  - Port - 5433 
+  - Database - SIMSDB
+  - Username - postgres
+  - Password -  Login to openshift -> go to the assigned Namespace -> Secrets -> patroni-creds -> Copy superuser-password
+  - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
+
+- Open the Query tool and run the below privilege assignment commands.
+
+> > GRANT pg_read_all_settings TO "app_database_user";
+
+> > GRANT pg_read_all_stats TO "app_database_user";
+
+> > GRANT CONNECT ON DATABASE "SIMSDB" TO "app_database_user";
+
+> > GRANT USAGE ON SCHEMA sims TO "app_database_user";
+
+> > GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "app_database_user";
+
+> > GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
+
+> > GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA sims TO "app_database_user";
 
 ### Database Backups
 
