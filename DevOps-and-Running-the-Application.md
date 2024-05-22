@@ -29,7 +29,7 @@ N.B: ROOT means repository root directory
       - [Redis Setup through Make](#redis-setup-through-make)
       - [Redis Setup through Github Actions](#redis-setup-through-github-actions)
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
-        - [Assign privileges for Database user](#assignprivilegesfor-databaseuser)
+        - [Assign privileges for Database user](#assign-privileges-for-database-user)
       - [Database Backups](#database-backups)
       - [NOTE : Additional commands to delete build and deploy containers for DB backup](#note-additional-commands-to-delete-build-and-deploy-containers-for-db-backup)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
