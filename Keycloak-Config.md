@@ -136,7 +136,7 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Default Scopes: openid profile email address
     - Validate Signatures: true
     - Use JWKS URL: true
-    - JWKS URL: https://idtest.gov.bc.ca/oauth2/jwk.json
+    - JWKS URL: https://idtest.gov.bc.ca/oauth2/jwk
 
 ### Configuring mappers
 
