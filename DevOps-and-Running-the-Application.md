@@ -20,7 +20,7 @@ N.B: ROOT means repository root directory
       - [Initial Setup](#initial-setup)
       - [SFTP Setup](#sftp-setup)
       - [Patroni Setup](#patroni-setup)
-      - [ClamAV setup](#clamav-setup
+      - [ClamAV setup](#clamav-setup)
       - [Secrets Setup](#secrets-setup)
       - [FORMS Setup](#forms-setup)
         - [Build and Deploy](#build-and-deploy)
