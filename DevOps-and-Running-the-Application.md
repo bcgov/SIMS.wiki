@@ -20,6 +20,7 @@ N.B: ROOT means repository root directory
       - [Initial Setup](#initial-setup)
       - [SFTP Setup](#sftp-setup)
       - [Patroni Setup](#patroni-setup)
+      - [ClamAV setup](#clamav-setup
       - [Secrets Setup](#secrets-setup)
       - [FORMS Setup](#forms-setup)
         - [Build and Deploy](#build-and-deploy)
@@ -171,6 +172,14 @@ We have created a setup of make helper commands, Now we can perform following st
 - Login and select namespace
 
 - Setup network, security policies [OpenShift network policies](https://docs.developer.gov.bc.ca/openshift-network-policies/#networkpolicy-structure), ClusterRole addition for image puller and github-action rolebinding : `make init-oc NAMESPACE=$namespace`
+
+#### ClamAV setup
+
+- Run Github action `ClamAV - Install/Upgrade/Remove` to create ClamAV server in openshift. 
+  - <img width="312" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/b53ebb67-2937-49fc-9b52-192580b6b161">
+  - Select the `Environment` to create the server.
+  - Input the action either install/upgrade/uninstall. 
+  - ClamAV Image Tag for the version of clam av server in the workflow and `Run workflow'.
 
 #### Patroni Setup
 
