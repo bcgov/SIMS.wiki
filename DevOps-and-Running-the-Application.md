@@ -74,6 +74,7 @@ choco install make
 11. To run local redis: `make local-redis` or `make redis` (local redis is required to run the application)
 12. To run queue-consumers in local docker: `make queue-consumers`
 13. To run forms in local docker: `make forms`
+14. To run clamav in local docker: `make clamav`
 
 ## For Camunda
 
