@@ -8,9 +8,7 @@ Government VPN Required
 
 ## Pre-requisites
 
-Install the AWS S3 CLI
-
-[Official Install Instructions](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions)
+The AWS S3 CLI is useful for testing and works on all platforms, please followthe [Official Install Instructions](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions) to configure it lcoally.
 
 ### Mac Install
 
@@ -48,7 +46,7 @@ You will need to get the config and credentials files from Jason/Stephen.  These
 
 ```console
 > aws s3 ls s3://sims-local --profile sims-local
-2024-07-30 13:47:39          0 Dymmy file to be uploaded.txt
+2024-07-30 13:47:39          0 Dummy file to be uploaded.txt
 >
 ```
 
@@ -65,16 +63,120 @@ You will need a Javascript/Typescript library to interact with S3.  Libraries ha
 
 ## Configuring Object Storage
 
-This section is still in progress.
+With your Government VPN running, navigate to the [Object Storage Management console](https://mgmt.objectstore.gov.bc.ca/).
 
-### Initial Setup
+Typically for every bucket created a bucket policy and a user must be created.
 
-Create User
-Create Policy
-Apply Policy
+### Create Buckets
 
-### Configuring new buckets
+Navigate to Manage/Buckets and click on Create Bucket
+
+As per the image below, add a relevant name and set the bucket owner to `urn:ecs:iam::psfs-sims:root`
+![Bucket 1 image](images/bucket1.png)
+
+Click NEXT, and click on the Server-side Encryption toggle
+![Bucket 2 image](images/bucket2.png)
+
+Click NEXT and then click Save
+![Bucket 3 image](images/bucket3.png)
+
+Do this for all buckets that need to be created.
+
+### Create Bucket Policies
+
+Navigate to Manage/Identity and Access (S3) and click on Policies
+
+Select psfs_sims from the dropdown, then click the **New Policy** button
+
+On the first screen fill in the fields as shown:
+![Policy 1 image](images/Policy1.png)
+
+Click on the JSON Editor and paste the contents below modified to match the buckets you're granting access
+
+A sample policy for Open Development use:
 
 ```console
-aws s3api create-bucket --bucket bucket_name --profile sims-admin
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Action": [
+        "s3:GetObject",
+        "s3:DeleteObject",
+        "s3:PutObject",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::sims-sample/*",
+        "arn:aws:s3:::sims-sample"
+      ],
+      "Effect": "Allow",
+      "Sid": "VisualEditor0"
+    }
+  ]
+}
 ```
+
+A production policy to restrict usage to OpenShift Silver
+
+```console
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Condition": {
+        "ForAnyValue:IpAddress": {
+          "aws:SourceIp": [
+            "142.34.194.121",
+            "142.34.194.122",
+            "142.34.194.123",
+            "142.34.194.124"
+          ]
+        }
+      },
+      "Action": [
+        "s3:GetObject",
+        "s3:DeleteObject",
+        "s3:PutObject",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::sims-sample/*",
+        "arn:aws:s3:::sims-sample"
+      ],
+      "Effect": "Allow",
+      "Sid": "VisualEditor0"
+    }
+  ]
+}
+```
+
+Which should look something like
+![Policy 2 image](images/Policy2.png)
+
+Click Next
+
+and then save on the final screen
+![Policy 3 image](images/Policy3.png)
+
+### Create User
+
+Navigate to Manage/Identity and Access (S3) and click on Users
+
+Select psfs_sims from the dropdown, then click the **New User** button
+
+Enter a Name and click Next
+![User 1 image](images/User1.png)
+
+Click on Attach Policies and select the policy that you created then click Next.
+![User 2 image](images/User2.png)
+
+Click Next Again (Add tag UI), then click Create User
+![User 3 image](images/User3.png)
+
+Click on the Download CSV button to save the credentials and supply them to Jason for long term storage.
+
+Click Complete
+
+
+
