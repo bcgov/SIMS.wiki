@@ -115,6 +115,9 @@ git merge release/v1.0.0
 For every release applying DB migrations, a rollback plan will be needed. To know the exact differences between production and release versions, the below folders from both tags can be compared.
 
 ### GitHub URL with migrations. 
+
+git diff --name-status v1.10.0-3362 v1.11.0-3526 | grep '^A' | awk '{print $2}' | grep '^sources/packages/backend/apps/db-migrations/src/migrations'| sed 's|.*/||'
+
 https://github.com/bcgov/SIMS/tree/release_or_hotfix_tag/sources/packages/backend/apps/db-migrations/src/migrations
 
 For instance, the comparison between the below versions will result in the below image, where the highlighted green area represents the files added between the two versions.
