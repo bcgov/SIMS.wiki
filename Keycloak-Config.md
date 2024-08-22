@@ -271,10 +271,12 @@ By default, if the identity provider does not provide all information to create 
 - Set the below properties
     - Access Type: public
     - Valid Redirect URIs:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - https://[dev/test].sims.studentaidbc.ca/*
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*  (to be removed)
         - http://localhost:8080/* (do not add it for PROD)
     - Web Origins:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - https://[dev/test].sims.studentaidbc.ca
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca (to be removed)
         - http://localhost:8080/* (do not add it for PROD)
     - Backchannel Logout Session Required: false
 - Disable "Full Scope Allowed" as shown below.
@@ -316,10 +318,12 @@ For every group, the specific roles must be configured under the specific client
 - Set the below properties
     - Access Type: public
     - Valid Redirect URIs:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - https://[dev/test].sims.studentaidbc.ca/*
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*  (to be removed)
         - http://localhost:8080/* (do not add it for PROD)
     - Web Origins:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - https://[dev/test].sims.studentaidbc.ca
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca (to be removed)
         - http://localhost:8080 (do not add it for PROD)
     - Backchannel Logout Session Required: false
 - Configure Client Scopes as shown below.
@@ -335,10 +339,12 @@ For every group, the specific roles must be configured under the specific client
 - Set the below properties
     - Access Type: public
     - Valid Redirect URIs:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - https://[dev/test].sims.studentaidbc.ca/*
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*  (to be removed)
         - http://localhost:8080/* (do not add it for PROD)
     - Web Origins:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - https://[dev/test].sims.studentaidbc.ca
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca (to be removed)
         - http://localhost:8080 (do not add it for PROD)
     - Backchannel Logout Session Required: false
 - Configure Client Scopes as shown below.
@@ -354,10 +360,12 @@ For every group, the specific roles must be configured under the specific client
 - Set the below properties
     - Access Type: public
     - Valid Redirect URIs:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*
+        - https://[dev/test].sims.studentaidbc.ca/*
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca/*  (to be removed)
         - http://localhost:8080/* (do not add it for PROD)
     - Web Origins:
-        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca
+        - https://[dev/test].sims.studentaidbc.ca
+        - https://[dev/test]-aest-sims.apps.silver.devops.gov.bc.ca (to be removed)
         - http://localhost:8080 (do not add it for PROD)
     - Backchannel Logout Session Required: false
 - Configure Client Scopes as shown below.
