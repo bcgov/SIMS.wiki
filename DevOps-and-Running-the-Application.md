@@ -320,7 +320,9 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 > > ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO "app_database_user";
 
-> > ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT USAGE, SELECT, UPDATE ON SEQUENCES TO "app_database_user";;
+> > ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT USAGE, SELECT, UPDATE ON SEQUENCES TO "app_database_user";
+
+> > GRANT TRUNCATE ON TABLE sims.federal_restrictions TO "app_database_user";
 
 ### Database Backups
 
