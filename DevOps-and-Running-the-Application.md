@@ -318,6 +318,10 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 > > GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA sims TO "app_database_user";
 
+> > ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO "app_database_user";
+
+> > ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT USAGE, SELECT, UPDATE ON SEQUENCES TO "app_database_user";;
+
 ### Database Backups
 
 - If you have the env variables as part of the previous steps, ignore the below step.
