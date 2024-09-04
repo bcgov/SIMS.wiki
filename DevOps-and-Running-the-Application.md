@@ -185,10 +185,10 @@ We have created a setup of make helper commands, Now we can perform following st
 
 #### Crunchy setup
 
-- Run Github action `Crunchy DB - Install/Upgrade` to create ClamAV server in openshift. 
+- Run Github action `Crunchy DB - Install/Upgrade` to create Crunchy server in openshift. 
   - ![image](https://github.com/user-attachments/assets/05e81461-908f-4cc8-942b-163e13582e93)
   - Select the `Environment` to create the server.
-  - Input the action either install/upgrade. 
+  - Input the action `install`. 
   - `Run workflow'.
 
 
@@ -337,6 +337,25 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ### Database Backups
 
+### Crunchy Backup and Restore
+- Note Crunchy has automatic jobs to have backups running automaticatlly to restore to a particular timestamp, make file has been created for ease of execution.
+- Run Github action `Crunchy DB - Install/Upgrade` to upgrade the crunchy helm chart in the openshift server. 
+  - ![image](https://github.com/user-attachments/assets/07daceef-4e32-431a-a37a-9f79d91bd1c4)
+  - Select the `Environment` to restore the crunchy.
+  - Input the action either `upgrade`. 
+  - Check the checkbox Enable restore.
+  - Input the timestamp the DB has to be restored in 'YYYY-MM-DD HH:MM:SS' format.
+  - `Run workflow'.
+- To run the helm restore, the postgres operator has a security command to enable it from your local.
+  - Connect the openshift server locally using the oc commands and the oc token.
+  - Get proper approvals before the Restore command is executed.
+  - Run the command `kubectl annotate -n <namespace> postgrescluster simsdb --overwrite postgres-operator.crunchydata.com/pgbackrest-restore="$(date)"` . Update the namespace with the approporiate environment namespace to start the restore.
+- Disable Restore
+  - Update the crunchy openshift with the restore disabled by running the helm upgrade github action `Crunchy DB - Install/Upgrade` again like below.
+  - ![image](https://github.com/user-attachments/assets/9b5a31f2-d86c-4bf7-a804-8e3641ed04b4)
+  - This disables the restore in helm chart, thus even when the helm restore command is run again locally from the previous steps, the restore will not happen.
+
+### Patroni
 - If you have the env variables as part of the previous steps, ignore the below step.
 - Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
 
