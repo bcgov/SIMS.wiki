@@ -33,6 +33,7 @@ N.B: ROOT means repository root directory
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
         - [Assign privileges for Database user](#assign-privileges-for-database-user)
       - [Database Backups](#database-backups)
+      - [Crunchy Backup and Restore]#crunchy-backup-and-restore
       - [NOTE : Additional commands to delete build and deploy containers for DB backup](#note-additional-commands-to-delete-build-and-deploy-containers-for-db-backup)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Patroni Backup and Restore](#patroni-backup-and-restore)
