@@ -181,6 +181,16 @@ We have created a setup of make helper commands, Now we can perform following st
   - Input the action either install/upgrade/uninstall. 
   - ClamAV Image Tag for the version of clam av server in the workflow and `Run workflow'.
 
+
+#### Crunchy setup
+
+- Run Github action `Crunchy DB - Install/Upgrade` to create ClamAV server in openshift. 
+  - ![image](https://github.com/user-attachments/assets/05e81461-908f-4cc8-942b-163e13582e93)
+  - Select the `Environment` to create the server.
+  - Input the action either install/upgrade. 
+  - `Run workflow'.
+
+
 #### Patroni Setup
 
 - Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
