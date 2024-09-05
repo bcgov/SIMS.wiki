@@ -2,14 +2,14 @@
 
 ## Instances
 - DEV
-    - Master: https://dev.loginproxy.gov.bc.ca/auth/admin/master/console/#/realms/aestsims
-    - Console: https://dev.loginproxy.gov.bc.ca/auth/admin/aestsims/console/#/realms/aestsims/users
+    - Master: https://dev.loginproxy.gov.bc.ca/auth/admin/master/console
+    - Console: https://dev.loginproxy.gov.bc.ca/auth/admin/aestsims/console
 - TEST
-    - Master: https://test.loginproxy.gov.bc.ca/auth/admin/master/console/#/realms/aestsims
-    - Console: https://test.loginproxy.gov.bc.ca/auth/admin/aestsims/console/#/realms/aestsims/users
+    - Master: https://test.loginproxy.gov.bc.ca/auth/admin/master/console
+    - Console: https://test.loginproxy.gov.bc.ca/auth/admin/aestsims/console
 - PRO
-    - Master: https://loginproxy.gov.bc.ca/auth/admin/master/console/#/realms/aestsims
-    - Console: https://loginproxy.gov.bc.ca/auth/admin/aestsims/console/#/realms/aestsims/users 
+    - Master: https://loginproxy.gov.bc.ca/auth/admin/master/console
+    - Console: https://loginproxy.gov.bc.ca/auth/admin/aestsims/console
 
 ## SSO Team
 - Rocketchat: https://chat.developer.gov.bc.ca/channel/sso
