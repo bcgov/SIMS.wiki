@@ -461,7 +461,8 @@ async getResponseFilesFullPath(
 ## Adding hidden fields with constant values for validation(`dryRun`)
 
 When hidden fields have values that must be preserved or enforced during server validations(`dryRun`), please ensure the below.
-- `calculateValue` should contain the main logic that will define the input value.
-- `calculateServer` must be `true` to ensure the calculated value will be reevaluated on the server side preventing user manipulation.
-- `persistent` should be set to true only if the value needs to be persisted, otherwise setting it to `false` allows the validation to happen and present the unwanted value to be persisted to DB.
 - Ensure the hidden fields in added to the form before the input consuming its calculated value.
+- `persistent` should be set to true only if the value needs to be persisted, otherwise setting it to `false` allows the validation to happen and present the unwanted value to be persisted to DB.
+- `calculateServer` must be `true` to ensure the calculated value will be reevaluated on the server side preventing user manipulation.
+- `calculateValue` should contain the main logic that will define the input value. See the below image for an example of a constant value that we must ensure will not be changed by malicious user input.
+![image](https://github.com/user-attachments/assets/5e740372-c7f2-44f6-949a-da8d781fa140)
