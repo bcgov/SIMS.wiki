@@ -17,4 +17,6 @@ In a regular server version upgrade where no other dependencies need to be upgra
 - GitHub Action `Env Setup - Build Forms Server`: https://github.com/bcgov/SIMS/blob/main/.github/workflows/env-setup-build-forms-server.yml
 - GitHub Action `Env Setup - Deploy Forms Server`: https://github.com/bcgov/SIMS/blob/main/.github/workflows/env-setup-deploy-forms-server.yml
 
+Once the above places are changed, the `make forms` will rebuild the local server, and the `Env Setup - Build Forms Server` can be used to test the new build in Openshift.
+
 
