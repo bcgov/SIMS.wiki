@@ -463,7 +463,7 @@ async getResponseFilesFullPath(
 ## Adding Non constant hidden fields that are used in the calculated value in other fields to validate(`dryRun`)
 
 - Ensure the hidden fields must be persistent when created.
-![image](https://github.com/user-attachments/assets/f33ee1be-c40b-40c9-8135-e42b33078adc)
+![image](https://github.com/user-attachments/assets/822ebae2-b16f-449f-84a5-914dd1c1e5b3)
 - Example shown below mention that the studyStartDate which is used in the calculation of the field, has been mentioned above as persistent when created in the above step.
 ![image](https://github.com/user-attachments/assets/7140c792-9c4c-4b10-a0de-239e5a55512f)
 - On the API side, ensure before doing the dryrun validation, fetch the hidden variable and reassign it again to have proper validation during dry run.
