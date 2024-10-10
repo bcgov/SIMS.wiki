@@ -290,15 +290,17 @@ If the client type is `aest`, then the `addClientRoot` will translate the URL as
 - If you are a reviewer try to mark the comments as resolved to help the PR author to identify easily what is still missing.
 - Comments and conversations on the PR are good to let everyone be aware of what is happening but a quick call can also save a lot of time.
 - Even if the ticket demands too many file changes, try to create small PRs to make it easier for reviewers to understand the changes. It also makes the PR review quicker.
-- Once a review is raised, three reviewers are expected to be assigned to provide feedback and approve it.
+- Once a review is raised, two reviewers are expected to be assigned to provide feedback and approve it.
   - The developers should take turns associating themselves across the PR and trying to balance the workload.
-  - Ideally, 3 developers should be associated with the PR within an hour after it was raised and posted in the DEV Teams chat. The commitment is not to have the review finalized within one hour, it is about having developers associated with the review.
+  - Ideally, two developers should be associated with the PR within an hour after it was raised and posted in the DEV Teams chat. The commitment is not to have the review finalized within one hour, it is about having developers associated with the review.
   - The team, as it is right now, will have two main reviewers assigned.
-  - The 3 reviewers group must contain at least one main reviewer plus 2 developers.
-  - The main reviewers should do the review after the other 2 reviewers provided the feedback. The idea is that the review level achieves a point where we have more main reviewers or a main reviewer is no longer needed.
-  - The first reviewer should do the best effort to try to find a good moment to start in the next 3 business hours. It does not mean finishing it in the 3 hours, just try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable. The goal is to allow the PR owner to start working on possible modifications sooner rather than later.
+  - The two reviewers group must contain at least one main reviewer plus one developer.
+  - The main reviewers should do the review after the other reviewers provide the feedback. The idea is that the review level achieves a point where we have more main reviewers or a main reviewer is no longer needed.
+  - The first reviewer should make the best effort to try to find a good moment to start in the next three business hours. It does not mean finishing it in three hours, just try to start providing some feedback. If multiple PRs are open at the same time the delays will be completely acceptable. The goal is to allow the PR owner to start working on possible modifications sooner rather than later.
+  - It is the PR owner's responsibility to enforce that the PR will have the required number of reviews for approvals in the time window described in the previous topics.
 - PRs are about code review (**not people review**).
 - Delete the branch after the merge is done (after merging **do not reuse the branch**).
+- PR review is considered work as much as coding is, and for the good progress of the sprint, everybody should collaborate.
 
 ### Migration Rollback Scripts
 The rollback scripts must be tested prior to PR creation.
