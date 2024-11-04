@@ -83,6 +83,15 @@ Once the version that will be deployed to TEST and other pre-prod environments i
 3. Generate the release content and publish it, as shown below (the release can be edited or deleted as many times as needed).
 ![image](https://github.com/bcgov/SIMS/assets/61259237/f717eefe-417f-47f8-99a2-e2092f260190)
 
+### pre-release vs lastest release.
+It should be set as "pre-release" till it reaches production.
+Once it reaches production it should be set "latest" and have the "pre-release" unchecked.
+#### Before Production
+![image](https://github.com/user-attachments/assets/f3828e1c-7529-4119-8c6d-109d0e4ebd74)
+
+#### Once deployed to production.
+![image](https://github.com/user-attachments/assets/9d7040ed-2c3f-4f7c-b3b2-5764c72549a6)
+
 ### Adjusting the release for new changes on the release branch.
 
 If the release branch receives more changes and needs to be deployed again, the release previously created can be changed to point to the new tag and also have its content updated to reflect the new ticket added.
