@@ -423,5 +423,5 @@ This section explains how to create a service account for external clients to ac
 
 ### Troubleshooting
 
-- Generate a token using the clientId/Secret and the attributes "aud" that should contain "sims-api" and "azp" should have the value "external";
+- Generate a token using the clientId/secret and the attributes "aud" that should contain "sims-api" and "azp" should have the value "external";
 ![image](https://github.com/user-attachments/assets/ee1ab17b-0d37-4e52-9a8d-45fc67952f44)
