@@ -400,6 +400,21 @@ For non-production environment tests users can share many times the same email. 
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/ca1595be-7905-4020-8f0d-4cfbc6f12642)
 
-## External API access (service accounts)
+## External API access (service accounts) WIP
 
-WIP
+This section explains how to create a service account for external clients to access external SIMS API endpoints (https://[dev/test].sims.studentaidbc.ca/external/swagger).
+
+- On Keycloak, go to Clients and click on "Create client";
+- Type the client ID and click on "Next";
+- Turn "Client authentication" on and select "Service accounts roles";
+![image](https://github.com/user-attachments/assets/247268a2-4c93-423e-9c4b-65a30ea705c0)
+- Click on "Save" button;
+- Select the "Client scopes" tab and click on "Add client scope" button;
+- Select "sims-api-audience-scope", click on "Add" and select "Default";
+- Click on the client scope with name `<clientId>-dedicated`, click on "Add mapper" and select "By configuration";
+- Select "Hardcoded claim" in "Name" type "Custom azp", in "Token Claim Name" type "azp", in "Claim value" type "external" and click on "Save";
+
+### Troubleshooting
+
+- Generate a token using the clientId/Secret and the attributes "aud" that should contain "sims-api" and "azp" should have the value "external";
+![image](https://github.com/user-attachments/assets/ee1ab17b-0d37-4e52-9a8d-45fc67952f44)
