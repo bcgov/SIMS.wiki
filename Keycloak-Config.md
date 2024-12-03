@@ -407,9 +407,10 @@ This section explains how to create a service account for external clients to ac
 - On Keycloak, go to Clients and click on "Create client";
 - Type the client ID and click on "Next";
 ![image](https://github.com/user-attachments/assets/921b9a9a-ed58-46b0-8603-e9915db18a1e)
-- Turn "Client authentication" on and select "Service accounts roles";
+- Turn "Client authentication" on, select "Service accounts roles" and click on "Next";
 ![image](https://github.com/user-attachments/assets/247268a2-4c93-423e-9c4b-65a30ea705c0)
 - Click on "Save" button;
+![image](https://github.com/user-attachments/assets/2ae47516-9547-40b5-8503-271b8530f7c2)
 - Select the "Client scopes" tab and click on "Add client scope" button;
 - Select "sims-api-audience-scope", click on "Add" and select "Default";
 - Click on the client scope with name `<clientId>-dedicated`, click on "Add mapper" and select "By configuration";
