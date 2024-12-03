@@ -440,7 +440,7 @@ This section explains how to create a service account for external clients to ac
 
 ![image](https://github.com/user-attachments/assets/ff350017-1136-4158-a3f4-8e8ed5262ca1)
 
-- Go to https://jwt.io and paste the access token. The attributes "aud" that should contain "sims-api" and "azp" should have the value "external";
+- Go to https://jwt.io and paste the access token. The attributes "aud" should contain "sims-api" and "azp" should have the value "external";
 
 ![image](https://github.com/user-attachments/assets/1d9019c1-aa06-45cc-b806-1313094e2329)
 
