@@ -399,3 +399,7 @@ Out-of-box Keycloak is configured to prevent two users to be created using the s
 For non-production environment tests users can share many times the same email. To allow the email duplication we need to explicitly have it configured as below.
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/ca1595be-7905-4020-8f0d-4cfbc6f12642)
+
+## External API access (service accounts)
+
+WIP
