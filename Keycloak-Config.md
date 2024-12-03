@@ -400,7 +400,7 @@ For non-production environment tests users can share many times the same email. 
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/ca1595be-7905-4020-8f0d-4cfbc6f12642)
 
-## External API access (service accounts) WIP
+## External API access (service accounts)
 
 This section explains how to create a service account for external clients to access external SIMS API endpoints (https://[dev/test].sims.studentaidbc.ca/external/swagger).
 
