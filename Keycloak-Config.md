@@ -417,7 +417,7 @@ This section explains how to create a service account for external clients to ac
 
 ![image](https://github.com/user-attachments/assets/2ae47516-9547-40b5-8503-271b8530f7c2)
 
-- Remove the client scopes: address, email, phone, profile, roles, 
+- Remove the client scopes: acr, address, email, microprofile-jwt, offline_access, phone, profile, roles, web-origins
 - Select the "Client scopes" tab and click on "Add client scope" button;
 - Select "sims-api-audience-scope", click on "Add" and select "Default";
 
