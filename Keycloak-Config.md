@@ -409,9 +409,9 @@ This section explains how to create a service account for external clients to ac
 
 ![image](https://github.com/user-attachments/assets/921b9a9a-ed58-46b0-8603-e9915db18a1e)
 
-- Turn "Client authentication" on, select "Service accounts roles" and click on "Next";
+- Turn "Client authentication" on, disable "Standar flow" and "Direct access grants", select "Service accounts roles" and click on "Next";
 
-![image](https://github.com/user-attachments/assets/247268a2-4c93-423e-9c4b-65a30ea705c0)
+![image](https://github.com/user-attachments/assets/e391592b-db1b-41e7-ba05-360e290a6cb9)
 
 - Click on "Save" button;
 
