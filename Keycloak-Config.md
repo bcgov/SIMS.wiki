@@ -426,7 +426,7 @@ This section explains how to create a service account for external clients to ac
 
 ![image](https://github.com/user-attachments/assets/6a8608e6-93dc-4f66-b128-dec3d5802f63)
 
-- Select "Hardcoded claim" in "Name" type "Custom azp", in "Token Claim Name" type "azp", in "Claim value" type "external" and click on "Save";
+- Select "Hardcoded claim" in "Mapper type". In "Name" type "Custom azp", in "Token Claim Name" type "azp", in "Claim value" type "external" and click on "Save";
 
 ![image](https://github.com/user-attachments/assets/0fd5230b-a51d-43ef-9a07-48ba02f93cac)
 
