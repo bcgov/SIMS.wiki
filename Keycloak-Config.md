@@ -463,8 +463,8 @@ Some specific client scopes are required for external service accounts. Please c
 
 ![image](https://github.com/user-attachments/assets/ff350017-1136-4158-a3f4-8e8ed5262ca1)
 
-- Go to https://jwt.io and paste the access token. The attribute "aud" should contain "sims-api" and "azp" should have the value "external";
+- Go to https://jwt.io and paste the access token. The attribute "aud" should contain "sims-api" and "sims-api-external". The attribute "azp" should have the value "external";
 
-![image](https://github.com/user-attachments/assets/744bc307-95f6-4c50-b6b8-a62fd7e87463)
+![image](https://github.com/user-attachments/assets/36a6e72a-1110-4e3f-8a1c-d07fefc6cb23)
 
 
