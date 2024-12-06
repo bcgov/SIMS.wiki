@@ -414,7 +414,7 @@ Some specific client scopes are required for external service accounts. Please c
 
 ![image](https://github.com/user-attachments/assets/fbee2c31-f593-420e-9295-7af4145cc332)
 
-- Go to "Mappers" tab and click on "Add mapper" and select "By configuration";
+- Go to "Mappers" tab and click on "Configure a new mapper".;
 - Select "Hardcoded claim" in "Mapper type". In "Name" type "external-azp-mapper", in "Token Claim Name" type "azp", in "Claim value" type "external" and click on "Save";
 
 ![image](https://github.com/user-attachments/assets/6d5bef9b-0baa-4c3f-8194-aa66451d7958)
