@@ -425,7 +425,7 @@ Some specific client scopes are required for external service accounts. Please c
 
 ![image](https://github.com/user-attachments/assets/9c72a001-a683-4574-a236-9247ef31e5b5)
 
-- Go to "Mappers" tab and click on "Add mapper";
+- Go to "Mappers" tab and click on "Configure a new mapper";
 - Select "Audience" in "Mapper type". In "Name" type "sims-api-external-audience", in "Included Custom Audience" type "sims-api-external" and click on "Save";
 
 ![image](https://github.com/user-attachments/assets/c70afa30-4070-438d-922d-32d22789d106)
