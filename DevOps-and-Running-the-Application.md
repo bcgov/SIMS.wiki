@@ -41,6 +41,7 @@ N.B: ROOT means repository root directory
     - [Some Additional Commands](#some-additional-commands)
     - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
       - [Partial cluster failure recovery](#partial-cluster-failure-recovery)
+      - [Master and slave connect failure](#master-and-slave-connect-failure)
       - [Total cluster failure recovery](#total-cluster-failure-recovery)
     - [Pod disruption budget and Pod replicas](#pod-disruption-budget-and-pod-replicas)
 
@@ -470,7 +471,8 @@ When the Redis Cluster is not able to connect the slaves or the master as below,
 
 
 
-#### Total cluster failure recovery - When nothing above works - Important this is the last resort, we will not have any backups of db, as it clears the PVC also.
+#### Total cluster failure recovery
+### When nothing above works - Important this is the last resort, we will not have any backups of db, as it clears the PVC also.
 The redis nodes are unable to connect the cluster we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
 
 Note: This is just a temporary solution as we do not have a permanent solution in place to recover the redis cluster. 
