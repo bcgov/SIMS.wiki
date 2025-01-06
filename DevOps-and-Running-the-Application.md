@@ -445,8 +445,18 @@ When redis cluster is restarted or pods are put down and started, and the cluste
 
  - STEP 3: Make the redis pods replicas to 6 -  This should automatically pass the queue-consumers.
 
-#### Total cluster failure recovery
-When partial cluster failure recovery in the above steps didnt work and the redis nodes are unable to connect the cluster we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
+#### Master and slave Connect Failure
+When the Redis Cluster is not able to connect the slaves or the master as below, or in most of the scenarios to recover the failing redis due to slave-master or master-master connect issues.
+ - To check the below, go to one of the pods in redis like 'redis-0' in this case and go to 'Terminal'
+ - Run command `redis-cli` and you will go into the redis command line terminal, when you can run cluster commands.
+ - Run `cluster nodes` to see the ip and the slave status.
+ - ![image](https://github.com/user-attachments/assets/e21de87e-0666-4ebe-a0f4-933f8b36b5f8)
+ - Check the ip of one of the master redis pod (redis-1/redis-2 --> Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and proceed further) as below, by going into the details of any one of the pods.
+ - ![image](https://github.com/user-attachments/assets/edbd65e7-e78b-4bdb-937a-165ab8a2f8cc)
+
+
+#### Total cluster failure recovery - When nothing above works - Important this is the last resort, we will not have any backups of db, as it clears the PVC also.
+The redis nodes are unable to connect the cluster we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
 
 Note: This is just a temporary solution as we do not have a permanent solution in place to recover the redis cluster. 
 This process will result in deleting all the redis data as we have to delete the stateful set.
