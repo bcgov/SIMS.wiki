@@ -453,6 +453,13 @@ When the Redis Cluster is not able to connect the slaves or the master as below,
  - ![image](https://github.com/user-attachments/assets/e21de87e-0666-4ebe-a0f4-933f8b36b5f8)
  - Check the ip of one of the master redis pod (redis-1/redis-2 --> Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and proceed further) as below, by going into the details of any one of the pods.
  - ![image](https://github.com/user-attachments/assets/edbd65e7-e78b-4bdb-937a-165ab8a2f8cc)
+ - ![image](https://github.com/user-attachments/assets/3edb3335-ad26-4f4f-9562-d7ec44b5ecb3)
+ - Clearly the ip's in the cluster nodes command and the pods are not same. This means the redis cluster is trying to connect to a master which has a different ip.
+ - Step to recover masters
+>  - Bring down the slave pods: Make the redis pods from 6 to 3 by into openshift(Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and if needed bring down the pods to 4).
+>  - Run the following Github action `Env Setup - Redis recovery in Openshift` - Check if the masters are Cluster meet successfully.
+>  - Make the redis pods replicas to 6 again. This should update the nodes.conf file in the redis cluster and when you run the `cluster nodes`command again in redis-0, you should see that the masters are connected but slaves are failing.
+>  - ![image](https://github.com/user-attachments/assets/038bed30-3390-4701-bd5c-db7eebcd4d15)
 
 
 #### Total cluster failure recovery - When nothing above works - Important this is the last resort, we will not have any backups of db, as it clears the PVC also.
