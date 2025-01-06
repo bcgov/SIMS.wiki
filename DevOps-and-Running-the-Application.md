@@ -440,7 +440,7 @@ WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
 
 When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster. Please follow the below make commands.
 
- - Step 1: Bring down the slave pods: Make the redis pods from 6 to 3 by into openshift.
+ - Step 1: Bring down the slave pods: Make the redis pods from 6 to 3 in openshift.
 
  - STEP 2: run the following Github action `Env Setup - Redis recovery in Openshift` - Check if the masters are Cluster meet successfully.
 
@@ -460,7 +460,7 @@ When the Redis Cluster is not able to connect the slaves or the master as below,
  - Clearly the ip's in the cluster nodes command and the pods are not same. This means the redis cluster is trying to connect to a master which has a different ip.
 
  - Step to recover masters pods
->  - Bring down the slave pods: Make the redis pods from 6 to 3 by into openshift(Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and if needed bring down the pods to 4).
+>  - Bring down the slave pods: Make the redis pods from 6 to 3 in openshift(Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and if needed bring down the pods to 4).
 >  - ![image](https://github.com/user-attachments/assets/13c495ac-da72-4bc9-9fbb-62d17d87684b)
 >  - Run the following Github action `Env Setup - Redis recovery in Openshift` - Check if the masters are Cluster meet successfully.
 >  - Make the redis pods replicas to 6 again. This should update the nodes.conf file in the redis cluster and when you run the `cluster nodes`command again in redis-0, you should see that the masters are connected but slaves are failing.
