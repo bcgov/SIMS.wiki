@@ -15,11 +15,9 @@ N.B: ROOT means repository root directory
     - [OpenShift Infrastructure](#openshift-infrastructure)
     - [OpenShift Template files](#openshift-template-files)
       - [Database](#database)
-        - [Backups](#backups)
     - [OpenShift Setup](#openshift-setup)
       - [Initial Setup](#initial-setup)
       - [SFTP Setup](#sftp-setup)
-      - [Patroni Setup](#patroni-setup)
       - [ClamAV setup](#clamav-setup)
       - [Crunchy setup](#crunchy-setup)
       - [Secrets Setup](#secrets-setup)
@@ -31,13 +29,8 @@ N.B: ROOT means repository root directory
       - [Redis Setup through Make](#redis-setup-through-make)
       - [Redis Setup through Github Actions](#redis-setup-through-github-actions)
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
-        - [Assign privileges for Database user](#assign-privileges-for-database-user)
-      - [Database Backups](#database-backups)
       - [Crunchy Backup and Restore](#crunchy-backup-and-restore)
-      - [NOTE : Additional commands to delete build and deploy containers for DB backup](#note-additional-commands-to-delete-build-and-deploy-containers-for-db-backup)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
-    - [Patroni Backup and Restore](#patroni-backup-and-restore)
-    - [Patroni](#patroni)
     - [Some Additional Commands](#some-additional-commands)
     - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
       - [Partial cluster failure recovery](#partial-cluster-failure-recovery)
@@ -139,24 +132,10 @@ Under `ROOT/devops/openshift/`, all the OpenShift related template files are sto
 #### Database
 
 Under `ROOT/devops/openshift/database/`, all the database related template files are stored.
-- `createdb-job.yml`: Job template to create separate database in patroni postgres database.
 - `mongo-ha-param.yml`: Parameter file to run  mongo template file mongo-ha.yml.
 - `mongo-ha.yml`: HA Mongo State-full-state deployment config template.
-- `patroni-deploy.yml`: Patroni(Postgres) State-full-state deployment template (Enhanced from BCGov sample [deploy.yml](https://github.com/bcgov/patroni-postgres-container/blob/master/samples/deploy.yaml)).
-- `patroni-pre-req.yml`: OpenShit secret creation template for Patroni app.
 - `redis-ha-deploy.yml`: Redis State-full-state deployment config template.
 - `redis-secrets.yml`: Redis secrets template.
-
-##### Backups
-
-Under `ROOT/devops/openshift/database-backup`, all the OpenShift database backups related templates file are stored. The templates were copied and adapted from [BCDevOps backup-container](https://github.com/BCDevOps/backup-container).
-
-The backups are executed in a container for Postgres databases. It follows different backup configurations where we have different containers to execute the different backups for different databases types.
-
-- `backup-build.yaml`: build template used by Postgres.
-- `backup-deploy.yaml`: deploy template used by Postgres.
-- `backup-example.conf`: sample configuration for backups.
-- `patroni-simsdb-backup`: current backup configuration shared by Postgres.
 
 ### OpenShift Setup
 
@@ -184,7 +163,6 @@ We have created a setup of make helper commands, Now we can perform following st
   - Input the action either install/upgrade/uninstall. 
   - ClamAV Image Tag for the version of clam av server in the workflow and `Run workflow'.
 
-
 #### Crunchy setup
 
 - Run Github action `Crunchy DB - Install/Upgrade` to create Crunchy server in openshift. 
@@ -192,17 +170,6 @@ We have created a setup of make helper commands, Now we can perform following st
   - Select the `Environment` to create the server.
   - Input the action `install`. 
   - `Run workflow'.
-
-
-#### Patroni Setup
-
-- Add to the existing env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
-
-  1. PVC_SIZE (optional, else the Patroni PVC_SIZE of the each pod will be defaulted to 2Gi)
-
-- Setup Patroni secrets: `make init-patroni NAMESPACE=$namespace`
-
-- Deploy Patroni: `make oc-deploy-patroni NAMESPACE=$namespace`
 
 #### SFTP Setup
 
@@ -300,45 +267,6 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Select the `Environment` to deploy the API Web Workers Queue-consumers.
   - `Run workflow'.
 
-- Note: API might not start for the first time, as the database user might not have proper privileges, please follow the below steps to assign privileges once the run-db-migration is complete in the github actions.
-
-#### Assign privileges for Database user
-
-- Connect the openshift terminal using the openshift token.
-- Go to the appropriate project `oc project $(NAMESPACE)`
-- Connect patroni service using the port-forward command `oc port-forward services/patroni-master 5453:5432`
-- Go to your local pgadmin/DbWeaver applications in your local machine and connect the database using the below connection parameters
-  - Host name - localhost
-  - Port - 5433 
-  - Database - SIMSDB
-  - Username - postgres
-  - Password -  Login to openshift -> go to the assigned Namespace -> Secrets -> patroni-creds -> Copy superuser-password
-  - <img width="503" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/99589e24-c0ad-407f-8a54-37d2902a9b25">
-
-- Open the Query tool and run the below privilege assignment commands.
-
-> > GRANT pg_read_all_settings TO "app_database_user";
-
-> > GRANT pg_read_all_stats TO "app_database_user";
-
-> > GRANT CONNECT ON DATABASE "SIMSDB" TO "app_database_user";
-
-> > GRANT USAGE ON SCHEMA sims TO "app_database_user";
-
-> > GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "app_database_user";
-
-> > GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA sims TO "app_database_user";
-
-> > GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA sims TO "app_database_user";
-
-> > ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO "app_database_user";
-
-> > ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT USAGE, SELECT, UPDATE ON SEQUENCES TO "app_database_user";
-
-> > GRANT TRUNCATE ON TABLE sims.federal_restrictions TO "app_database_user";
-
-### Database Backups
-
 ### Crunchy Backup and Restore
 - Note Crunchy has automatic jobs to have backups running automaticatlly to restore to a particular timestamp, make file has been created for ease of execution.
 - Run Github action `Crunchy DB - Install/Upgrade` to upgrade the crunchy helm chart in the openshift server. 
@@ -357,80 +285,9 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - ![image](https://github.com/user-attachments/assets/9b5a31f2-d86c-4bf7-a804-8e3641ed04b4)
   - This disables the restore in helm chart, thus even when the helm restore command is run again locally from the previous steps, the restore will not happen.
 
-### Patroni
-- If you have the env variables as part of the previous steps, ignore the below step.
-- Setup your env variable in `ROOT/.env` file or in `ROOT/devops/Makefile`, sample env file is available under `ROOT/configs/env-example`. The list of essential env variables are
-
-  1. NAMESPACE
-  2. BUILD_NAMESPACE
-  3. HOST_PREFIX (optional)
-
-- Create backup build for Postgres: `make oc-db-backup-patroni-simsdb-build`
-
-- Deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy`
-
-### Note: Additional commands to delete build and deploy containers for DB backup
-
-- Delete backup build for Postgres: `make oc-db-backup-patroni-simsdb-build-delete`
-
-- Delete deploy Postgress DB container: `make oc-db-backup-patroni-simsdb-deploy-delete`
-
 ## Troubleshooting and Additional Context
 
-### Patroni Backup and Restore
- - Login to openshift and go to the backup-container `patroni-simsdb-backup`.
- - Select the pods running in the backup container and open the terminal.
- - Run `./backup.sh -l` to list the available backups.
- - Run `./backup.sh -s` to do a current backup of the db.
- - Run `./backup.sh -r patroni-master/SIMSDB -f <specific backup filename from the backup list>`, to restore the postgres SIMSDB from the specific backup file.
-
- - Note: When a new patroni is spin up and restored by deleting the old Patroni including the PVC's then please follow the below troubleshooting.
-   - During the restore process, due to the mismatch in the database role previously created in patroni, the backup might have the old database role and the newly created will have the database role as app_database_user.
-   - Connect the new patroni using the local pgamin/dbweaver using the postgres user/pwd and run the below command. 
-   - > > > ALTER ROLE "app_database_user" RENAME TO "<Old_postgres_role>";
-   - > > > Old_postgres_role is the role name that is erroring when the restore was trying to run. If the name is not to be found, run `./backup.sh -r patroni-master/SIMSDB -f <specific backup filename from the backup list>`, it will throw an error stating the restore cannot be done with the role name not found. Note: Once you run the backup command, it might drop the 'SIMSDB' as the first command, so you may need to delete the old patroni and start again a new one.  
-   - Once the above role is rename is successful, run the restore, it should be successful. Try to run the below commands again to rename back the user to app_database_user with the changed new 'database-password' from openshift secrets 'patroni-creds'. 
-   - > > > ALTER ROLE "app_api_MUspRgoK"
-  RENAME TO "app_database_user";
-   - > > > ALTER ROLE "<Old_postgres_role>"
-WITH PASSWORD '<New database-password from openshift secrets - patroni-creds>'
-
-   - Take a backup again `./backup.sh -s` to do a current backup of the db and remove any old backups, as it might have the old role.
-   - Verify the backup again by restoring.
-   - Sequential backups happening after this should have the new database role and it should work seamlessly.
-
-### Patroni
- - The key commands you will want to be familiar with patronictl are:
-   - failover
-   - history
-   - list
-   - pause
-   - reinit
-   - resume
-   - version
- - General Diagnosis Steps
-   - `patronictl list`
-   - To reset a specific node, run `patronictl reinit <cluster_name>`
-   - If its not starting or the master is not assigned, please follow the below commands to find the master.
-     - This step will take a bit of guesswork, but we need to know which was the right master in order to recover correctly without losing data
-     - One way to determine this is to manually start up Postgres out of band with `pg_ctl -D /home/postgres/pgdata/pgroot/data start`.
-      - If the node is able to start up without showing any errors, it is possible that node was formerly the master node. If it crashes or exhibits any other errors, it's likely that node is a corrupted replica.
-      - If there are still Kibana logs, you could search in there to try and determine which was the master before the cluster failed as an alternative.
-    - After finding the master, run command to Restart the Postgres DB manually on patroni-1 with `patronictl restart patroni patroni-1`
-    - Once patroni master is started Restore Patroni cluster management with patroni resume.
-    - With patroni-master-1 as the elected leader, we can let Patroni manage things again
-    - After running this command, some of the other cluster nodes will hopefully realign with the elected leader. Use patronictl list frequently to keep tabs on the situation.
-    - Else Hard reset the defective master patroni-1 with `patronictl reinit patroni patroni-1` and try the resume and list commands.
-
-#### Note: In case still problems exists with Patroni please refer to this link: https://github.com/bcgov/common-service-showcase/wiki/Patroni-Troubleshooting
-
 ### Some Additional Commands
-
-- Create new database: `make create-new-db NEW_DB=newdbname JOB_NAME=openshift-jobname`
-
-- Delete the config map for databases config: `oc-db-backup-configmap-delete`
-
-- Delete the resources associate with Postgres database (PVCs are not deleted): `oc-db-backup-delete-postgresql`
 
 - Delete the resources associate with Mongo database (PVCs are not deleted): `oc-db-backup-delete-mongodb`
 
@@ -510,7 +367,7 @@ Follow the given set of instructions to deploy the redis instance and create clu
 ### Pod disruption budget and Pod replicas
 - All pods are created with 2 replicas and will go to a maximum of 10 replicas when load increases.
 - Pod disruption budget is set for all the deployment config pods (except the db backup container) with a maxUnavailable value of 1.
-- For the databases patroni and mongo has a maxUnavailable value of 1, but redis has a maxUnavailable of 2.
+- For the databases mongo has a maxUnavailable value of 1, but redis has a maxUnavailable of 2.
 - As per the configuration, when there is a drain of nodes or maintenance happening, only one node will be drained and the application will be live.
 - Sample PDB for our API is shown below:
 <img width="995" alt="image" src="https://github.com/bcgov/SIMS/assets/62901416/41807046-5123-4bbe-a896-e1dfbe19ea4e">
