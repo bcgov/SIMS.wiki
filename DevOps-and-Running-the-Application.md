@@ -447,7 +447,9 @@ When redis cluster is restarted or pods are put down and started, and the cluste
  - STEP 3: Make the redis pods replicas to 6 -  This should automatically pass the queue-consumers.
 
 #### Master and slave Connect Failure
+
 When the Redis Cluster is not able to connect the slaves or the master as below, or in most of the scenarios to recover the failing redis due to slave-master or master-master connect issues.
+
  - To check the below, go to one of the pods in redis like 'redis-0' in this case and go to 'Terminal'
  - Run command `redis-cli` and you will go into the redis command line terminal, when you can run cluster commands.
  - Run `cluster nodes` to see the ip and the slave status.
@@ -456,6 +458,7 @@ When the Redis Cluster is not able to connect the slaves or the master as below,
  - ![image](https://github.com/user-attachments/assets/edbd65e7-e78b-4bdb-937a-165ab8a2f8cc)
  - ![image](https://github.com/user-attachments/assets/3edb3335-ad26-4f4f-9562-d7ec44b5ecb3)
  - Clearly the ip's in the cluster nodes command and the pods are not same. This means the redis cluster is trying to connect to a master which has a different ip.
+
  - Step to recover masters pods
 >  - Bring down the slave pods: Make the redis pods from 6 to 3 by into openshift(Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and if needed bring down the pods to 4).
 >  - ![image](https://github.com/user-attachments/assets/13c495ac-da72-4bc9-9fbb-62d17d87684b)
@@ -468,16 +471,21 @@ When the Redis Cluster is not able to connect the slaves or the master as below,
 >  - Also if we verify the slave redis pods logs, you can see they are trying to connect the master but not successful as below.
 >  - ![image](https://github.com/user-attachments/assets/7a28f950-9ca0-4107-aa13-cf79b55daf1d)
 >  - ![image](https://github.com/user-attachments/assets/6f02746c-dcf4-42ba-b4b5-c5c44c27ed8c)
+
  - Step to recover slave pods
 >  - Delete the slave pods manually as below.
 >  - ![image](https://github.com/user-attachments/assets/b67f1fa7-13ba-4c94-b366-f319131f2dc5)
->  - This should automatically update the nodes.conf for new slaves to be connected to the cluster as below.
+>  - This should automatically update the nodes.conf for new slaves to be connected to the cluster as below and some slave pods the address is updated.
 >  - ![image](https://github.com/user-attachments/assets/2daf7271-b338-4d82-8f31-a964d0ca806a)
->  - 
->  - 
->  - 
->  - 
+>  - ![image](https://github.com/user-attachments/assets/a6952d8e-69b4-485d-80e3-b5d6747ed683)
+>  - Now when we try to run the same `cluster nodes` command in one of the masters, you can see all the slave and masters are connected successfully and the ips are the appropriate ones from the pods.
+>  - ![image](https://github.com/user-attachments/assets/fcb8f4ac-c441-424d-b38c-6ca795c5f19c)
+>  - ![image](https://github.com/user-attachments/assets/24a1d68b-13df-4ca2-b544-15a02e9499d8)
+>  - ![image](https://github.com/user-attachments/assets/e40fb448-b81f-4f77-b8c5-3f6ee6853889)
+>  - ![image](https://github.com/user-attachments/assets/3f2fd754-10ab-428c-a224-46ba151a1f52)
 
+ - Now the queue-consumers pods will recover automatically.
+> ![image](https://github.com/user-attachments/assets/8250101b-56a7-4c48-9520-40d97a1346d9)
 
 #### Total cluster failure recovery
 ##### When nothing above works - Important this is the last resort, we will not have any backups of db, as it clears the PVC also.
