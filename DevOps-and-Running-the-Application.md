@@ -285,6 +285,21 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - ![image](https://github.com/user-attachments/assets/9b5a31f2-d86c-4bf7-a804-8e3641ed04b4)
   - This disables the restore in helm chart, thus even when the helm restore command is run again locally from the previous steps, the restore will not happen.
 
+### Crunchy `read-only-user` setup
+**Steps to Perform in Master Node of Postgres**
+1. Wait around 20 mins to deploy helm chart completely after Helm upgrade.
+2. Go to Master PG Pod in OC.
+3. Run following commands
+```
+-- 2. Connect as postgres superuser
+psql -U postgres simsdb
+
+-- 3. Run these commands to set up read-only permissions
+GRANT CONNECT ON DATABASE simsdb TO "read-only-user";
+GRANT USAGE ON SCHEMA sims TO "read-only-user";
+GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "read-only-user";
+ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT ON TABLES TO "read-only-user";
+```
 ## Troubleshooting and Additional Context
 
 ### Some Additional Commands
