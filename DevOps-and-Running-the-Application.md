@@ -295,7 +295,6 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 psql -U postgres simsdb
 
 -- 3. Run these commands to set up read-only permissions
-GRANT CONNECT ON DATABASE simsdb TO "read-only-user";
 GRANT USAGE ON SCHEMA sims TO "read-only-user";
 GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "read-only-user";
 ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT ON TABLES TO "read-only-user";
