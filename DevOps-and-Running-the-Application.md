@@ -288,13 +288,11 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 ### Crunchy `read-only-user` setup
 **Steps to Perform in Master Node of Postgres**
 1. Wait around 20 mins to deploy helm chart completely after Helm upgrade.
-2. Go to Master PG Pod in OC.
-3. Run following commands
-```
--- 2. Connect as postgres superuser
-psql -U postgres simsdb
+2. Run `connect-[ENV]-db-superuser` for each environment from `~/sources/makefile`  eg. `connect-dev-db-superuser`
+3. For superuser credentials please look into openshift secrets. Secret name: simsdb-pguser-postgres Secret key names: `user` and `password`.
+4. Once connected to Database as superuser, run the following commands.
 
--- 3. Run these commands to set up read-only permissions
+```
 GRANT USAGE ON SCHEMA information_schema TO "read-only-user";
 GRANT USAGE ON SCHEMA sims TO "read-only-user";
 GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "read-only-user";
