@@ -288,7 +288,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 ### Crunchy `read-only-user` setup
 **Steps to Perform in Master Node of Postgres**
 1. Wait around 20 mins to deploy helm chart completely after Helm upgrade.
-2. Run `connect-[ENV]-db-superuser` for each environment from `~/sources/makefile`  eg. `connect-dev-db-superuser`
+2. Run `connect-[ENV]-db-superuser` for each environment from `~/sources/makefile`  eg. `make connect-dev-db-superuser MASTER_POD=Pod_id`
 3. For superuser credentials please look into openshift secrets. Secret name: simsdb-pguser-postgres Secret key names: `user` and `password`.
 4. Once connected to Database as superuser, run the following commands.
 
