@@ -138,6 +138,31 @@ https://github.com/bcgov/SIMS/tree/v1.1.0-318/sources/packages/backend/apps/db-m
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/1ef5e01d-9f86-47af-b547-d2a4883e3104)
 
+### DB Migrations Rollback
+
+To execute the database rollback, please execute the GitHub Action [Release - Deploy DB Migrations REPL](https://github.com/bcgov/SIMS/actions/workflows/release-deploy-db-migrations-repl.yml) to create a temporary POD in the environment to allow DB migrations commands to be executed. Please provide the release version and environment, as shown below.
+
+![image](https://github.com/user-attachments/assets/37f256de-19d1-4958-838c-1e6450a4333e)
+
+A new POD named `[dev/test/stg]-db-migrations-repl-sims` will be created in Openshift.
+
+Please use the POD terminal to interact with the REPL.
+Once on terminal type: npm run migration:repl");
+- Some available commands:
+  - await get(DBMigrationsService).list()
+  - await get(DBMigrationsService).run()
+  - await get(DBMigrationsService).revert()
+Use '.exit' to leave the REPL.
+
+![image](https://github.com/user-attachments/assets/3c9e5c70-dd49-41cc-91b3-b5700c14b266)
+
+_Note:_ only errors and warnings are logged. In case more details are needed, all logs can be enabled using the ENV variable `LOG_ALL` in the POD.
+
+![image](https://github.com/user-attachments/assets/b46d6f17-1e0c-4dab-ae11-364e3037d04e)
+
+
+
+
 
 
 
