@@ -26,8 +26,7 @@ N.B: ROOT means repository root directory
           - [Build Forms](#build-forms)
           - [Deploy Forms](#deploy-forms)
         - [Formio Definition Deployment](#formio-definition-deployment)
-      - [Redis Setup through Make](#redis-setup-through-make)
-      - [Redis Setup through Github Actions](#redis-setup-through-github-actions)
+      - [Redis Setup](#redis-setup)
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
       - [Crunchy Backup and Restore](#crunchy-backup-and-restore)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
@@ -132,10 +131,7 @@ Under `ROOT/devops/openshift/`, all the OpenShift related template files are sto
 #### Database
 
 Under `ROOT/devops/openshift/database/`, all the database related template files are stored.
-- `mongo-ha-param.yml`: Parameter file to run  mongo template file mongo-ha.yml.
 - `mongo-ha.yml`: HA Mongo State-full-state deployment config template.
-- `redis-ha-deploy.yml`: Redis State-full-state deployment config template.
-- `redis-secrets.yml`: Redis secrets template.
 
 ### OpenShift Setup
 
@@ -197,9 +193,8 @@ We have created a setup of make helper commands, Now we can perform following st
 
 ##### Build and Deploy
 
-- Popluate the mongo-ha-param.yml with the required values for mongo db creation.
-
-- Create Mongo DB: `make oc-deploy-ha-mongo NAMESPACE=$namespace`
+- Create Mongo DB: Run Github action `Env Setup - Deploy HA Mongo in Openshift for Formio`. Select the volume limit for the PVC, if not given default 2Gi will be taken during installation.
+![image](https://github.com/user-attachments/assets/2e0e1049-2626-4685-a5b7-cec6114c3a66)
 
 Note: For a fresh install we may need to [Build Forms](#build-forms) in the tools namespace and then deploy, else for deploying into a new environment, where the build is already available [Deploy Forms](#deploy-forms) is enough.
 
@@ -233,31 +228,12 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
   - Select the `Environment` to build, deploy the Forms server and its related secrets, service and routes.
   - Input the tag as `Build Ref` in the workflow and `Run workflow'.
 
-### Redis Setup through Make
-
-- Setup Redis secrets: 
-  - `make init-redis NAMESPACE=$namespace`
-
-- Deploy Redis with 6 replicas: 
-  - `make deploy-redis NAMESPACE=$namespace`
-
-- Initialize the Redis Cluster
-  - Make sure that all the redis pods are up and running before initializing the cluster:
-    - `make init-redis-cluster NAMESPACE=$namespace REDIS_PORT=$redis_port`
-  - When prompted, type 'yes'
-
-### Redis Setup through Github Actions
-
-- Setup Redis: 
-  - Go to [Env Setup - Deploy Redis in Openshift](https://github.com/bcgov/SIMS/actions/workflows/env-setup-deploy-redis.yml). Select branch or tag and the environment. Click on "Run Workflow".
-
-![image](https://github.com/bcgov/SIMS/assets/78114138/90b08684-f534-4da6-b6a1-574d132323dc)
-
-- Initialize Redis Cluster:
-  - Make sure that all the redis pods are up and running before initializing the cluster.
-  - Go to [Env Setup - Initialize Redis Cluster in Openshift](https://github.com/bcgov/SIMS/actions/workflows/env-setup-init-redis-cluster-redis.yml). Select branch or tag and the environment. Click on "Run Workflow".
-
-![image](https://github.com/bcgov/SIMS/assets/78114138/42889495-809d-4e16-a732-5bce66135a7e)
+### Redis Setup
+- Run Github action `Redis Cluster - Install/Upgrade` to create Redis-cluster in openshift. 
+![image](https://github.com/user-attachments/assets/675a534e-f313-4530-9dc6-e494ac0ea551)
+  - Select the `Environment` to create the server.
+  - Input the action either install/upgrade. 
+  - `Run workflow'.
 
 ### Deploy API, Web, Workers, Queue-consumers
 
@@ -366,12 +342,9 @@ This process will result in deleting all the redis data as we have to delete the
 
 Follow the given set of instructions to deploy the redis instance and create cluster.
 
- - STEP 1: run the following command to delete the stateful set and other redis dependencies `make delete-redis NAMESPACE=$namespace` 
-   
-   Or go to [Env Setup - Delete Redis in Openshift](https://github.com/bcgov/SIMS/actions/workflows/env-setup-delete-redis.yml), select a branch or tag, select the environment and click on "Run Workflow" like the image below:
-![image](https://github.com/bcgov/SIMS/assets/78114138/cc3650ee-e68c-450a-aed2-f3b511f3c7dc)
+ - STEP 1: Delete the redis-cluster using the Helm uninstall in the helm openshift console.
 
- - STEP 2: Follow the instructions from the section above [Redis Setup through Make](#redis-setup-through-make) or [Redis Setup through Github Actions](#redis-setup-through-github-actions) to setup redis.
+ - STEP 2: Follow the instructions from the section above [Redis Setup](#redis-setup) to setup redis.
 
  - STEP 3: Restart queue-consumers and api. 
 
