@@ -194,6 +194,7 @@ We have created a setup of make helper commands, Now we can perform following st
 ##### Build and Deploy
 
 - Create Mongo DB: Run Github action `Env Setup - Deploy HA Mongo in Openshift for Formio`. Select the volume limit for the PVC, if not given default 2Gi will be taken during installation.
+
 ![image](https://github.com/user-attachments/assets/2e0e1049-2626-4685-a5b7-cec6114c3a66)
 
 Note: For a fresh install we may need to [Build Forms](#build-forms) in the tools namespace and then deploy, else for deploying into a new environment, where the build is already available [Deploy Forms](#deploy-forms) is enough.
