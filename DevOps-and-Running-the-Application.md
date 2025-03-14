@@ -284,7 +284,8 @@ ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT ON TABLES TO "read-only-use
 
 #### Partial cluster failure recovery
 
-When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster. 
+When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster.
+
 Please run the below command in the redis terminal in one of the pods, to find if the nodes are failing.
 ```
 CLUSTER NODES
