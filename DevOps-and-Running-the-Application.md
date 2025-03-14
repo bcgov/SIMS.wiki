@@ -33,7 +33,6 @@ N.B: ROOT means repository root directory
     - [Some Additional Commands](#some-additional-commands)
     - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
       - [Partial cluster failure recovery](#partial-cluster-failure-recovery)
-      - [Master and slave connect failure](#master-and-slave-connect-failure)
       - [Total cluster failure recovery](#total-cluster-failure-recovery)
     - [Pod disruption budget and Pod replicas](#pod-disruption-budget-and-pod-replicas)
 
@@ -285,61 +284,18 @@ ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT ON TABLES TO "read-only-use
 
 #### Partial cluster failure recovery
 
-When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster. Please follow the below make commands.
+When redis cluster is restarted or pods are put down and started, and the cluster did not recover gracefully in the openshift environment, or when the Redis node does not connect to another node and join the cluster. 
+Please run the below command in the redis terminal in one of the pods, to find if the nodes are failing.
+```
+CLUSTER NODES
+```
 
- - Step 1: Bring down the slave pods: Make the redis pods from 6 to 3 in openshift.
+ - Run the following Github action `Env Setup - Redis recovery in Openshift` - Check if the masters are Cluster meet successfully.
 
- - STEP 2: run the following Github action `Env Setup - Redis recovery in Openshift` - Check if the masters are Cluster meet successfully.
-
- - STEP 3: Make the redis pods replicas to 6 -  This should automatically pass the queue-consumers.
-
-#### Master and slave Connect Failure
-
-When the Redis Cluster is not able to connect the slaves or the master as below, or in most of the scenarios to recover the failing redis due to slave-master or master-master connect issues.
-
- - To check the below, go to one of the pods in redis like 'redis-0' in this case and go to 'Terminal'
- - Run command `redis-cli` and you will go into the redis command line terminal, when you can run cluster commands.
- - Run `cluster nodes` to see the ip and the slave status.
- - ![image](https://github.com/user-attachments/assets/e21de87e-0666-4ebe-a0f4-933f8b36b5f8)
- - Check the ip of one of the master redis pod (redis-1/redis-2 --> Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and proceed further) as below, by going into the details of any one of the pods.
- - ![image](https://github.com/user-attachments/assets/edbd65e7-e78b-4bdb-937a-165ab8a2f8cc)
- - ![image](https://github.com/user-attachments/assets/3edb3335-ad26-4f4f-9562-d7ec44b5ecb3)
- - Clearly the ip's in the cluster nodes command and the pods are not same. This means the redis cluster is trying to connect to a master which has a different ip.
-
- - Step to recover masters pods
->  - Bring down the slave pods: Make the redis pods from 6 to 3 in openshift(Note, sometimes those might not be the masters, go to logs to verify atleast 3 masters are up and if needed bring down the pods to 4).
->  - ![image](https://github.com/user-attachments/assets/13c495ac-da72-4bc9-9fbb-62d17d87684b)
->  - Run the following Github action `Env Setup - Redis recovery in Openshift` - Check if the masters are Cluster meet successfully.
->  - Make the redis pods replicas to 6 again. This should update the nodes.conf file in the redis cluster and when you run the `cluster nodes`command again in redis-0, you should see that the masters are connected but slaves are failing.
->  - ![image](https://github.com/user-attachments/assets/f7ec092e-5991-4347-a985-954334ab662f)
->  - ![image](https://github.com/user-attachments/assets/038bed30-3390-4701-bd5c-db7eebcd4d15)
->  - This is because the masters are up and connected in the cluster but there are no slaves to serve its slots. This can be verified by checking one of the master redis pods as below.
->  - ![image](https://github.com/user-attachments/assets/3ee3b183-81a2-48ce-837d-7dffcb2dec39)
->  - Also if we verify the slave redis pods logs, you can see they are trying to connect the master but not successful as below.
->  - ![image](https://github.com/user-attachments/assets/7a28f950-9ca0-4107-aa13-cf79b55daf1d)
->  - ![image](https://github.com/user-attachments/assets/6f02746c-dcf4-42ba-b4b5-c5c44c27ed8c)
-
- - Step to recover slave pods
->  - Delete the slave pods manually as below.
->  - ![image](https://github.com/user-attachments/assets/b67f1fa7-13ba-4c94-b366-f319131f2dc5)
->  - This should automatically update the nodes.conf for new slaves to be connected to the cluster as below and some slave pods the address is updated.
->  - ![image](https://github.com/user-attachments/assets/2daf7271-b338-4d82-8f31-a964d0ca806a)
->  - ![image](https://github.com/user-attachments/assets/a6952d8e-69b4-485d-80e3-b5d6747ed683)
->  - Now when we try to run the same `cluster nodes` command in one of the masters, you can see all the slave and masters are connected successfully and the ips are the appropriate ones from the pods.
->  - ![image](https://github.com/user-attachments/assets/fcb8f4ac-c441-424d-b38c-6ca795c5f19c)
->  - ![image](https://github.com/user-attachments/assets/24a1d68b-13df-4ca2-b544-15a02e9499d8)
->  - ![image](https://github.com/user-attachments/assets/e40fb448-b81f-4f77-b8c5-3f6ee6853889)
->  - ![image](https://github.com/user-attachments/assets/3f2fd754-10ab-428c-a224-46ba151a1f52)
-
- - Now the queue-consumers pods will recover automatically.
-> ![image](https://github.com/user-attachments/assets/8250101b-56a7-4c48-9520-40d97a1346d9)
 
 #### Total cluster failure recovery
-##### When nothing above works - Important this is the last resort, we will not have any backups of db, as it clears the PVC also.
+##### When nothing above works - Important this is the last resort, we will not have any backups of db, but one good thing is it will not clear the PVCs, so when reinstalled, the PVCs are reused and no loss of data is expected.
 The redis nodes are unable to connect the cluster we have to delete and deploy the redis instances and create cluster again to make redis up and running normally. 
-
-Note: This is just a temporary solution as we do not have a permanent solution in place to recover the redis cluster. 
-This process will result in deleting all the redis data as we have to delete the stateful set.
 
 Follow the given set of instructions to deploy the redis instance and create cluster.
 
