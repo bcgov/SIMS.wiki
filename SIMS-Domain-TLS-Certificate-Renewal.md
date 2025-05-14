@@ -21,7 +21,7 @@ CA_Certificate = TLSChain.txt
 
 ![image](https://github.com/user-attachments/assets/34da323f-1a29-42ba-ba25-b289bd7508be)
 
-8. Run the Deploy-All workflow to DEV. 
+8. Run the Deploy-All workflow to DEV. Deployment to other environments will occur through regular stages in upcoming releases. 
 9. Verify that the certificate has been updated by checking the certificate in the browser and with SSL checker linked below. 
 
 https://www.sslshopper.com/ssl-checker.html 
