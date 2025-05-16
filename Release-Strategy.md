@@ -57,7 +57,7 @@ Step 3: Once step 2 is done, the commit will become the part of new branch. So j
 
 ![image](https://github.com/bcgov/SIMS/assets/61259237/361d0537-2ebc-4d28-b96f-875e8f4df033)
 
-3. Execute the GutHub action [Release - Build All](https://github.com/bcgov/SIMS/actions/workflows/release-build-all.yml) to generate the tag and the release build.
+3. Execute the GutHub action [Release - Build All](https://github.com/bcgov/SIMS/actions/workflows/release-build-all.yml) to generate the tag and the release build. This may not be required if ahotfix PR will be merged into the hotfix branch. 
 
 ![image](https://github.com/bcgov/SIMS/assets/77353155/f680cd7c-f498-4363-975f-3eea7d38339b)
 
