@@ -312,9 +312,7 @@ Type:                  Succeeded
 - Once all the pods are up and running, check the postgres version:
 `oc exec -it << postgres cluster pod name >> -n << NAMESPACE >> -- psql -c "SELECT version();"`
 
-Steps for the restore:
-
-- In case of any issues with the upgrade, for the restore using the PVCs, run the following commands:
+Steps for the restore in case of any issues with the upgrade, for the restore using the PVCs, run the following commands:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
 
