@@ -313,6 +313,7 @@ Steps for the restore:
 For the automated restore using the PVCs, run the following command:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
+
 `oc annotate -n << NAMESPACE >> postgrescluster simsdb --overwrite postgres-operator.crunchydata.com/pgbackrest-restore=<< set restore time here >>`
 
 ### Crunchy `read-only-user` setup
