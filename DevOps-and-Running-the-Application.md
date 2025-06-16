@@ -277,6 +277,12 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 `oc get pgupgrade -n << NAMESPACE >>`
 `oc describe pgupgrade simsdb-pgupgrade-15-to-17 -n << NAMESPACE >>`
 
+To find the pod name related to the pgupgrade, run the following:
+`oc -n << NAMESPACE >> get pods | grep pgupgrade`
+
+After retrieving the correct pod, run the below to see the live logs:
+`oc -n cf7f4c-dev logs -f << pod name >>`
+
 - When monitoring the above status and finding that the status is set to "false" and the reason is listed as "PGClusterNotShutdown" with type as "Progressing", run the below command to annotate the cluster:
 `oc -n << NAMESPACE >> annotate postgrescluster simsdb postgres-operator.crunchydata.com/allow-upgrade="simsdb-pgupgrade-15-to-17"`
 
