@@ -308,7 +308,7 @@ Type:                  Succeeded
 
 Steps for the restore:
 
-- In case of any issues with the upgrade, for the restore using the PVCs, run the following command:
+- In case of any issues with the upgrade, for the restore using the PVCs, run the following commands:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
 
