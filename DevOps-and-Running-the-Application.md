@@ -29,6 +29,7 @@ N.B: ROOT means repository root directory
       - [Redis Setup](#redis-setup)
       - [Deploy API, Web, Workers, Queue-consumers](#deploy-api-web-workers-queue-consumers)
       - [Crunchy Backup and Restore](#crunchy-backup-and-restore)
+      - [Postgres major version upgrade steps](#postgres-major-version-upgrade-steps)
   - [Troubleshooting and Additional Context](#troubleshooting-and-additional-context)
     - [Some Additional Commands](#some-additional-commands)
     - [Redis cluster failing to recover](#redis-cluster-failing-to-recover)
