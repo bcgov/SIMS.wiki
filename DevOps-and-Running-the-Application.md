@@ -264,7 +264,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ### Postgres major version upgrade steps:
 
-- Take a full backup of the database by running the below command in the simsdb-repo-host-0 pod terminal:
+- Take a full backup of the database by running the below command in the `simsdb-repo-host-0` pod terminal:
 `pgbackrest --stanza=db backup --type=full`
 
 - Check if the backup is successfully taken by running the below command in the simsdb-repo-host-0 pod terminal:
