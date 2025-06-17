@@ -267,13 +267,13 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 - Take a full backup of the database by running the below command in the `simsdb-repo-host-0` pod terminal:
 `pgbackrest --stanza=db backup --type=full`
 
-- Check if the backup is successfully taken by running the below command in the simsdb-repo-host-0 pod terminal:
+- Check if the backup is successfully taken by running the below command in the `simsdb-repo-host-0` pod terminal:
 `pgbackrest info`
 
-- Bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services. Keep a note of the number of pods for each of these services.
+- Bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services. Keep a note of the number of pods for each of these services before making them 0.
 
 - Upgrade the database:
-`make pg-upgrade NAME=crunchy NAMESPACE=<< NAMESPACE >>`
+`make pg-upgrade NAME=crunchy NAMESPACE=<< NAMESPACE >> FROM_VERSION="<< from version >>" TO_VERSION="<< to version >>"`
 
 - Monitor the postgres upgrade process with:
 `oc get pgupgrade -n << NAMESPACE >>`
@@ -287,7 +287,7 @@ After retrieving the correct pod, run the below to see the live logs:
 `oc -n cf7f4c-dev logs -f << pod name >>`
 
 - When monitoring the above status and finding that the status is set to "false" and the reason is listed as "PGClusterNotShutdown" with type as "Progressing", run the below command to annotate the cluster:
-`oc -n << NAMESPACE >> annotate postgrescluster simsdb postgres-operator.crunchydata.com/allow-upgrade="simsdb-pgupgrade-15-to-17"`
+`oc -n << NAMESPACE >> annotate postgrescluster simsdb postgres-operator.crunchydata.com/allow-upgrade="simsdb-pgupgrade-<< from version >>-to-<< to version >>"`
 
 - Now shutdown the cluster to allow the upgrade to proceed:
 `oc patch postgrescluster simsdb -n << NAMESPACE >> --type=merge -p '{"spec":{"shutdown":true}}'`
@@ -295,7 +295,7 @@ After retrieving the correct pod, run the below to see the live logs:
 - Again monitor the postgres upgrade process with:
 `oc get pgupgrade -n << NAMESPACE >>`
 
-`oc describe pgupgrade simsdb-pgupgrade-15-to-17 -n << NAMESPACE >>`
+`oc describe pgupgrade simsdb-pgupgrade-<< from version >>-to-<< to version >> -n << NAMESPACE >>`
 
 One should see the below:
 Reason:                PGUpgradeProgressing
@@ -308,7 +308,7 @@ Status:                True
 Type:                  Succeeded
 
 - Now set the latest postgres version for the Postgres Cluster resource and then restart the cluster:
-`oc patch postgrescluster simsdb -n << NAMESPACE >> --type=merge -p '{"spec":{"postgresVersion":17, "shutdown":false}}'`
+`oc patch postgrescluster simsdb -n << NAMESPACE >> --type=merge -p '{"spec":{"postgresVersion":<< to version >>, "shutdown":false}}'`
 
 - After running the above command, run the below to check the status of the pods:
 `oc get pods -n << NAMESPACE >> -w`
@@ -317,6 +317,8 @@ Type:                  Succeeded
 `oc exec -it << postgres cluster pod name >> -n << NAMESPACE >> -- psql -c "SELECT version();"`
 
 - Restart all the previously stopped services by restoring their pod counts to their original values.
+
+- After the upgrade is complete, update the `values-{{namespace}}` resource file to have the latest upgraded postgres version. 
 
 Steps for the restore in case of any issues with the upgrade, for the restore using the PVCs, run the following commands:
 
