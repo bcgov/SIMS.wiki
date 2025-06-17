@@ -270,6 +270,8 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 - Check if the backup is successfully taken by running the below command in the simsdb-repo-host-0 pod terminal:
 `pgbackrest info`
 
+- Bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services. Keep a note of the number of pods for each of these services.
+
 - Upgrade the database:
 `make pg-upgrade NAME=crunchy NAMESPACE=<< NAMESPACE >>`
 
@@ -313,6 +315,8 @@ Type:                  Succeeded
 
 - Once all the pods are up and running, check the postgres version:
 `oc exec -it << postgres cluster pod name >> -n << NAMESPACE >> -- psql -c "SELECT version();"`
+
+- Restart all the previously stopped services by restoring their pod counts to their original values.
 
 Steps for the restore in case of any issues with the upgrade, for the restore using the PVCs, run the following commands:
 
