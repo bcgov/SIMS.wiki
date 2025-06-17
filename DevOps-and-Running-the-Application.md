@@ -275,6 +275,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 - Monitor the postgres upgrade process with:
 `oc get pgupgrade -n << NAMESPACE >>`
+
 `oc describe pgupgrade simsdb-pgupgrade-15-to-17 -n << NAMESPACE >>`
 
 To find the pod name related to the pgupgrade, run the following:
@@ -291,6 +292,7 @@ After retrieving the correct pod, run the below to see the live logs:
 
 - Again monitor the postgres upgrade process with:
 `oc get pgupgrade -n << NAMESPACE >>`
+
 `oc describe pgupgrade simsdb-pgupgrade-15-to-17 -n << NAMESPACE >>`
 
 One should see the below:
