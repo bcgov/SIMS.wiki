@@ -322,11 +322,13 @@ Type:                  Succeeded
 
 - Once the upgrade is complete, remove the completed `pgupgrade` jobs from the openshift console.
 
-Steps for the restore in case of any issues with the upgrade, for the restore using the PVCs, run the following commands:
+Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
 
 `oc annotate -n << NAMESPACE >> postgrescluster simsdb --overwrite postgres-operator.crunchydata.com/pgbackrest-restore=<< set restore time here >>`
+
+`make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=false`
 
 ### Crunchy `read-only-user` setup
 **Steps to Perform in Master Node of Postgres**
