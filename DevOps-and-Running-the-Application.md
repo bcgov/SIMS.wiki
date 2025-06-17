@@ -318,7 +318,9 @@ Type:                  Succeeded
 
 - Restart all the previously stopped services by restoring their pod counts to their original values.
 
-- After the upgrade is complete, update the `values-{{namespace}}.yaml` and the `values.yaml` resource files and create a pull request to have the latest upgraded postgres version. This ensures that when the next time `helm upgrade` is called, it has the most updated postgres version. 
+- Once the upgrade is complete, update the `values-{{namespace}}.yaml` and the `values.yaml` resource files and create a pull request to have the latest upgraded postgres version. This ensures that when the next time `helm upgrade` is called, it has the most updated postgres version. 
+
+- Once the upgrade is complete, remove the completed `pgupgrade` jobs from the openshift console.
 
 Steps for the restore in case of any issues with the upgrade, for the restore using the PVCs, run the following commands:
 
