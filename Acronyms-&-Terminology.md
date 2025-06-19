@@ -77,7 +77,7 @@ The B.C. Government defaults to "Canadian spelling" which is a combination of Am
 | Dependents | Dependants | Use British spelling with "a"
 | Enrollment | Enrolment | Use British spelling with one "l"
 | Legal signing authority | Legal Signing Authority | Capitalize as it is a noun
-| Full time | Full-time | Use with a dash
-| Part time | Part-time | Use with a dash
+| Full time | Full-time/full-time | Use with a dash
+| Part time | Part-time/part-time | Use with a dash
 | Regulating | Regulatory | Wording is used in policy manuals
 | School | Institutions | Not changing at this time as it is a big change for SABC
