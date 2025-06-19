@@ -276,11 +276,11 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 The above workflow is responsible for the following:
 
-* running the postgres-upgrade resource via helm upgrade --install to initiate the postgres version upgrade
-* annotating the cluster for the upgrade
-* patching the cluster to allow it to shutdown for the upgrade
-* removing the annotation after the upgrade completes successfully
-* starting the cluster back with the upgraded postgres version
+1. running the postgres-upgrade resource via helm upgrade --install to initiate the postgres version upgrade
+2. annotating the cluster for the upgrade
+3. patching the cluster to allow it to shutdown for the upgrade
+4. removing the annotation after the upgrade completes successfully
+5. starting the cluster back with the upgraded postgres version
 
 - Once the workflow completes, wait for all the pods to be up and running, then check the postgres version:
 `oc exec -it << postgres cluster pod name >> -n << NAMESPACE >> -- psql -c "SELECT version();"`
