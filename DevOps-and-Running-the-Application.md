@@ -270,57 +270,26 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 - Check if the backup is successfully taken by running the below command in the `simsdb-repo-host-0` pod terminal:
 `pgbackrest info`
 
-- Bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services. Keep a note of the number of pods for each of these services before making them 0.
+- Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
 
-- Upgrade the database:
-`make pg-upgrade NAME=crunchy NAMESPACE=<< NAMESPACE >> FROM_VERSION="<< from version >>" TO_VERSION="<< to version >>"`
+- Upgrade the database using the github action `Crunchy DB - Postgres Version Upgrade`
 
-- Monitor the postgres upgrade process with:
-`oc get pgupgrade -n << NAMESPACE >>`
+The above workflow is responsible for the following:
 
-`oc describe pgupgrade simsdb-pgupgrade-15-to-17 -n << NAMESPACE >>`
+* running the postgres-upgrade resource via helm upgrade --install to initiate the postgres version upgrade
+* annotating the cluster for the upgrade
+* patching the cluster to allow it to shutdown for the upgrade
+* removing the annotation after the upgrade completes successfully
+* starting the cluster back with the upgraded postgres version
 
-To find the pod name related to the pgupgrade, run the following:
-`oc -n << NAMESPACE >> get pods | grep pgupgrade`
-
-After retrieving the correct pod, run the below to see the live logs:
-`oc -n cf7f4c-dev logs -f << pod name >>`
-
-- When monitoring the above status and finding that the status is set to "false" and the reason is listed as "PGClusterNotShutdown" with type as "Progressing", run the below command to annotate the cluster:
-`oc -n << NAMESPACE >> annotate postgrescluster simsdb postgres-operator.crunchydata.com/allow-upgrade="simsdb-pgupgrade-<< from version >>-to-<< to version >>"`
-
-- Now shutdown the cluster to allow the upgrade to proceed:
-`oc patch postgrescluster simsdb -n << NAMESPACE >> --type=merge -p '{"spec":{"shutdown":true}}'`
-
-- Again monitor the postgres upgrade process with:
-`oc get pgupgrade -n << NAMESPACE >>`
-
-`oc describe pgupgrade simsdb-pgupgrade-<< from version >>-to-<< to version >> -n << NAMESPACE >>`
-
-One should see the below:
-Reason:                PGUpgradeProgressing
-Status:                True
-Type:                  Progressing
-
-After waiting for a few minutes, once the upgrade completes, the status would change as below:
-Reason:                PGUpgradeSucceeded
-Status:                True
-Type:                  Succeeded
-
-- Now set the latest postgres version for the Postgres Cluster resource and then restart the cluster:
-`oc patch postgrescluster simsdb -n << NAMESPACE >> --type=merge -p '{"spec":{"postgresVersion":<< to version >>, "shutdown":false}}'`
-
-- After running the above command, run the below to check the status of the pods:
-`oc get pods -n << NAMESPACE >> -w`
-
-- Once all the pods are up and running, check the postgres version:
+- Once the workflow completes, wait for all the pods to be up and running, then check the postgres version:
 `oc exec -it << postgres cluster pod name >> -n << NAMESPACE >> -- psql -c "SELECT version();"`
 
-- Restart all the previously stopped services by restoring their pod counts to their original values.
+- Deploy the application again.
 
-- Once the upgrade is complete, update the `values-{{namespace}}.yaml` and the `values.yaml` resource files and create a pull request to have the latest upgraded postgres version. This ensures that when the next time `helm upgrade` is called, it has the most updated postgres version. 
-
-- Once the upgrade is complete, remove the completed `pgupgrade` jobs from the openshift console.
+- Once the upgrade is complete, do the following: 
+* remove the completed `pgupgrade` jobs from the openshift console.
+* update the `values-{{namespace}}.yaml` and the `values.yaml` resource files and create a pull request to have the latest upgraded postgres version. This ensures that when the next time `helm upgrade` is called, it has the most updated postgres version. 
 
 Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
