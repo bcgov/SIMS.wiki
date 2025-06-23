@@ -294,16 +294,16 @@ The above workflow is responsible for the following:
 
 - Post-Upgrade Tasks
 
-Run the following in the master pod of the postgres cluster to update the postgres sql tables:
+1. Run the following in the master pod of the postgres cluster to update the postgres sql tables:
 `vacuumdb --all --analyze-in-stages`
 
-After the upgrade is successful and thoroughly checked by connecting to the database, checking the version and checking the data, run the following in the master pod to delete the old cluster:
+2. After the upgrade is successful and thoroughly checked by connecting to the database, checking the version and checking the data, run the following in the master pod to delete the old cluster:
 `psql -f /pgdata/delete_old_cluster.sh`
 
-To delete the WAL (Write-Ahead Logging) files from the previous postgres version, run the following:
+3. To delete the WAL (Write-Ahead Logging) files from the previous postgres version, run the following:
 `psql -f /pgdata/pg15_wal`
 
-To upgrade the pgaudit extension, run the following in the master pod of the postgres cluster:
+4. To upgrade the pgaudit extension, run the following in the master pod of the postgres cluster:
 `cd pgdata`
 `vi /pgdata/update_extensions.sql`
 
@@ -323,7 +323,7 @@ Save the file and exit the editor.
 Execute the above updated file:
 `psql -f /pgdata/update_extensions.sql`
 
-Now, connect to the `simsdb` database as the postgres (superuser) user and then run the following in the sql editor:
+5. Now, connect to the `simsdb` database as the postgres (superuser) user and then run the following in the sql editor:
 ```
 DROP EXTENSION pgaudit;
 CREATE EXTENSION pgaudit;
@@ -331,7 +331,7 @@ CREATE EXTENSION pgaudit;
 
 Once this executes successfully, the postgres upgrade is complete.
 
-Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
+- [To be executed in case of database upgrade failure / database corruption] Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
 
