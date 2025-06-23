@@ -294,7 +294,7 @@ The above workflow is responsible for the following:
 
 - Post-Upgrade Tasks
 
-1. Run the following in the master pod of the postgres cluster to update the postgres sql tables:
+1. Run the following in the master pod of the postgres cluster to regenerate statistics (used by the query planner for optimization) for the upgraded postgres version:
 
 `vacuumdb --all --analyze-in-stages`
 
