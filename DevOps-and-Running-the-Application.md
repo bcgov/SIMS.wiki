@@ -309,6 +309,7 @@ The above workflow is responsible for the following:
 4. To upgrade the pgaudit extension, run the following in the master pod of the postgres cluster:
 
 `cd pgdata`
+
 `vi /pgdata/update_extensions.sql`
 
 In the editor, update and save the file as following:
