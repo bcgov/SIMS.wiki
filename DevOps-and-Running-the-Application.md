@@ -291,6 +291,46 @@ The above workflow is responsible for the following:
 * remove the completed `pgupgrade` jobs from the openshift console.
 * update the `values-{{namespace}}.yaml` and the `values.yaml` resource files and create a pull request to have the latest upgraded postgres version. This ensures that when the next time `helm upgrade` is called, it has the most updated postgres version. 
 
+
+- Post-Upgrade Tasks
+
+Run the following in the master pod of the postgres cluster to update the postgres sql tables:
+`vacuumdb --all --analyze-in-stages`
+
+After the upgrade is successful and thoroughly checked by connecting to the database, checking the version and checking the data, run the following in the master pod to delete the old cluster:
+`psql -f /pgdata/delete_old_cluster.sh`
+
+To delete the WAL (Write-Ahead Logging) files from the previous postgres version, run the following:
+`psql -f /pgdata/pg15_wal`
+
+To upgrade the pgaudit extension, run the following in the master pod of the postgres cluster:
+`cd pgdata`
+`vi /pgdata/update_extensions.sql`
+
+In the editor, update and save the file as following:
+
+```
+\connect template1
+DROP EXTENSION pgaudit;
+CREATE EXTENSION pgaudit;
+\connect postgres
+DROP EXTENSION pgaudit;
+CREATE EXTENSION pgaudit;
+```
+
+Save the file and exit the editor.
+
+Execute the above updated file:
+`psql -f /pgdata/update_extensions.sql`
+
+Now, connect to the `simsdb` database as the postgres (superuser) user and then run the following in the sql editor:
+```
+DROP EXTENSION pgaudit;
+CREATE EXTENSION pgaudit;
+```
+
+Once this executes successfully, the postgres upgrade is complete.
+
 Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
