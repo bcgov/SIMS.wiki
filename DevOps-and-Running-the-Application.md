@@ -298,6 +298,8 @@ The above workflow is responsible for the following:
 
 `vacuumdb --all --analyze-in-stages`
 
+<img width="717" alt="image" src="https://github.com/user-attachments/assets/50144625-45b3-43de-82c0-655372fb3b98" />
+
 2. After the upgrade is successful and thoroughly checked by connecting to the database, checking the version and checking the data, run the following in the master pod to delete the old cluster:
 
 `psql -f /pgdata/delete_old_cluster.sh`
