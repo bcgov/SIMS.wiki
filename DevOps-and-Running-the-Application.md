@@ -337,7 +337,7 @@ CREATE EXTENSION pgaudit;
 
 Once this executes successfully, the postgres upgrade is complete.
 
-- [To be executed in case of database upgrade failure / database corruption] Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
+- **[To be executed ONLY in case of database corruption]** Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
 
