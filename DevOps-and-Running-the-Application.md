@@ -264,13 +264,15 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 ### Postgres major version upgrade steps:
 
+- Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
+
 - Take a full backup of the database by running the below command in the `simsdb-repo-host-0` pod terminal:
 `pgbackrest --stanza=db backup --type=full`
 
 - Check if the backup is successfully taken by running the below command in the `simsdb-repo-host-0` pod terminal:
 `pgbackrest info`
 
-- Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
+- Either take a manual backup or enable S3 storage for the backup
 
 - Upgrade the database using the github action `Crunchy DB - Postgres Version Upgrade`
 
@@ -330,6 +332,8 @@ Save the file and exit the editor.
 Execute the above updated file:
 
 `psql -f /pgdata/update_extensions.sql`
+
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/8c4af58e-91a1-4fca-8537-94927da6f2b0" />
 
 5. Now, connect to the `simsdb` database as the postgres (superuser) user and then run the following in the sql editor:
 
