@@ -349,14 +349,19 @@ Once this executes successfully, the postgres upgrade is complete.
 `pgbackrest stanza upgrade` needs to be done after the postgres major version upgrade in case the full and incremental backups jobs fail:
 
 Get the name of the master pod:
+
 `oc get pods -n cf7f4c-dev -l postgres-operator.crunchydata.com/role=master -o jsonpath='{.items[0].metadata.name}'`
 
 Perform the stanza upgrade:
+
 `oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest stop --stanza=db`
+
 `oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- bash -c "rm -f /tmp/pgbackrest/db.stop"`
+
 `oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest stanza-upgrade --stanza=db --log-level-console=info`
 
 Check the status of the stanza upgrade after the upgrade completes:
+
 `oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest check --stanza=db --log-level-console=info`
 
 A successful stanza upgrade will give a successful log message similar to below:
