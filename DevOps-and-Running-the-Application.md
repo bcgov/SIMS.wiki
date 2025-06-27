@@ -344,6 +344,27 @@ CREATE EXTENSION pgaudit;
 
 Once this executes successfully, the postgres upgrade is complete.
 
+- **[To be executed only if the backup cron jobs for full and incremental backups fail after the postgres version upgrade]** 
+
+`pgbackrest stanza upgrade` needs to be done after the postgres major version upgrade in case the full and incremental backups jobs fail:
+
+Get the name of the master pod:
+`oc get pods -n cf7f4c-dev -l postgres-operator.crunchydata.com/role=master -o jsonpath='{.items[0].metadata.name}'`
+
+Perform the stanza upgrade:
+`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest stop --stanza=db`
+`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- bash -c "rm -f /tmp/pgbackrest/db.stop"`
+`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest stanza-upgrade --stanza=db --log-level-console=info`
+
+Check the status of the stanza upgrade after the upgrade completes:
+`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest check --stanza=db --log-level-console=info`
+
+A successful stanza upgrade will give a successful log message similar to below:
+
+<img width="1098" alt="image" src="https://github.com/user-attachments/assets/a7255a9e-03e6-4fa1-a6ae-ba0ba1e4ef96" />
+
+The above will update the stanza to be compatible with the upgraded postgres version.
+
 - **[To be executed ONLY in case of database corruption]** Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
