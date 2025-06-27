@@ -368,7 +368,7 @@ A successful stanza upgrade will give a successful log message similar to below:
 
 <img width="1098" alt="image" src="https://github.com/user-attachments/assets/a7255a9e-03e6-4fa1-a6ae-ba0ba1e4ef96" />
 
-The above will update the stanza to be compatible with the upgraded postgres version.
+The above will update the stanza to be compatible with the upgraded postgres version, allowing for backup jobs to execute properly.
 
 - **[To be executed ONLY in case of database corruption]** Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
