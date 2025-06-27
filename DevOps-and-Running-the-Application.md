@@ -350,19 +350,19 @@ Once this executes successfully, the postgres upgrade is complete.
 
 Get the name of the master pod:
 
-`oc get pods -n cf7f4c-dev -l postgres-operator.crunchydata.com/role=master -o jsonpath='{.items[0].metadata.name}'`
+`oc get pods -n << namespace >> -l postgres-operator.crunchydata.com/role=master -o jsonpath='{.items[0].metadata.name}'`
 
 Perform the stanza upgrade:
 
-`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest stop --stanza=db`
+`oc exec -n << namespace >> << pod name >> -c database -- pgbackrest stop --stanza=db`
 
-`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- bash -c "rm -f /tmp/pgbackrest/db.stop"`
+`oc exec -n << namespace >> << pod name >> -c database -- bash -c "rm -f /tmp/pgbackrest/db.stop"`
 
-`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest stanza-upgrade --stanza=db --log-level-console=info`
+`oc exec -n << namespace >> << pod name >> -c database -- pgbackrest stanza-upgrade --stanza=db --log-level-console=info`
 
 Check the status of the stanza upgrade after the upgrade completes:
 
-`oc exec -n cf7f4c-dev simsdb-ha-ldtm-0 -c database -- pgbackrest check --stanza=db --log-level-console=info`
+`oc exec -n << namespace >> << pod name >> -c database -- pgbackrest check --stanza=db --log-level-console=info`
 
 A successful stanza upgrade will give a successful log message similar to below:
 
