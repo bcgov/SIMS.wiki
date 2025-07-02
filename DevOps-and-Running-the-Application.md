@@ -372,7 +372,7 @@ The above will update the stanza to be compatible with the upgraded postgres ver
 
 - **[To be executed ONLY in case of database corruption]** Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
-`make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>`
+`make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >>` RESTORE_REPO_NAME=<< repo name >>
 
 `oc annotate -n << NAMESPACE >> postgrescluster simsdb --overwrite postgres-operator.crunchydata.com/pgbackrest-restore=<< set restore time here >>`
 
