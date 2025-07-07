@@ -166,6 +166,7 @@ We have created a setup of make helper commands, Now we can perform following st
   - Select the `Environment` to create the server.
   - Input the action `install`. 
   - `Run workflow'.
+  - After the s3 secret `pgbackrest-s3` gets created in the Openshift, edit/replace the secret values with the actual values from the s3 object store for this environment.
 
 #### SFTP Setup
 
@@ -266,7 +267,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 - Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
 - [This is a one time operation only: Not to be run for every postgres major version upgrade] Before running the backup command in each of the environments, run the `Crunchy DB - Install/Upgrade` github action (WITHOUT RESTORE) to ensure that the s3 secret gets created in Openshift. 
-- After the s3 secret gets created in the Openshift, edit/replace the secret values with the actual values from the s3 object store.
+- After the s3 secret `pgbackrest-s3` gets created in the Openshift, edit/replace the secret values with the actual values from the s3 object store.
 - Take a full backup of the database in both PVC and s3 by running the below commands in the `simsdb-repo-host-0` pod terminal:
 
 `pgbackrest --stanza=db backup --type=full --repo=1`
