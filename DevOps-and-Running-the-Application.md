@@ -265,7 +265,7 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 ### Postgres major version upgrade steps:
 
 - Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
-
+- [This is a one time operation only: Not to be run for every postgres major version upgrade] Before running the backup command in each of the environments, run the `Crunchy DB - Install/Upgrade` github action (WITHOUT RESTORE) to ensure that the s3 secret gets created in Openshift. 
 - Take a full backup of the database in both PVC and s3 by running the below commands in the `simsdb-repo-host-0` pod terminal:
 
 `pgbackrest --stanza=db backup --type=full --repo=1`
