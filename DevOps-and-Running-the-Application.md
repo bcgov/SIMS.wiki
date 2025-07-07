@@ -372,10 +372,8 @@ The above will update the stanza to be compatible with the upgraded postgres ver
 
 - **[To be executed ONLY in case of database corruption]** Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
-`make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=true RESTORE_TARGET=<< set restore time here >> RESTORE_REPO_NAME=<< repo name >>`
-
-`oc annotate -n << NAMESPACE >> postgrescluster simsdb --overwrite postgres-operator.crunchydata.com/pgbackrest-restore=<< set restore time here >>`
-
+Run the github action with the restore enabled and provide the restore target and the restore repo
+After the restore operation is successful, run the below command to set the restore to false.
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=false`
 
 ### Crunchy `read-only-user` setup
