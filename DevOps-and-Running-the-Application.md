@@ -266,13 +266,14 @@ Note: For a fresh install we may need to [Build Forms](#build-forms) in the tool
 
 - Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
 
-- Take a full backup of the database by running the below command in the `simsdb-repo-host-0` pod terminal:
-`pgbackrest --stanza=db backup --type=full`
+- Take a full backup of the database in both PVC and s3 by running the below commands in the `simsdb-repo-host-0` pod terminal:
 
-- Check if the backup is successfully taken by running the below command in the `simsdb-repo-host-0` pod terminal:
+`pgbackrest --stanza=db backup --type=full --repo=1`
+
+`pgbackrest --stanza=db backup --type=full --repo=2`
+
+- Check if the backups are successfully taken by running the below command in the `simsdb-repo-host-0` pod terminal:
 `pgbackrest info`
-
-- Either take a manual backup or enable S3 storage for the backup
 
 - Upgrade the database using the github action `Crunchy DB - Postgres Version Upgrade`
 
