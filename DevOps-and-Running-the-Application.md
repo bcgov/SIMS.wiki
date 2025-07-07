@@ -345,7 +345,7 @@ CREATE EXTENSION pgaudit;
 
 Once this executes successfully, the postgres upgrade is complete.
 
-- **[To be executed only if the backup cron jobs for full and incremental backups fail after the postgres version upgrade]** 
+- **[To be executed ONLY if the backup cron jobs for full and incremental backups fail after the postgres version upgrade]** 
 
 `pgbackrest stanza upgrade` needs to be updated after the postgres major version upgrade in case the full and incremental backups jobs fail:
 
