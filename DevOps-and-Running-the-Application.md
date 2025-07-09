@@ -341,13 +341,6 @@ Execute the above updated file:
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/8c4af58e-91a1-4fca-8537-94927da6f2b0" />
 
-5. Now, connect to the `simsdb` database as the postgres (superuser) user and then run the following in the sql editor:
-
-```
-DROP EXTENSION pgaudit;
-CREATE EXTENSION pgaudit;
-```
-
 Once this executes successfully, the postgres upgrade is complete.
 
 - **[To be executed ONLY if the backup cron jobs for full and incremental backups fail after the postgres version upgrade]** 
