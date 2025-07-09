@@ -311,7 +311,7 @@ The above workflow is responsible for the following:
 
 3. To delete the WAL (Write-Ahead Logging) files from the previous postgres version, run the following:
 
-`psql -f /pgdata/pg15_wal`
+`rm -rf /pgdata/pg15_wal`
 
 4. To upgrade the pgaudit extension, run the following in the master pod of the postgres cluster:
 
@@ -371,9 +371,11 @@ The above will update the stanza to be compatible with the upgraded postgres ver
 
 - **[To be executed ONLY in case of database corruption]** Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
-Run the github action with the restore enabled and provide the restore target and the restore repo.
+- Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
 
-After the restore operation is successful, run the below command to set the restore to false.
+- Run the github action with the restore enabled and provide the restore target and the restore repo.
+
+- After the restore operation is successful, run the below command to set the restore to false.
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=false`
 
