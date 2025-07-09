@@ -305,6 +305,7 @@ The above workflow is responsible for the following:
 
 <img width="717" alt="image" src="https://github.com/user-attachments/assets/50144625-45b3-43de-82c0-655372fb3b98" />
 
+[Steps 2 and 3 below are NOT to be performed immediately during the upgrade process.]
 2. [To be done later after data integrity verification in the upgraded postgres version, NOT REQUIRED TO BE DONE DURING THE UPGRADE PROCESS] After the upgrade is successful and thoroughly checked by connecting to the database, checking the version and checking the data, run the following in the master pod to delete the old cluster:
 
 `sh /pgdata/delete_old_cluster.sh`
