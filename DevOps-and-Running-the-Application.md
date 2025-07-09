@@ -307,7 +307,7 @@ The above workflow is responsible for the following:
 
 2. After the upgrade is successful and thoroughly checked by connecting to the database, checking the version and checking the data, run the following in the master pod to delete the old cluster:
 
-`psql -f /pgdata/delete_old_cluster.sh`
+`sh /pgdata/delete_old_cluster.sh`
 
 3. To delete the WAL (Write-Ahead Logging) files from the previous postgres version, run the following:
 
@@ -326,6 +326,9 @@ In the editor, update and save the file as following:
 DROP EXTENSION pgaudit;
 CREATE EXTENSION pgaudit;
 \connect postgres
+DROP EXTENSION pgaudit;
+CREATE EXTENSION pgaudit;
+\connect simsdb
 DROP EXTENSION pgaudit;
 CREATE EXTENSION pgaudit;
 ```
