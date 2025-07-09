@@ -371,11 +371,11 @@ The above will update the stanza to be compatible with the upgraded postgres ver
 
 - **[To be executed ONLY in case of database corruption]** Steps for the restore using the PVCs in case of any issues with the upgrade, run the following commands:
 
-- Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
+Remove HPA and bring down the services: workers, queue-consumers, api and the web by making the pods to 0 for each of these services.
 
-- Run the github action with the restore enabled and provide the restore target and the restore repo.
+Run the github action with the restore enabled and provide the restore target and the restore repo.
 
-- After the restore operation is successful, run the below command to set the restore to false.
+After the restore operation is successful, run the below command to set the restore to false.
 
 `make upgrade NAMESPACE=<< NAMESPACE >> RESTORE_ENABLED=false`
 
