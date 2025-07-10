@@ -293,7 +293,7 @@ The above workflow is responsible for the following:
 - Deploy the application again.
 
 - Once the upgrade is complete, do the following: 
-* remove the completed `pgupgrade` jobs from the openshift console.
+* remove the completed `pgupgrade` jobs from the openshift console (if any).
 * update the `values-{{namespace}}.yaml` and the `values.yaml` resource files and create a pull request to have the latest upgraded postgres version. This ensures that when the next time `helm upgrade` is called, it has the most updated postgres version. 
 
 
