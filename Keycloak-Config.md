@@ -454,6 +454,37 @@ Some specific client scopes are required for external service accounts. Please c
 
 ![image](https://github.com/user-attachments/assets/9a854792-0d44-4720-b82f-4172f25168dc)
 
+### BCSC Address - Keycloak Setup
+   STEP 1: Identity Provider Mappers ****Path:** Identity Providers → BCSC → Edit → Mappers → Add mapper**
+
+   <img width="1400" height="800" alt="image" src="https://github.com/user-attachments/assets/16ce329f-2ea9-4dbd-960c-4e8e6499cbcd" />
+Create 5 mappers (Mapper Type: `Attribute Importer`, Sync mode override: Force):
+
+| Name | Claim | User Attribute |
+|---|---|---|
+| BCSC Address - Street | `address.street_address` | `address_street` |
+| BCSC Address - City | `address.locality` | `address_locality` |
+| BCSC Address - Province | `address.region` | `address_region` |
+| BCSC Address - Postal | `address.postal_code` | `address_postal_code` |
+| BCSC Address - Country | `address.country` | `address_country` |
+   <img width="1400" height="800" alt="image" src="https://github.com/user-attachments/assets/6158b08e-9b6e-44d1-861a-e8191f86250a" />
+
+
+ STEP 2: Client Scope Mappers  **Path: Client Scopes → [SIMS scope] → Mappers → Add mapper**
+
+Create 5 mappers (Mapper Type: `User Attribute`, ID token: ON, Access token: ON):
+
+| Name | User Attribute | Token Claim Name |
+|---|---|---|
+| Address Street | `address_street` | `address_street` |
+| Address City | `address_locality` | `address_locality` |
+| Address Province | `address_region` | `address_region` |
+| Address Postal | `address_postal_code` | `address_postal_code` |
+| Address Country | `address_country` | `address_country` |
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/d851000a-f364-461c-99d4-de84e34df686" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/87cf4862-8e33-4035-bbd5-07d451c2fe5f" />
+
+
 ### Testing / Troubleshooting
 
 - Generate a token using the clientId/secret;
