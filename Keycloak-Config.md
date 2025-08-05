@@ -169,36 +169,36 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Sync Mode: force,
     - Mapper Type: Username Template Importer
     - Template: ${CLAIM.sub}@bcsc
-- address_street
-    - name: address_street
-    - Sync Mode: force,
-    - Mapper Type: Attribute Importer
-    - Claim: address.street_address
-    - User Attribute Name: address_street
-- address_locality
-    - name: address_locality
-    - Sync Mode: force,
-    - Mapper Type: Attribute Importer
-    - Claim: address.locality
-    - User Attribute Name: address_locality
-- address_region
-    - name: address_region
-    - Sync Mode: force,
-    - Mapper Type: Attribute Importer
-    - Claim: address.region
-    - User Attribute Name: address_region
-- address_postal_code
-    - name: address_postal_code
-    - Sync Mode: force,
-    - Mapper Type: Attribute Importer
-    - Claim: address.postal_code
-    - User Attribute Name: address_postal_code
-- address_country
-    - name: address_country
+- Country
+    - name: Country
     - Sync Mode: force,
     - Mapper Type: Attribute Importer
     - Claim: address.country
-    - User Attribute Name: address_country
+    - User Attribute Name: country
+- Locality (City/town)
+    - name: Locality (City/town)
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: address.locality
+    - User Attribute Name: locality
+- Street Address
+    - name: Street Address
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: address.street_address
+    - User Attribute Name: street_address
+- Region (State or Province)
+    - name: Region (State or Province)
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: address.region
+    - User Attribute Name: region
+- Postal Code
+    - name: Postal Code
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: address.postal_code
+    - User Attribute Name: postal_code
 
 # Client Scopes
 
