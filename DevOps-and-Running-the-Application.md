@@ -58,7 +58,7 @@ choco install make
 ## Local Development
 
 1. Clone repo to the local machine `git clone https://github.com/bcgov/SIMS`
-2. Create a .env file in the repository root dir, for reference check Documents/DEVS/.env on Microsoft Teams files. Then run all make commands from the `/sources` dir (see below). Note, Git Bash is recommended for Windows users.
+2. Create a .env file in the repository root dir, for reference check Documents/DEVS/.env on Microsoft Teams files. Then run all make commands from the `/sources` dir (see below). Note, [Git Bash](https://git-scm.com/install/windows) is recommended for Windows users.
 3. To build the application: `make local-build`
 4. To run all web+api+DB: `make local`
 5. To stop all application stack: `make stop`
