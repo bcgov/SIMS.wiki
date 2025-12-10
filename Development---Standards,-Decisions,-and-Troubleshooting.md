@@ -477,35 +477,51 @@ When hidden fields have values that must be preserved or enforced during server 
 - `calculateValue` should contain the main logic that will define the input value. See the below image for an example of a constant value that we must ensure will not be changed by malicious user input.
 ![image](https://github.com/user-attachments/assets/5e740372-c7f2-44f6-949a-da8d781fa140)
 
-## Testing
-### Backend
+# Testing
+## Overview
+Automated testing is performed using the following frameworks:
+* [Jest](https://jestjs.io/)
+* [supertest](https://www.npmjs.com/package/supertest)
 
-Test suites for api/workers/queue-consumers/workflow can be run using sources/tests/Makefile:
-
-### Unit
-* `make backend-unit-tests`
-
+## Backend
 ### E2E
+#### Test Execution
+Entire tests can be run using the Makefile at sources/tests:
+
 * `make e2e-tests-api` - Run API E2E tests
 * `make e2e-tests-workers` - Run Workers E2E tests
 * `make e2e-tests-queue-consumers` - Run Queue Consumers E2E tests
 * `make e2e-tests-workflow` - Run Workflow E2E Tests
 
-Individual tests can be run in VSCode as follows:
-1. Open the Run and Debug panel (`Ctrl+Shift+D`)
-2. Open the test spec (e.g. sources\packages\backend\apps\api\src\route-controllers\assessment\_tests_\e2e\assessment.students.controller.getAssessmentHistorySummary.e2e-spec.ts)
-3. Select `API - Current test file (All)`
-4. Click the Start arrow
+Individual tests can be run in VSCode from the Run and Debug panel ((`Ctrl+Shift+D`)
+1. Open the test spec (e.g. sources\packages\backend\apps\api\src\route-controllers\assessment\_tests_\e2e\assessment.students.controller.getAssessmentHistorySummary.e2e-spec.ts)
+2. Select `API - Current test file (All)`
+3. Click the Start arrow
+<img width="992" height="506" alt="image (24)" src="https://github.com/user-attachments/assets/e6490774-6c99-4766-9395-168c40267eb0" />
 
 To run only a single test case, add .only() to your test, E.g.
-
 `it.only('It does the test')`
+**Warning:** Be sure not to commit your changes.
 
-Warning: Be sure not to commit your changes.
+**Note:** In order to not impact your Dev database, make sure to update to the E2E DB in sources\.env.
+
+I.e. 
+`
+POSTGRES_DB=aest_e2e_tests
+#POSTGRES_DB=aest
+`
+### Reset test data
+There are custom Tasks available to reset and seed the data for E2E tests. These will only run if the DB name has 'tests' in it.
+<img width="668" height="208" alt="image" src="https://github.com/user-attachments/assets/c4872ad7-d978-4ecc-bc63-32db2f122a92" />
+
+### Unit
+* `make backend-unit-tests`
 
 ### Frontend
 Frontend tests are pending.
 
 ### Test Standards
+* E2E testing is performed at the controller level as it allows for the most depth in test coverage (controller->service->repo->DB)
+* If multiple controllers (e.g. aest/institution/students) utilize a common service, each controller should still have it's own endpoint test as we are also testing features like authentication/authorization which are specific to the controller.
 
 ### Tips and Tricks
