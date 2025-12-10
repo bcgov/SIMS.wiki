@@ -476,3 +476,36 @@ When hidden fields have values that must be preserved or enforced during server 
 - `calculateServer` must be `true` to ensure the calculated value will be reevaluated on the server side preventing user manipulation.
 - `calculateValue` should contain the main logic that will define the input value. See the below image for an example of a constant value that we must ensure will not be changed by malicious user input.
 ![image](https://github.com/user-attachments/assets/5e740372-c7f2-44f6-949a-da8d781fa140)
+
+## Testing
+### Backend
+
+Test suites for api/workers/queue-consumers/workflow can be run using sources/tests/Makefile:
+
+### Unit
+* `make backend-unit-tests`
+
+### E2E
+* `make e2e-tests-api` - Run API E2E tests
+* `make e2e-tests-workers` - Run Workers E2E tests
+* `make e2e-tests-queue-consumers` - Run Queue Consumers E2E tests
+* `make e2e-tests-workflow` - Run Workflow E2E Tests
+
+Individual tests can be run in VSCode as follows:
+1. Open the Run and Debug panel (`Ctrl+Shift+D`)
+2. Open the test spec (e.g. sources\packages\backend\apps\api\src\route-controllers\assessment\_tests_\e2e\assessment.students.controller.getAssessmentHistorySummary.e2e-spec.ts)
+3. Select `API - Current test file (All)`
+4. Click the Start arrow
+
+To run only a single test case, add .only() to your test, E.g.
+
+`it.only('It does the test')`
+
+Warning: Be sure not to commit your changes.
+
+### Frontend
+Frontend tests are pending.
+
+### Test Standards
+
+### Tips and Tricks
