@@ -523,5 +523,7 @@ Frontend tests are pending.
 ### Test Standards
 * E2E testing is performed at the controller level as it allows for the most depth in test coverage (controller->service->repo->DB)
 * If multiple controllers (e.g. aest/institution/students) utilize a common service, each controller should still have it's own endpoint test as we are also testing features like authentication/authorization which are specific to the controller.
+* Use factory methods wherever possible to create entities for testing. It reduces duplicate code and makes the code future-proof against future DB changes
+* Prefer `expect(foo).toEqual({})` to do object level comparisons instead of individual assertions
 
 ### Tips and Tricks
