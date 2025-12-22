@@ -19,25 +19,50 @@ For instance, in the below DMN, the last two rows were duplicated from the previ
 ![image](https://github.com/bcgov/SIMS/assets/61259237/0ef144bc-b87a-4aa4-94fc-9ec5cbbee827)
 
 ### Copy and rename the below form.io definitions
-1. `sfaa2023-24.json` to `sfaa2024-25.json`.
-2. `supportingusersparent2022-2023.json` to `supportingusersparent2024-2025.json`.
-3. `supportinguserspartner2022-2023.json` to `supportinguserspartner2024-2025.json`.
-4. Update the name and path to reflect the new program year in the above forms, as shown below.
+1. Student Financial Aid Applications: 
+    - `sfaa2023-24-ft.json` to `sfaa2024-25-ft.json`.
+    - `sfaa2023-24-pt.json` to `sfaa2024-25-pt.json`.
+2. Supporting User Forms:
+    - `supportingusersparent2022-2023.json` to `supportingusersparent2024-2025.json`.
+    - `supportinguserspartner2022-2023.json` to `supportinguserspartner2024-2025.json`.
+3. Update the title (sfaa only), name, and path to reflect the new program year in the above forms, as shown below.
 
-![image](https://github.com/bcgov/SIMS/assets/61259237/33f04b2d-055e-43c4-8102-0e2dda1765a9)
+<img width="515" height="166" alt="image" src="https://github.com/user-attachments/assets/4342f2e3-317c-4693-8765-89d30d98f09d" />
 
-### Create the new program year entry in DB
+### Create DB Migrations
+#### New program year record
 Create a migration to insert the new Program Year record in `sims.program_years`.
 - program_year: 2024-2025
 - program_year_desc: Study starting between August 01, 2024 and July 31, 2025
-- form_name: SFAA2024-25
 - is_active: true
 - start_date: 2024-08-01
 - end_date: 2025-07-31
-- parent_form_name: supportingusersparent2024-2025
-- partner_form_name: supportinguserspartner2024-2025
 - program_year_prefix: 2024
 - max_lifetime_bc_loan_amount: 50000
+- offering_intensity: Part Time, Full Time
+
+#### Dynamic Form Configurations
+Create a migration to insert the new Dynamic Form Configuration records in `sims.dynamic_form_configruations` for each form:
+1. Student financial aid application (FT)
+    - form_type: Student financial aid application
+    - program_year_id: (select id from program_years where the program_year matches)
+    - offering_intensity: 'Full Time'
+    - form_definition_name: 'SFAA2025-26-FT'
+2. Student financial aid application (PT)
+    - form_type: Student financial aid application
+    - program_year_id: (select id from program_years where the program_year matches)
+    - offering_intensity: 'Part Time'
+    - form_definition_name: 'SFAA2025-26-PT'
+3. Supporting users parent
+    - form_type: Supporting users parent
+    - program_year_id: (select id from program_years where the program_year matches)
+    - form_definition_name: 'supportingusersparent2025-2026'
+4. Supporting users partner
+    - form_type: Supporting users parent
+    - program_year_id: (select id from program_years where the program_year matches)
+    - form_definition_name: 'supportinguserspartner2025-2026'
+
+
 
 ### Create a new suite of E2E tests for the new program year
 
