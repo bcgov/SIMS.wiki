@@ -398,6 +398,8 @@ GRANT USAGE ON SCHEMA sims TO "read-only-user";
 GRANT SELECT ON ALL TABLES IN SCHEMA sims TO "read-only-user";
 ALTER DEFAULT PRIVILEGES IN SCHEMA sims GRANT SELECT ON TABLES TO "read-only-user";
 ```
+    _Finding Master Pod: Review logs of db pods and they will declare as leader or state that they are following the leader._
+
 ## Troubleshooting and Additional Context
 
 ### Some Additional Commands
