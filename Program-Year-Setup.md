@@ -1,16 +1,18 @@
-## What is it?
+# What is it?
 
 Every year there is a need to enable Student Applications to be submitted to a new Ministry Program Year (August 1st, 2021 till July 31st, 2022).
 Below is the sequence of steps required to create the baseline for a new program year based on the previous program year.
+
 The example below will assume that the current program year is 2023-2024 and the new 2024-2025 will be enabled.
 
+## New Program Year Assessments
 ### Duplicate BPMN files from the previous year and adjust them
 1. Copy `fulltime-assessment-2023-2024.bpmn` and rename it as `fulltime-assessment-2024-2025.bpmn`.
 2. Copy `parttime-assessment-2023-2024.bpmn` and rename it as `parttime-assessment-2024-2025.bpmn`.
 3. Ensure to update the internal variable names previously referencing the source year (`name`, `processRef`, and `id`) on the above BPMNs. Please see the example below.
 ![image](https://github.com/bcgov/SIMS/assets/61259237/15759e57-5bfa-46bf-8fcc-61f34f2d6ab2)
 
-### Add new 2024-2025 Values in the DMN tables (copy existing 2023-2024 values)
+### Add new Program Year Values in the DMN tables (use most current values)
 1. Open the file `fulltime-assessment-decisions.dmn` and for every program year-related condition entry a new one for the new program year.
 2. Repeat the same for the `parttime-assessment-decisions.dmn`.
 
@@ -29,8 +31,8 @@ For instance, in the below DMN, the last two rows were duplicated from the previ
 
 <img width="515" height="166" alt="image" src="https://github.com/user-attachments/assets/4342f2e3-317c-4693-8765-89d30d98f09d" />
 
-### Create DB Migrations
-#### New program year record
+## Create DB Migrations
+### New program year record
 Create a migration to insert the new Program Year record in `sims.program_years`.
 - program_year: 2024-2025
 - program_year_desc: Study starting between August 01, 2024 and July 31, 2025
@@ -41,13 +43,13 @@ Create a migration to insert the new Program Year record in `sims.program_years`
 - max_lifetime_bc_loan_amount: 50000
 - offering_intensity: Part Time, Full Time
 
-#### Dynamic Form Configurations
+### Dynamic Form Configurations
 Create a migration to insert the new Dynamic Form Configuration records in `sims.dynamic_form_configruations` for each form:
 1. Student financial aid application (FT)
     - form_type: Student financial aid application
     - program_year_id: (select id from program_years where the program_year matches)
     - offering_intensity: 'Full Time'
-    - form_definition_name: 'SFAA2025-26-FT'
+    - form_definition_name: 'sfaa2025-26-ft'
 2. Student financial aid application (PT)
     - form_type: Student financial aid application
     - program_year_id: (select id from program_years where the program_year matches)
@@ -62,7 +64,7 @@ Create a migration to insert the new Dynamic Form Configuration records in `sims
     - program_year_id: (select id from program_years where the program_year matches)
     - form_definition_name: 'supportinguserspartner2025-2026'
 
-
+_Note: The form_definition_name should reflect the path name for the "SFAA" forms._
 
 ### Create a new suite of E2E tests for the new program year
 
