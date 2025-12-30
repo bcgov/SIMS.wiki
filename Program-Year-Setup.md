@@ -66,14 +66,17 @@ Create a migration to insert the new Dynamic Form Configuration records in `sims
 
 _Note: The form_definition_name should reflect the path name for the "SFAA" forms._
 
-### Create a new suite of E2E tests for the new program year
+## Create a new suite of E2E tests for the new program year
 
 1. Duplicate the folder from sources\packages\backend\workflow\test\2023-2024 and rename it to 2024-2025.
-2. Update the const under sources\packages\backend\workflow\test\2024-2025\constants\program-year.constants.ts to 2024-2025
+2. Update the const under sources\packages\backend\workflow\test\2024-2025\constants\program-year.constants.ts:
+    - `PROGRAM_YEAR`: 2024-2025
+    - `PROGRAM_YEAR_BASE_ID`: Increment if the default assessment gateway has not changed.
 3. Ensure that all tests are passing for the new program year.
-4. Ensure new student applications can be submitted selecting the new program year and has its NOA generated.
-5. Ensure supporting users can submit information for a new Student Application created for the new program year.
 
+## Smoke test the new program year
+1. Ensure new student applications can be submitted selecting the new program year and has its NOA generated.
+2. Ensure supporting users can submit information for a new Student Application created for the new program year.
 
 ## Reference tickets
 
