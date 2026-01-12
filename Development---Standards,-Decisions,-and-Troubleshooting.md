@@ -139,7 +139,8 @@ export enum NoteType {
 }
 ```
 
-### Typeorm Database Models
+### TypeORM
+#### Entities
 
 ```typescript
 /**
@@ -177,7 +178,29 @@ export class Note extends RecordDataModel {
   craReportedIncome?: number;
 }
 ```
-### Controller
+#### Find Options
+Find methods should follow standard SQL layout. I.e.
+```
+userRepository.find({
+    select: {},
+    relations: {},
+    where: {},
+    order: {},
+    skip: 5,
+    take: 10,
+    cache: true,
+})
+```
+
+See https://typeorm.io/docs/working-with-entity-manager/find-options.
+
+#### History Tables
+History tables are a mirror of the business table with the following changes:
+* TODO
+* No referential integrity
+* All values are nullable
+
+### Controllers
 
 The dynamic router can conflict with its similar pattern static router, for eg: @Get("programs") can conflict with @Get(":id"), so when creating a dynamic router controller, make sure the similar pattern static controller is at the top and dynamic controller are at the bottom.
 
