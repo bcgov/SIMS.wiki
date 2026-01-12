@@ -178,6 +178,34 @@ export class Note extends RecordDataModel {
   craReportedIncome?: number;
 }
 ```
+
+Where default options are used, the option should be omitted:
+
+**Bad**
+```
+  /**
+   * Institution user that submitted the offering.
+   */
+  @ManyToOne(() => User, { eager: false, cascade: false, nullable: false })
+  @JoinColumn({
+    name: "submitted_by",
+    referencedColumnName: "id",
+  })
+  submittedBy: User;
+```
+**Good**
+```
+  /**
+   * Institution user that submitted the offering.
+   */
+  @ManyToOne(() => User, { nullable: false })
+  @JoinColumn({
+    name: "submitted_by",
+    referencedColumnName: "id",
+  })
+  submittedBy: User;
+```
+
 #### Find Options
 Find methods should follow standard SQL layout. I.e.
 ```
