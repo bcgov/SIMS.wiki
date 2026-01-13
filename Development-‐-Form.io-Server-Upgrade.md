@@ -1,11 +1,29 @@
-Form.io server should be upgraded frequently to avoid too many major versions gap.
-While upgrading it, the current enterprise version can be used as a reference. The version can be checked in the [form.io release notes](https://github.com/formio/enterprise-release/blob/master/API-Server-Change-Log.md) looking for the current match between `formiojs` (client lib) and the `formio` (server), as shown below.
+The Form.io server should be upgraded frequently to avoid too many major versions gap.
+While upgrading it, the current enterprise version can be used as a reference. The version can be checked in the [Product Release Notes](https://form.io/release-notes/). On the page, note the version and release date of the most recent release. E.g.
 
-![image](https://github.com/user-attachments/assets/ed3ee157-f0a0-4f16-8985-3f9377afd713)
+<img width="272" height="426" alt="image" src="https://github.com/user-attachments/assets/eb3dfec3-5ec6-4c5b-a373-3f45b74e1183" />
+
+
+Go to the [GitHub Release Notes](https://github.com/formio/enterprise-release/blob/master/API-Server-Change-Log.md) and find the matching Major/Minor release version with the most recent Patch. E.g.
+
+<img width="413" height="601" alt="image" src="https://github.com/user-attachments/assets/7872b3ae-13f2-4160-82b5-033f1858aeff" />
+
+Where:
+* The `formio@X.Y.Z` entry (e.g. `formio@4.5.1`)  indicates the server version to be installed.
+* The `@formio/js@X.Y.Z` entry (e.g. `@formio/js@5.2.1`) indicates the client library version.
 
 ## Form.io Client Lib
 
-The [formiojs](https://www.npmjs.com/package/formiojs) lib is used in the Web portal and should be updated using the `npm command`. [npm-check-updates](https://www.npmjs.com/package/npm-check-updates) can be used to check for the latest versions.
+The [formiojs](https://www.npmjs.com/package/formiojs) lib is used in the Web portal and should be updated using the `npm command`. In order to find the matching versions of the dependant libraries:
+* @formio/bootstrap
+* bootstrap
+* bootstrap-icons
+
+Check the package.json for the formiojs version being installed. E.g. for v5.2.1 go to [v5.2.1 source](https://github.com/formio/formio.js/tree/v5.2.1/package.son) and check the dependencies/devDependencies:
+
+<img width="418" height="207" alt="image" src="https://github.com/user-attachments/assets/16f647c3-ae5c-4bd2-ba73-486793dd1261" />
+
+<img width="396" height="154" alt="image" src="https://github.com/user-attachments/assets/b8257fd5-0a4d-4580-94fd-b51f30086f40" />
 
 ## Form.io Server
 
