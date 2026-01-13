@@ -38,7 +38,7 @@ In a regular server version upgrade where no other dependencies need to be upgra
 Once the above places are changed, the `make forms` will rebuild the local server, and the `Env Setup - Build Forms Server` can be used to test the new build in Openshift.
 
 ### Node version
-The node version used to run the Form.io server needs to be kept in sync with with the version defined in https://github.com/formio/formio/blob/main/Dockerfile. The version update should be applied to:
+The node version used to run the Form.io server needs to be kept in sync with with the version defined in the Dockerfile for the server version [v4.5.1 Dockerfile](https://github.com/formio/formio/blob/v4.5.1/Dockerfile). The version update should be applied to:
 * https://github.com/bcgov/SIMS/blob/feature/%235458-formio-server-upgrade/sources/packages/forms/Dockerfile
 * https://github.com/bcgov/SIMS/blob/feature/%235458-formio-server-upgrade/sources/packages/forms/Dockerfile.dev
 
