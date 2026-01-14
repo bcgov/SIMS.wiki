@@ -3,7 +3,6 @@ While upgrading it, the current enterprise version can be used as a reference. T
 
 <img width="272" height="426" alt="image" src="https://github.com/user-attachments/assets/eb3dfec3-5ec6-4c5b-a373-3f45b74e1183" />
 
-
 Go to the [GitHub Release Notes](https://github.com/formio/enterprise-release/blob/master/API-Server-Change-Log.md) and find the matching Major/Minor release version with the most recent Patch. E.g.
 
 <img width="413" height="601" alt="image" src="https://github.com/user-attachments/assets/7872b3ae-13f2-4160-82b5-033f1858aeff" />
@@ -11,6 +10,8 @@ Go to the [GitHub Release Notes](https://github.com/formio/enterprise-release/bl
 Where:
 * The `formio@X.Y.Z` entry (e.g. `formio@4.5.1`)  indicates the server version to be installed.
 * The `@formio/js@X.Y.Z` entry (e.g. `@formio/js@5.2.1`) indicates the client library version.
+
+Note: It is possible that the required server version is not tagged in GitHub. If that's the case, then the latest commit for the stable version should be used instead.
 
 ## Form.io Client Lib
 
