@@ -1,8 +1,13 @@
 The Form.io server should be upgraded frequently to avoid too many major version gaps.
+
+## Select a Version
+
+### Step 1
 While upgrading it, the current enterprise version can be used as a reference. The version can be checked in the [Product Release Notes](https://form.io/release-notes/). On the page, note the version and release date of the most recent release. E.g.
 
 <img width="272" height="426" alt="image" src="https://github.com/user-attachments/assets/eb3dfec3-5ec6-4c5b-a373-3f45b74e1183" />
 
+### Step 2
 Go to the [GitHub Release Notes](https://github.com/formio/enterprise-release/blob/master/API-Server-Change-Log.md) and find the matching Major/Minor release version with the most recent Patch. E.g.
 
 <img width="413" height="601" alt="image" src="https://github.com/user-attachments/assets/7872b3ae-13f2-4160-82b5-033f1858aeff" />
@@ -11,7 +16,7 @@ Where:
 * The `formio@X.Y.Z` entry (e.g. `formio@4.5.1`)  indicates the server version to be installed.
 * The `@formio/js@X.Y.Z` entry (e.g. `@formio/js@5.2.1`) indicates the client library version.
 
-Note: It is possible that the required server version is not tagged in GitHub. If that's the case, then the latest commit for the stable version should be used instead. The git commit history can be cross referenced with the release date to determine the applicable commit.
+Note: It is possible that the required server version is not tagged in GitHub. If that's the case, then the latest commit for the stable version should be used instead. The git commit history can be cross referenced with the release date to determine the relevant commit.
 
 ## Form.io Client Lib
 
@@ -19,6 +24,7 @@ The [formiojs](https://www.npmjs.com/package/formiojs) lib is used in the Web po
 * @formio/bootstrap
 * bootstrap
 * bootstrap-icons
+* @fortawesome/fontawesome-free
 
 Check the package.json for the formiojs version being installed. E.g. for v5.2.1 go to [v5.2.1 source](https://github.com/formio/formio.js/tree/v5.2.1/package.son) and check the dependencies/devDependencies:
 
