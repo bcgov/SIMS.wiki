@@ -1,4 +1,4 @@
-The Form.io server should be upgraded frequently to avoid too many major versions gap.
+The Form.io server should be upgraded frequently to avoid too many major version gaps.
 While upgrading it, the current enterprise version can be used as a reference. The version can be checked in the [Product Release Notes](https://form.io/release-notes/). On the page, note the version and release date of the most recent release. E.g.
 
 <img width="272" height="426" alt="image" src="https://github.com/user-attachments/assets/eb3dfec3-5ec6-4c5b-a373-3f45b74e1183" />
@@ -11,7 +11,7 @@ Where:
 * The `formio@X.Y.Z` entry (e.g. `formio@4.5.1`)  indicates the server version to be installed.
 * The `@formio/js@X.Y.Z` entry (e.g. `@formio/js@5.2.1`) indicates the client library version.
 
-Note: It is possible that the required server version is not tagged in GitHub. If that's the case, then the latest commit for the stable version should be used instead.
+Note: It is possible that the required server version is not tagged in GitHub. If that's the case, then the latest commit for the stable version should be used instead. The git commit history can be cross referenced with the release date to determine the applicable commit.
 
 ## Form.io Client Lib
 
@@ -39,10 +39,12 @@ In a regular server version upgrade where no other dependencies need to be upgra
 Once the above places are changed, the `make forms` will rebuild the local server, and the `Env Setup - Build Forms Server` can be used to test the new build in Openshift.
 
 ### Node version
-The node version used to run the Form.io server needs to be kept in sync with with the version defined in the Dockerfile for the server version [v4.5.1 Dockerfile](https://github.com/formio/formio/blob/v4.5.1/Dockerfile). The version update should be applied to:
+The node version used to run the Form.io server needs to be kept in sync with with the version defined in the Dockerfile for the server version. E.g. [v4.5.1 Dockerfile](https://github.com/formio/formio/blob/v4.5.1/Dockerfile). The version update should be applied to:
 * https://github.com/bcgov/SIMS/blob/feature/%235458-formio-server-upgrade/sources/packages/forms/Dockerfile
 * https://github.com/bcgov/SIMS/blob/feature/%235458-formio-server-upgrade/sources/packages/forms/Dockerfile.dev
 
-Note: Because there are some differences in the file structure/content, DO NOT copy the entire file. Just update the image version to match.
+Because there are some differences in the file structure/content, DO NOT copy the entire file. Just update the image version to match.
+
+Be careful of the usage of LTS node versions in Form.io. While they are stable and supported, they underlying version will change over time (see [Node.js releases](https://nodejs.org/en/about/previous-releases). For this reason, we should use the numbered version associated with the LTS release at the time of the Form.uoi
 
 
