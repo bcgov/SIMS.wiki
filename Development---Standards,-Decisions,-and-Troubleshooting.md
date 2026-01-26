@@ -528,6 +528,29 @@ When hidden fields have values that must be preserved or enforced during server 
 - `calculateValue` should contain the main logic that will define the input value. See the below image for an example of a constant value that we must ensure will not be changed by malicious user input.
 ![image](https://github.com/user-attachments/assets/5e740372-c7f2-44f6-949a-da8d781fa140)
 
+# Migration scripts
+To start, open a Terminal in `source/packages/backend`.
+
+**Note:** Migration scripts will be run on whatever DB is defined in `POSTGRES_DB=aest` in .env.
+
+## List migrations
+`npm run migration:list` - This will list the most recent 5 migrations in descending order.
+
+## Create a new migration script
+`npm run migration:create <path>` - This will create a new migration script under `source/packages/backend/apps/db-migrations/src/migrations/path` where path is a local file name. The path should be descriptive, e.g. AddStudentEmailIndex
+
+This is just a skeleton migration script that needs to be populated. You can just replace the up and down methods with the contents of an existing file and rename the fileName and path to match your run/rollback scripts. The run and rollback scripts should be located under the folder for the entity to which they are applied and should have a descriptive name. E.g.
+ - Student/Create-index-lowercase-email.sql
+ - Student/Rollback-create-index-lowercase-email.sql
+
+**Note:** Make sure your code contains the import import `{ getSQLFileData } from "../utilities/sqlLoader"` not `{ getSQLFileData } from "@sims/utilities"` as the latter is incorrect and your migration script won't run.
+
+## Run a migration
+`npm run migration:run` - Run all migration scripts that haven't been applied yet.
+
+## Rollback a migration
+`npm run migration:rollback` - Rollback the migration
+
 # Testing
 ## Overview
 Automated testing is performed using the following frameworks:
@@ -554,7 +577,7 @@ To run only a single test case, add .only() to your test, E.g.
 `it.only('It does the test')`
 **Warning:** Be sure not to commit your changes.
 
-**Note:** In order to not impact your Dev database, make sure to update to the E2E DB in sources\.env.
+**Note:** In order to not impact your Dev database, make sure to update to the E2E DB in sources/.env.
 
 I.e. 
 `
