@@ -15,6 +15,7 @@
 - Rocketchat: https://chat.developer.gov.bc.ca/channel/sso
 - Wiki: https://github.com/bcgov/sso-keycloak/wiki
 - BCeID - Common Hosted Single Sign-on (CSS): https://bcgov.github.io/sso-requests
+- Identity Provider Attributes: https://mvp.developer.gov.bc.ca/docs/default/component/css-docs/Identity-Provider-Attribute-Mapping/
 
 ## BSCS Integration
 - https://stackoverflow.developer.gov.bc.ca/questions/512/515#515
