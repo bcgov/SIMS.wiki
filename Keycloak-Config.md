@@ -115,6 +115,12 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Mapper Type: Attribute Importer
     - Claim: bceid_business_guid
     - User Attribute Name: bceid_business_guid
+- bceid_business_name
+    - name: bceid_business_name
+    - Sync Mode: force,
+    - Mapper Type: Attribute Importer
+    - Claim: bceid_business_name
+    - User Attribute Name: bceid_business_name
 
 ## BCSC
 
