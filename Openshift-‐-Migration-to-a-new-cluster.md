@@ -8,3 +8,28 @@
 `make generate-service-account-token SERVICE_ACCOUNT_NAMESPACE="$TOOLS_NAMESPACE" SERVICE_ACCOUNT_NAME="github-action"`
 
 ## Pre migration setup
+
+### Section1: Temporary Github environment
+- Create/Re-use a temporary Github environment(e.g. `TMP | TEMP`)
+- Add minimal secrets and variables to the temporary env required to execute pre-migration tasks through GHA.
+**Minimal secret setup:**
+_Secrets:_
+```env
+OPENSHIFT_ENV_NAMESPACE=e0a504-dev
+SA_TOKEN=
+HOST_PREFIX=
+MONGODB_URI=
+FORMS_SA_USER_NAME=
+FORMS_SA_PASSWORD=
+```
+
+_Variables:_
+```env
+BUILD_NAMESPACE=e0a504-tools
+OPENSHIFT_CLUSTER_URL=
+OPENSHIFT_LICENSE_PLATE=e0a504
+FORMIO_CPU_REQUEST
+FORMIO_MEMORY_REQUEST
+FORMIO_MEMORY_LIMIT
+```
+### Section2: Provide roles for target namespace
