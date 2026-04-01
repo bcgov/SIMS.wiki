@@ -35,3 +35,8 @@ FORMIO_MEMORY_REQUEST=
 FORMIO_MEMORY_LIMIT=
 ```
 ### Section2: Provide roles for target namespace
+
+- **Add role edit for Service account on target namespace:** execute the following command from devops folder.
+```sh
+make add-role-edit-to-service-account NAMESPACE="e0a504-dev" SERVICE_ACCOUNT_NAMESPACE="e0a504-tools" SERVICE_ACCOUNT_NAME="github-action"
+```
