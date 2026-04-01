@@ -12,7 +12,9 @@
 ### Section1: Temporary Github environment
 - Create/Re-use a temporary Github environment(e.g. `TMP | TEMP`)
 - Add minimal secrets and variables to the temporary env required to execute pre-migration tasks through GHA.
+
 **Minimal secret setup:**
+
 _Secrets:_
 ```env
 OPENSHIFT_ENV_NAMESPACE=e0a504-dev
@@ -28,8 +30,8 @@ _Variables:_
 BUILD_NAMESPACE=e0a504-tools
 OPENSHIFT_CLUSTER_URL=
 OPENSHIFT_LICENSE_PLATE=e0a504
-FORMIO_CPU_REQUEST
-FORMIO_MEMORY_REQUEST
-FORMIO_MEMORY_LIMIT
+FORMIO_CPU_REQUEST=
+FORMIO_MEMORY_REQUEST=
+FORMIO_MEMORY_LIMIT=
 ```
 ### Section2: Provide roles for target namespace
