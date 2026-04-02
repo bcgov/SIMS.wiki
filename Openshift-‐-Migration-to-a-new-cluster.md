@@ -1,11 +1,13 @@
 # Guide to migrate 
 
-## Setting up service account(Is required only once per OC Cluster)
+## One time setup for a new cluster(Does not repeat for all environments)
 
 - **Create service account:** Create a service account in tools namespace by executing the make command from `devops` folder.
 `make create-service-account SERVICE_ACCOUNT_NAMESPACE="$TOOLS_NAMESPACE" SERVICE_ACCOUNT_NAME="github-action"`
 - **Generate service account token:** Generate a service account token by executing the make command from `devops` folder.
 `make generate-service-account-token SERVICE_ACCOUNT_NAMESPACE="$TOOLS_NAMESPACE" SERVICE_ACCOUNT_NAME="github-action"`
+**Note:** The token is set to expire every six months and we must regenerate the token and update GH Secret `SA_TOKEN` in repository.
+
 
 ## Pre migration setup
 
@@ -40,3 +42,6 @@ FORMIO_MEMORY_LIMIT=
 ```sh
 make add-role-edit-to-service-account NAMESPACE="e0a504-dev" SERVICE_ACCOUNT_NAMESPACE="e0a504-tools" SERVICE_ACCOUNT_NAME="github-action"
 ```
+
+### Section 3: Add new cluster IPs to S3 bucket Policy(Both file uploads and database backups)
+Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
