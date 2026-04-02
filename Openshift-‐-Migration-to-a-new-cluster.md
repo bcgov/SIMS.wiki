@@ -43,5 +43,11 @@ FORMIO_MEMORY_LIMIT=
 make add-role-edit-to-service-account NAMESPACE="e0a504-dev" SERVICE_ACCOUNT_NAMESPACE="e0a504-tools" SERVICE_ACCOUNT_NAME="github-action"
 ```
 
-### Section 3: Add new cluster IPs to S3 bucket Policy(Both file uploads and database backups)
+### Section 3: Add new cluster IPs to S3 bucket Policy for the user
+Dev user name: sims-dev
+Test user name: sims-test
+Staging user name: sims-staging
+Prod user name: sims-prod
+<img width="685" height="362" alt="image" src="https://github.com/user-attachments/assets/a6634422-6aef-4f46-a6a6-32bdafeab4e4" />
+
 Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
