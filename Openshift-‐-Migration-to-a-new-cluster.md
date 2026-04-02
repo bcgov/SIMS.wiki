@@ -7,6 +7,7 @@
 - **Generate service account token:** Generate a service account token by executing the make command from `devops` folder.
 `make generate-service-account-token SERVICE_ACCOUNT_NAMESPACE="$TOOLS_NAMESPACE" SERVICE_ACCOUNT_NAME="github-action"`
 **Note:** The token is set to expire every six months and we must regenerate the token and update GH Secret `SA_TOKEN` in repository.
+- **SFTP Access from new cluster**: Request to allow OC cluster IPs to access SFTP Server.
 
 
 ## Pre migration setup
