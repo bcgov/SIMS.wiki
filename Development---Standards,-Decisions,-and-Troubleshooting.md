@@ -551,6 +551,17 @@ This is just a skeleton migration script that needs to be populated. You can jus
 ## Rollback a migration
 `npm run migration:revert` - Rollback the latest migration script that was run.
 
+# Common Issues
+## Component throws a Cannot access 'foo' before initialization
+If your component throws an error like the following:
+```
+index-AVULEHHw.js:1 ReferenceError: Cannot access 'o' before initialization
+    at a (index-AVULEHHw.js:2070:158930)
+    at index-AVULEHHw.js:2070:159061
+ ...
+```
+it may be due to a `watchEffect` that calls functions (or subsequently invoked functions) that are defined after it. Because `watchEffect` triggers  immediately it can't reference variables/functions that aren't defined yet. The fix is to move `watchEffect` to the end of the `setup()/script setup`.
+
 # Testing
 ## Overview
 Automated testing is performed using the following frameworks:
@@ -599,5 +610,3 @@ Frontend tests are pending.
 * If multiple controllers (e.g. aest/institution/students) utilize a common service, each controller should still have it's own endpoint test as we are also testing features like authentication/authorization which are specific to the controller.
 * Use factory methods wherever possible to create entities for testing. It reduces duplicate code and makes the code future-proof against future DB changes
 * Prefer `expect(foo).toEqual({})` to do object level comparisons instead of individual assertions
-
-### Tips and Tricks
