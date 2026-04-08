@@ -95,4 +95,5 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 
 ### Section 4: Upgrade the Postgres DB(This step is applicable only if the migration to new cluster involves DB Upgrade)
 
-- Run the GHA 
+- Run the GHA `Crunchy DB - Postgres Version Upgrade` with from version `17` and to version `18` and image tag `ubi9-18.1-2547`.
+- Observe the upgrade process and wait until all the posgtres HA instances are up. By executing `postgres --version` will confirm the version of the postgres DB.
