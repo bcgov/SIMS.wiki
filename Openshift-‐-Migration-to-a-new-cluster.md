@@ -213,6 +213,10 @@ e.g.: for DEV: main is always the current branch, TEST: based on the current dep
 - **Deploy all**: Run the GHA `Release - Deploy All` with the tag that is latest for the environment.
 
 ## Part 7 - DNS Cutover
-The DNS for the application 
+The host name pattern for the migrated environment must route to new cluster IPs.
+
+## Part 8 - Post migration tasks
+
+- PR with updates values file for the migrated environment for crunchy postgres(crunchyImage and postgresVersion must be updated)
 
 
