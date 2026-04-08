@@ -61,10 +61,10 @@ FORMIO_MEMORY_LIMIT=
  - **Deploy secrets: artifactory-creds:** Run GHA `Env Setup - Deploy SIMS Secrets to Openshift` and select `artifactory-creds` as secret on temporary github environment.
 
 ### Section 4: Deploy Redis, ClamAV, Mongo and Forms Server (While running GHA use the Gitref as latest main tag for these Actions)
-- **Install Redis HA: ** Run GHA `Redis Cluster - Install/Upgrade` and select install on temporary github environment.
-- **Install Clam AV: ** Run GHA `ClamAV - Install/Upgrade/Remove` and select install on temporary github environment.
-- **Install Mongo HA: ** Run GHA `Env Setup - Deploy Mongo HA in Openshift for Formio` on temporary github environment.
-- **Deploy Forms Server: ** Run GHA `Env Setup - Deploy Forms Server` with form.io tag `v4.3.2` on temporary github environment.
+- **Install Redis HA:** Run GHA `Redis Cluster - Install/Upgrade` and select install on temporary github environment.
+- **Install Clam AV:** Run GHA `ClamAV - Install/Upgrade/Remove` and select install on temporary github environment.
+- **Install Mongo HA:** Run GHA `Env Setup - Deploy Mongo HA in Openshift for Formio` on temporary github environment.
+- **Deploy Forms Server:** Run GHA `Env Setup - Deploy Forms Server` with form.io tag `v4.3.2` on temporary github environment.
 
 ### Section 5: Add new cluster IPs to S3 bucket Policy for the user
 Dev user name: sims-dev
