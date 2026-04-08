@@ -14,7 +14,7 @@
 
 ### Section1: Temporary Github environment
 - Create/Re-use a temporary Github environment(e.g. `TMP | TEMP`)
-- Add minimal secrets and variables to the temporary env required to execute pre-migration tasks through GHA.
+- Add minimal secrets and variables to the temporary env with values copied from an equivalent existing environment(DEV TEST STG PROD).
 
 **Minimal secret setup:**
 
