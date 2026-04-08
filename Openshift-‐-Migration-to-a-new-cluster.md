@@ -87,5 +87,9 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 
 ### Section 3: Install postgres cluster from datasource in target environment
 - **Install postgres**: Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action install and s3 path name: `habackup`(This value will be set to `habackup-silver` only for DEV env migration.)
-- **Observe for installation to complete and all instances of DB to be up**
+- Observe for installation to complete and all instances of DB to be up
 <img width="305" height="311" alt="image" src="https://github.com/user-attachments/assets/7d5af0c3-20ef-433d-8827-0c0934ba8cd4" />
+- Once the ha instances are up, wait for the one time backup job to complete before proceeding for upgrade.(This is not a scheduled job)
+
+### Section 4: Upgrade the Postgres DB(This step is applicable only if the migration to new cluster involves DB Upgrade)
+
