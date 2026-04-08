@@ -159,7 +159,6 @@ and then execute `psql -f /pgdata/update_extensions.sql`
 - **Delete the following github env variables**: `BUILD_NAMESPACE=e0a504-tools`, `OPENSHIFT_CLUSTER_URL=`, `OPENSHIFT_LICENSE_PLATE=e0a504`(License plate is different for stg)
 
 ```env
-```env
 ########## Secrets ############
 
 # Update.
@@ -175,11 +174,7 @@ BUILD_NAMESPACE=
 OPENSHIFT_CLUSTER_URL=
 # Create.
 OPENSHIFT_LICENSE_PLATE=e0a504
-
 ```
-
-```
-
 
  **Rollback to the old OC cluster(Only if required)**: Update and remove the github env secrets and variable to rollback to old OC cluster.
 - **Delete the following github env secrets**: `SA_TOKEN`
