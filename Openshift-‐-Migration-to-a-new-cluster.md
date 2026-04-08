@@ -80,5 +80,12 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 ### Section 1: Shutdown applications in current environment
 - Shutdown `$env-api-sims`, `$env-queue-consumers-sims`, `$env-workers-sims` and `$env-web-sims`
 
-### Section 2: Backup current database
-- **Execute a full back on s3(Repo 2)**: Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest --stanza=db backup --type=full` --repo=2
+### Section 2: Backup current database on S3(full backup)
+- **Execute a full back on s3(Repo 2):** Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest --stanza=db backup --type=full --repo=2`.
+- **Verify the completion of full backup:** Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest info`.
+- **Shutdown the current DB after backup:** Run the GHA `Crunchy Postgres - Shutdown/Startup` with action shutdown on current environment.
+
+### Section 3: Install postgres cluster from datasource in target environment
+- **Install postgres**: Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action install and s3 path name: `habackup`(This value will be set to `habackup-silver` only for DEV env migration.)
+- **Observe for installation to complete and all instances of DB to be up**
+<img width="305" height="311" alt="image" src="https://github.com/user-attachments/assets/7d5af0c3-20ef-433d-8827-0c0934ba8cd4" />
