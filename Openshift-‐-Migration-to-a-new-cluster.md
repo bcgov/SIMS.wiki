@@ -10,7 +10,7 @@
 - **SFTP Access from new cluster**: Request to allow OC cluster IPs to access SFTP Server.
 
 
-## Pre migration setup
+## Part 1 - Pre migration setup
 ### Section1: Provide roles for target namespace
 The github service accounts requires permission to create/update/delete resources in target namespace.
 
