@@ -74,3 +74,11 @@ Prod user name: sims-prod
 <img width="685" height="362" alt="image" src="https://github.com/user-attachments/assets/a6634422-6aef-4f46-a6a6-32bdafeab4e4" />
 
 Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
+
+## Part 2 - Migrate Database
+
+### Section 1: Shutdown applications in current environment
+- Shutdown `$env-api-sims`, `$env-queue-consumers-sims`, `$env-workers-sims` and `$env-web-sims`
+
+### Section 2: Backup current database
+- **Execute a full back on s3(Repo 2)**: Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest --stanza=db backup --type=full` --repo=2
