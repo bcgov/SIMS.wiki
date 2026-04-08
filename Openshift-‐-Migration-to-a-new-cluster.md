@@ -103,12 +103,29 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 The steps below are based on the guidelines from
 [Crunchy postgres documentation](https://access.crunchydata.com/documentation/postgres-operator/5.8/guides/major-postgres-version-upgrade)
 [SIMS Wiki from previous version upgrade](https://github.com/bcgov/SIMS/wiki/DevOps-and-Running-the-Application#postgres-major-version-upgrade-steps)
-- Connect to master instance pod and execute: `vacuumdb --all --analyze-in-stages`
+- **Analyze new cluster**:Connect to master instance pod and execute: `vacuumdb --all --analyze-in-stages`
 - If the execution of previous command indicates collation version mismatch, then execute the following sql from master pod using psql.
 ```sql
 ALTER DATABASE postgres REFRESH COLLATION VERSION;
 ALTER DATABASE simsdb REFRESH COLLATION VERSION;
 ALTER DATABASE template1 REFRESH COLLATION VERSION;
 ```
-- Connect to master instance pod and execute: `./pgdata/delete_old_cluster.sh`
-- Connect to master instance pod and execute: `rm -rf pgdata/pg17_wal`
+followed by repeating  `vacuumdb --all --analyze-in-stages`.
+
+- **Remove the old data directory**: Connect to master instance pod and execute: `./pgdata/delete_old_cluster.sh`
+- **Remove the old WAL files**: Connect to master instance pod and execute: `rm -rf pgdata/pg17_wal`
+- **Re-create the extension pgaudit**: Connect to master instance pod and execute:
+`vi /pgdata/update_extensions.sql`
+update the file to 
+
+```psql
+\connect template1
+DROP EXTENSION pgaudit;
+CREATE EXTENSION pgaudit;
+\connect postgres
+DROP EXTENSION pgaudit;
+CREATE EXTENSION pgaudit;
+\connect simsdb
+DROP EXTENSION pgaudit;
+CREATE EXTENSION pgaudit;
+```
