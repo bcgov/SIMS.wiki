@@ -99,12 +99,14 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 
 - Once the ha instances are up, wait for the one time backup job to complete before disabling the data source.(This is not a scheduled job)
 - Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action `disable-datasource`. (To cross verify, look at the postgres cluster YAML in Openshift)
-- Connect to postgres cluster and verify the data restored.
+- Connect to postgres cluster using a SQL Client(e.g. DBeaver, pgadmin) and verify the data restored.(User `non-super-user` can be used)
+- Connect using `app-database-user` and `read-only-user` to verify the access (The users with their grants are expected to implicitly migrated).
 
 ### Section 4: Upgrade the Postgres DB(This step is applicable only if the migration to new cluster involves DB Upgrade)
 
 - Run the GHA `Crunchy DB - Postgres Version Upgrade` with from version `17` and to version `18` and image tag `ubi9-18.1-2547`.
 - Observe the upgrade process and wait until all the posgtres HA instances are up. By executing `postgres --version` will confirm the version of the postgres DB.
+- Connect to the database using a SQL Client(e.g. DBeaver, pgadmin) to smoke test the database.
 
 ### Section 5: Execute the post upgrade steps as per guidelines.
 The steps below are based on the guidelines from
@@ -138,3 +140,24 @@ DROP EXTENSION pgaudit;
 CREATE EXTENSION pgaudit;
 ```
 and then execute `psql -f /pgdata/update_extensions.sql`
+
+## Part 3 - Github environment cutover
+**Update the github env secrets and variable to refer new environment**
+
+- **Github secrets update for env(DEV TEST STG PROD)**: Update the values of following secrets.(If the secret is not present, create one)
+
+```env
+# Update.
+OPENSHIFT_ENV_NAMESPACE=
+# Create.
+SA_TOKEN=
+```
+- **Github variables update for env(DEV TEST STG PROD)**: Update the values of following variables.(If the secret is not present, create one)
+```env
+# Create.
+BUILD_NAMESPACE=
+# Create.
+OPENSHIFT_CLUSTER_URL=
+# Create.
+OPENSHIFT_LICENSE_PLATE=e0a504
+```
