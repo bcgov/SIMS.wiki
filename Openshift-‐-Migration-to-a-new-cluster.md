@@ -102,4 +102,11 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 ### Section 5: Execute the post upgrade steps as per guidelines.
 
 - Connect to master instance pod and execute: `vacuumdb --all --analyze-in-stages`
-- If the execution of previous command indicates collation version mismatch, then execute the following
+- If the execution of previous command indicates collation version mismatch, then execute the following sql from master pod using psql.
+```sql
+ALTER DATABASE postgres REFRESH COLLATION VERSION;
+ALTER DATABASE simsdb REFRESH COLLATION VERSION;
+ALTER DATABASE template1 REFRESH COLLATION VERSION;
+```
+- Connect to master instance pod and execute: `./pgdata/delete_old_cluster.sh`
+- Connect to master instance pod and execute: `rm -rf pgdata/pg17_wal`
