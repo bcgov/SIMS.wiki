@@ -89,7 +89,10 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 - **Install postgres**: Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action install and s3 path name: `habackup`(This value will be set to `habackup-silver` only for DEV env migration.)
 - Observe for installation to complete and all instances of DB to be up
 <img width="305" height="311" alt="image" src="https://github.com/user-attachments/assets/7d5af0c3-20ef-433d-8827-0c0934ba8cd4" />
-- Once the ha instances are up, wait for the one time backup job to complete before proceeding for upgrade.(This is not a scheduled job)
+
+- Once the ha instances are up, wait for the one time backup job to complete before disabling the data source.(This is not a scheduled job)
+- Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action `disable-datasource`. (To cross verify, look at the postgres cluster YAML in Openshift)
 
 ### Section 4: Upgrade the Postgres DB(This step is applicable only if the migration to new cluster involves DB Upgrade)
 
+- Run the GHA 
