@@ -117,7 +117,7 @@ followed by repeating  `vacuumdb --all --analyze-in-stages`.
 - **Re-create the extension pgaudit**: Connect to master instance pod and execute:
 `vi /pgdata/update_extensions.sql`
 
-**_update the file to _**
+**update the file to**
 
 ```psql
 \connect template1
