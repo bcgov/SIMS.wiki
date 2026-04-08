@@ -1,6 +1,6 @@
 # Guide to migrate 
 
-## One time setup for a new cluster(Does not repeat for all environments)
+## Part 1 - One time setup for a new cluster(Does not repeat for all environments)
 
 - **Create service account:** Create a service account in tools namespace by executing the make command from `devops` folder.
 `make create-service-account SERVICE_ACCOUNT_NAMESPACE="$TOOLS_NAMESPACE" SERVICE_ACCOUNT_NAME="github-action"`
@@ -10,7 +10,7 @@
 - **SFTP Access from new cluster**: Request to allow OC cluster IPs to access SFTP Server.
 
 
-## Part 1 - Pre migration setup
+## Part 2 - Pre migration setup
 ### Section1: Provide roles for target namespace
 The github service accounts requires permission to create/update/delete resources in target namespace.
 
@@ -92,7 +92,7 @@ ZONE_B_SFTP_PRIVATE_KEY_PASSPHRASE=
 ZONE_B_SFTP_PRIVATE_KEY_VALUE=
 ```
 
-## Part 2 - Migrate Database
+## Part 3 - Migrate Database
 
 ### Section 1: Shutdown applications in current environment
 - Shutdown `$env-api-sims`, `$env-queue-consumers-sims`, `$env-workers-sims` and `$env-web-sims`
@@ -151,7 +151,7 @@ CREATE EXTENSION pgaudit;
 ```
 and then execute `psql -f /pgdata/update_extensions.sql`
 
-## Part 3 - Github environment cutover
+## Part 4 - Github environment cutover
 **Update and create the github env secrets and variable to cutover to new environment**
 
 - **Updatethe following github env secret(s) to new value**: `OPENSHIFT_ENV_NAMESPACE=e0a504-dev` (Use environment pertinent values)
@@ -199,3 +199,20 @@ OPENSHIFT_CLUSTER_URL=
 OPENSHIFT_LICENSE_PLATE=e0a504
 
 ```
+
+## Part 5 - Deploy secrets(Use currently deployed tag/gitref to run GHA)
+
+- Run the GHA `Env Setup - Deploy SIMS Secrets to Openshift` with the option `sims-creds`
+- Run the GHA `Env Setup - Deploy SIMS Secrets to Openshift` with the option `sftp-creds`
+
+## Part 6 - Build and deploy
+
+- **Execute only if required**: Run the GHA `Release - Build All` if the build needs to be generated for the current branch pertinent to the environment.
+e.g.: for DEV: main is always the current branch, TEST: based on the current deployed tag(mostly, it is version branch), STG and Prod(Version branch)
+
+- **Deploy all**: Run the GHA `Release - Deploy All` with the tag that is latest for the environment.
+
+## Part 7 - DNS Cutover
+The DNS for the application 
+
+
