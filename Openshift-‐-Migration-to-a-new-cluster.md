@@ -25,7 +25,7 @@ make add-role-edit-to-service-account NAMESPACE="$NAMESPACE" SERVICE_ACCOUNT_NAM
 make add-role-image-puller-to-target-namespace TARGET_NAMESPACE="$NAMESPACE" IMAGE_SOURCE_NAMESPACE="e0a504-tools"
 ```
 
-## Section 2: Network policies
+### Section 2: Network policies
 - Run the following command from `devops` directory:  
 ```sh
 # NAMESPACE="e0a504-dev | e0a504-test | e0a504-prod" (Target namespace)
