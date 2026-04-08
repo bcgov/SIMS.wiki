@@ -159,21 +159,48 @@ and then execute `psql -f /pgdata/update_extensions.sql`
 - **Delete the following github env variables**: `BUILD_NAMESPACE=e0a504-tools`, `OPENSHIFT_CLUSTER_URL=`, `OPENSHIFT_LICENSE_PLATE=e0a504`(License plate is different for stg)
 
 ```env
+```env
+########## Secrets ############
+
 # Update.
 OPENSHIFT_ENV_NAMESPACE=
 # Create.
 SA_TOKEN=
-```
-- **Github variables update for the migrating github env(DEV TEST STG PROD)**: Update the values of following variables.(If the secret is not present, create one)
-```env
+
+########## Variables ############
+
 # Create.
 BUILD_NAMESPACE=
 # Create.
 OPENSHIFT_CLUSTER_URL=
 # Create.
 OPENSHIFT_LICENSE_PLATE=e0a504
+
 ```
-- **Rollback to the old OC cluster(Only if required)**: Update and remove the github env secrets and variable to rollback to old OC cluster.
+
+```
+
+
+ **Rollback to the old OC cluster(Only if required)**: Update and remove the github env secrets and variable to rollback to old OC cluster.
 - **Delete the following github env secrets**: `SA_TOKEN`
 - **Delete the following github env variables**: `BUILD_NAMESPACE`, `OPENSHIFT_CLUSTER_URL`, `OPENSHIFT_LICENSE_PLATE`
 - **Updatethe following github env secret(s) to old value**: `OPENSHIFT_ENV_NAMESPACE`
+
+```env
+########## Secrets ############
+
+# Update.
+OPENSHIFT_ENV_NAMESPACE=
+# Delete.
+SA_TOKEN=
+
+########## Variables ############
+
+# Delete.
+BUILD_NAMESPACE=
+# Delete.
+OPENSHIFT_CLUSTER_URL=
+# Delete.
+OPENSHIFT_LICENSE_PLATE=e0a504
+
+```
