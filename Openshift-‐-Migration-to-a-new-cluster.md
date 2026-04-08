@@ -102,6 +102,7 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 ### Section 5: Execute the post upgrade steps as per guidelines.
 The steps below are based on the guidelines from
 [Crunchy postgres documentation](https://access.crunchydata.com/documentation/postgres-operator/5.8/guides/major-postgres-version-upgrade)
+[SIMS Wiki from previous version upgrade](https://github.com/bcgov/SIMS/wiki/DevOps-and-Running-the-Application#postgres-major-version-upgrade-steps)
 - Connect to master instance pod and execute: `vacuumdb --all --analyze-in-stages`
 - If the execution of previous command indicates collation version mismatch, then execute the following sql from master pod using psql.
 ```sql
