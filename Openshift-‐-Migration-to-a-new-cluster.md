@@ -11,8 +11,21 @@
 
 
 ## Pre migration setup
+### Section1: Provide roles for target namespace
+The github service accounts requires permission to create/update/delete resources in target namespace.
 
-### Section1: Temporary Github environment
+- **Add role edit for Service account on target namespace:** execute the following command from devops folder.
+```sh
+# NAMESPACE="e0a504-dev | e0a504-test | e0a504-prod" (Target namespace)
+make add-role-edit-to-service-account NAMESPACE="$NAMESPACE" SERVICE_ACCOUNT_NAMESPACE="e0a504-tools" SERVICE_ACCOUNT_NAME="github-action"
+```
+- **Add role image-puller for target namespace on tools:** execute the following command from devops folder.
+```sh
+# TARGET_NAMESPACE="e0a504-dev | e0a504-test | e0a504-prod" (Target namespace)
+make add-role-image-puller-to-target-namespace TARGET_NAMESPACE="$NAMESPACE" IMAGE_SOURCE_NAMESPACE="e0a504-tools"
+```
+
+### Section2: Temporary Github environment
 - Create/Re-use a temporary Github environment(e.g. `DEV-TEMP | DEV-GOLD`)
 - Add minimal secrets and variables to the temporary env with values copied from an equivalent existing environment(DEV TEST STG PROD).
 
@@ -44,20 +57,16 @@ FORMIO_CPU_REQUEST=
 FORMIO_MEMORY_REQUEST=
 FORMIO_MEMORY_LIMIT=
 ```
-### Section2: Provide roles for target namespace
-The github service accounts requires permission to create/update/delete resources in target namespace.
+### Section 3: Deploy secrets: artifactory-creds on Target namespace
+ - **Deploy secrets: artifactory-creds:** Run GHA `Env Setup - Deploy SIMS Secrets to Openshift` and select `artifactory-creds` as secret on temporary github environment.
 
-- **Add role edit for Service account on target namespace:** execute the following command from devops folder.
-```sh
-# NAMESPACE="e0a504-dev | e0a504-test | e0a504-prod" (Target namespace)
-make add-role-edit-to-service-account NAMESPACE="$NAMESPACE" SERVICE_ACCOUNT_NAMESPACE="e0a504-tools" SERVICE_ACCOUNT_NAME="github-action"
-```
-- **Add role image-puller for target namespace on tools:** execute the following command from devops folder.
-```sh
-# TARGET_NAMESPACE="e0a504-dev | e0a504-test | e0a504-prod" (Target namespace)
-make add-role-image-puller-to-target-namespace TARGET_NAMESPACE="$NAMESPACE" IMAGE_SOURCE_NAMESPACE="e0a504-tools"
-```
-### Section 3: Add new cluster IPs to S3 bucket Policy for the user
+### Section 4: Deploy Redis, ClamAV, Mongo and Forms Server (While running GHA use the Gitref )
+- **Install Redis HA: ** Run GHA `Redis Cluster - Install/Upgrade` and select install on temporary github environment.
+- **Install Clam AV: ** Run GHA `ClamAV - Install/Upgrade/Remove` and select install on temporary github environment.
+- **Install Mongo HA: ** Run GHA `Env Setup - Deploy Mongo HA in Openshift for Formio` on temporary github environment.
+- **Deploy Forms Server: ** Run GHA `Env Setup - Deploy Mongo HA in Openshift for Formio` on temporary github environment.
+
+### Section 5: Add new cluster IPs to S3 bucket Policy for the user
 Dev user name: sims-dev
 Test user name: sims-test
 Staging user name: sims-staging
