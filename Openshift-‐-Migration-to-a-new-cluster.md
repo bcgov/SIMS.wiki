@@ -100,7 +100,8 @@ Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 - Observe the upgrade process and wait until all the posgtres HA instances are up. By executing `postgres --version` will confirm the version of the postgres DB.
 
 ### Section 5: Execute the post upgrade steps as per guidelines.
-
+The steps below are based on the guidelines from
+[Crunchy postgres documentation](https://access.crunchydata.com/documentation/postgres-operator/5.8/guides/major-postgres-version-upgrade)
 - Connect to master instance pod and execute: `vacuumdb --all --analyze-in-stages`
 - If the execution of previous command indicates collation version mismatch, then execute the following sql from master pod using psql.
 ```sql
