@@ -98,18 +98,21 @@ ZONE_B_SFTP_PRIVATE_KEY_VALUE=
 - Shutdown `$env-api-sims`, `$env-queue-consumers-sims`, `$env-workers-sims` and `$env-web-sims`
 
 ### Section 2: Backup current database on S3(full backup)
+> Note: Find most recent activity in DB prior to taking backup (for lower environments this can be a manually entered note). Then can query the db to verify. 
 - **Execute a full back on s3(Repo 2):** Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest --stanza=db backup --type=full --repo=2`.
 - **Verify the completion of full backup:** Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest info`.
 - **Shutdown the current DB after backup:** Run the GHA `Crunchy Postgres - Shutdown/Startup` with action shutdown on current environment.
+    > This can take some time to shutdown in the simsdb-ha-****.
+<img width="1112" height="452" alt="image" src="https://github.com/user-attachments/assets/c0c29918-63a4-4012-8da8-f91cfecfc7e3" />
 
 ### Section 3: Install postgres cluster from datasource in target environment
-- **Install postgres**: Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action `install` and s3 path name: `habackup`(This value will be set to `habackup-silver` only for DEV env migration.)
+- **Install postgres**: Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action `install-from-datasource` and s3 path name: `habackup`(This value will be set to `habackup-silver` only for DEV env migration.)
 - Observe for installation to complete and all instances of DB to be up
 <img width="305" height="311" alt="image" src="https://github.com/user-attachments/assets/7d5af0c3-20ef-433d-8827-0c0934ba8cd4" />
 
 - Once the ha instances are up, wait for the one time backup job to complete before disabling the data source.(This is not a scheduled job)
-- Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action `disable-datasource`. (To cross verify, look at the postgres cluster YAML in Openshift)
 - Connect to postgres cluster using a SQL Client(e.g. DBeaver, pgadmin) and verify the data restored.(User `non-super-user` can be used)
+- Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action `disable-datasource` with no path required. (To cross verify, look at the postgres cluster YAML in Openshift)
 - Connect using `app-database-user` and `read-only-user` to verify the access (The users with their grants are expected to implicitly migrated).
 
 ### Section 4: Upgrade the Postgres DB(This step is applicable only if the migration to new cluster involves DB Upgrade)
