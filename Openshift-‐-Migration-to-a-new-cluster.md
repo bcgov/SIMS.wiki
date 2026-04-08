@@ -82,6 +82,16 @@ Prod user name: sims-prod
 
 Refer to wiki: https://github.com/bcgov/SIMS/wiki/ObjectStorage-Config
 
+### Section 7: Add additional secrets to the existing github env which is migrated(DEV TEST STG PROD)
+
+```env
+ZONE_B_SFTP_SERVER=
+ZONE_B_SFTP_SERVER_PORT=
+ZONE_B_SFTP_USER_NAME=
+ZONE_B_SFTP_PRIVATE_KEY_PASSPHRASE=
+ZONE_B_SFTP_PRIVATE_KEY_VALUE=
+```
+
 ## Part 2 - Migrate Database
 
 ### Section 1: Shutdown applications in current environment
@@ -142,9 +152,11 @@ CREATE EXTENSION pgaudit;
 and then execute `psql -f /pgdata/update_extensions.sql`
 
 ## Part 3 - Github environment cutover
-**Update the github env secrets and variable to refer new environment**
+**Update and create the github env secrets and variable to cutover to new environment**
 
-- **Github secrets update for env(DEV TEST STG PROD)**: Update the values of following secrets.(If the secret is not present, create one)
+- **Updatethe following github env secret(s) to new value**: `OPENSHIFT_ENV_NAMESPACE=e0a504-dev` (Use environment pertinent values)
+- **Create the following github env secrets**: `SA_TOKEN` (New cluster service account token value)
+- **Delete the following github env variables**: `BUILD_NAMESPACE=e0a504-tools`, `OPENSHIFT_CLUSTER_URL=`, `OPENSHIFT_LICENSE_PLATE=e0a504`(License plate is different for stg)
 
 ```env
 # Update.
@@ -152,7 +164,7 @@ OPENSHIFT_ENV_NAMESPACE=
 # Create.
 SA_TOKEN=
 ```
-- **Github variables update for env(DEV TEST STG PROD)**: Update the values of following variables.(If the secret is not present, create one)
+- **Github variables update for the migrating github env(DEV TEST STG PROD)**: Update the values of following variables.(If the secret is not present, create one)
 ```env
 # Create.
 BUILD_NAMESPACE=
@@ -161,3 +173,7 @@ OPENSHIFT_CLUSTER_URL=
 # Create.
 OPENSHIFT_LICENSE_PLATE=e0a504
 ```
+- **Rollback to the old OC cluster(Only if required)**: Update and remove the github env secrets and variable to rollback to old OC cluster.
+- **Delete the following github env secrets**: `SA_TOKEN`
+- **Delete the following github env variables**: `BUILD_NAMESPACE`, `OPENSHIFT_CLUSTER_URL`, `OPENSHIFT_LICENSE_PLATE`
+- **Updatethe following github env secret(s) to old value**: `OPENSHIFT_ENV_NAMESPACE`
