@@ -116,7 +116,8 @@ followed by repeating  `vacuumdb --all --analyze-in-stages`.
 - **Remove the old WAL files**: Connect to master instance pod and execute: `rm -rf pgdata/pg17_wal`
 - **Re-create the extension pgaudit**: Connect to master instance pod and execute:
 `vi /pgdata/update_extensions.sql`
-update the file to 
+
+**_update the file to _**
 
 ```psql
 \connect template1
@@ -129,3 +130,4 @@ CREATE EXTENSION pgaudit;
 DROP EXTENSION pgaudit;
 CREATE EXTENSION pgaudit;
 ```
+and then execute `psql -f /pgdata/update_extensions.sql`
