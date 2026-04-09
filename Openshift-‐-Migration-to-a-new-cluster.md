@@ -216,10 +216,13 @@ e.g.: for DEV: main is always the current branch, TEST: based on the current dep
 - **Deploy all**: Run the GHA `Release - Deploy All` with the tag that is latest for the environment.
 
 ## Part 7 - DNS Cutover
-The host name pattern for the migrated environment must route to new cluster IPs.
+The host name pattern for the migrated environment must route to new cluster IP.
+e.g. when migrating DEV, `dev.$(hostname)` must be configured to route to new cluster IP.
 
 ## Part 8 - Post migration tasks
 
-- PR with updates values file for the migrated environment for crunchy postgres(crunchyImage and postgresVersion must be updated)
+> PR with following updates
+>> Crunchy postgres `namespace-values.yml` file updated for the migrated environment if there was any change made to cluster during the cutover.(e.g. postgres version upgrade (crunchyImage and postgresVersion must be updated)) 
+updates values file for the migrated environment for crunchy postgres
 
 
