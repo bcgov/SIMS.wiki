@@ -618,3 +618,6 @@ Frontend tests are pending.
 * If multiple controllers (e.g. aest/institution/students) utilize a common service, each controller should still have it's own endpoint test as we are also testing features like authentication/authorization which are specific to the controller.
 * Use factory methods wherever possible to create entities for testing. It reduces duplicate code and makes the code future-proof against future DB changes
 * Prefer `expect(foo).toEqual({})` to do object level comparisons instead of individual assertions
+* To ensure compatibility with the Jest graphical test runner, test descriptions must:
+  * Be a single line (no string concatenation)
+  * Not contain any embedded single quotes
