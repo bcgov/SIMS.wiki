@@ -29,7 +29,7 @@ make add-role-image-puller-to-target-namespace TARGET_NAMESPACE="$NAMESPACE" IMA
 - Run the following command from `devops` directory:  
 ```sh
 # NAMESPACE="e0a504-dev | e0a504-test | e0a504-prod" (Target namespace)
-make create-network-policies NAMESPACE=$NAMESPACE
+make create-network-policies NAMESPACE="$NAMESPACE"
 ```
 
 ### Section3: Temporary Github environment
