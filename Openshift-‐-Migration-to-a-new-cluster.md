@@ -63,6 +63,8 @@ OPENSHIFT_LICENSE_PLATE=e0a504
 FORMIO_CPU_REQUEST=
 FORMIO_MEMORY_REQUEST=
 FORMIO_MEMORY_LIMIT=
+FORMS_DB_USER=
+FORMS_DB_PASSWORD=
 ```
 ### Section 4: Deploy secrets: artifactory-creds on Target namespace(Use the Gitref as latest main tag for GHA)
  - **Deploy secrets: artifactory-creds:** Run GHA `Env Setup - Deploy SIMS Secrets to Openshift` and select `artifactory-creds` as secret on temporary github environment.
