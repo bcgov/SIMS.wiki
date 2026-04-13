@@ -21,6 +21,7 @@ To view the DevOps documentation, [go here](https://github.com/bcgov/SIMS/wiki/D
 * [JavaScript Debugger (Nightly)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug-nightly)
 * [SQL Formatter](https://marketplace.visualstudio.com/items?itemName=adpyke.vscode-sql-formatter)
 * [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) - Plugin to format YAML files
+* [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest)
 
 ### VS Code settings to use LF for end of line as default
 
@@ -423,41 +424,7 @@ To update the values in the secret use Edit Secret option.
 ![image](https://github.com/bcgov/SIMS/assets/54600590/d7f65c44-2202-43fe-b288-e27798245c3e)
 
 **Please be careful NOT to update the source secret from where the credentials were copied from**
-
-## Adding date pickers in Form-IO with a Text field component
-
-**Step 1**: Drag and drop the given component into the form
-
-![image](https://user-images.githubusercontent.com/54600590/196315840-70a8a4b9-586c-408a-b277-890f04017199.png)
-
-
-**Step 2**: Select calendar picker from the widget options in the display tab
-![image](https://user-images.githubusercontent.com/54600590/196316016-97110231-99d5-4052-bb87-f14564c5390b.png)
-![image](https://user-images.githubusercontent.com/54600590/196316191-5329c1b7-1a94-47d0-b057-9cb244dcfa62.png)
-
-**Step 3**: Use the following JSON for the widget settings.
-
-```
-{
-  "type": "calendar",
-  "allowInput": true,
-  "clickOpens": true,
-  "enableDate": true,
-  "enableTime": false,
-  "mode": "single",
-  "noCalendar": false,
-  "format": "yyyy-MM-dd",
-  "dateFormat": "yyyy-MM-dd",
-  "useLocaleSettings": false,
-  "hourIncrement": 1,
-  "minuteIncrement": 5,
-  "time_24hr": false,
-  "saveAs": "text",
-  "locale": "en"
-}
-```
-![image](https://user-images.githubusercontent.com/54600590/196316484-81a920ed-b456-4de7-bcc5-3c9ad4fe61fb.png)
-
+# Backend
 ## Code to enhance SFTPIntegrationBase to search file names recursively(Use only when there is a requirement)
 
 ```ts
@@ -511,7 +478,41 @@ async getResponseFilesFullPath(
     );
   }
 ```
-## Adding Non constant hidden fields that are used in the calculated value in other fields to validate(`dryRun`)
+# Frontend
+## Form.io
+### Adding date pickers in Form-IO with a Text field component
+
+**Step 1**: Drag and drop the given component into the form
+![image](https://user-images.githubusercontent.com/54600590/196315840-70a8a4b9-586c-408a-b277-890f04017199.png)
+
+**Step 2**: Select calendar picker from the widget options in the display tab
+![image](https://user-images.githubusercontent.com/54600590/196316016-97110231-99d5-4052-bb87-f14564c5390b.png)
+![image](https://user-images.githubusercontent.com/54600590/196316191-5329c1b7-1a94-47d0-b057-9cb244dcfa62.png)
+
+**Step 3**: Use the following JSON for the widget settings.
+
+```
+{
+  "type": "calendar",
+  "allowInput": true,
+  "clickOpens": true,
+  "enableDate": true,
+  "enableTime": false,
+  "mode": "single",
+  "noCalendar": false,
+  "format": "yyyy-MM-dd",
+  "dateFormat": "yyyy-MM-dd",
+  "useLocaleSettings": false,
+  "hourIncrement": 1,
+  "minuteIncrement": 5,
+  "time_24hr": false,
+  "saveAs": "text",
+  "locale": "en"
+}
+```
+![image](https://user-images.githubusercontent.com/54600590/196316484-81a920ed-b456-4de7-bcc5-3c9ad4fe61fb.png)
+
+### Adding Non constant hidden fields that are used in the calculated value in other fields to validate(`dryRun`)
 
 - Ensure the hidden fields must be persistent when created.
 ![image](https://github.com/user-attachments/assets/44ebcf41-5af9-44bb-83e4-d06774596d33)
@@ -519,7 +520,7 @@ async getResponseFilesFullPath(
 ![image](https://github.com/user-attachments/assets/7140c792-9c4c-4b10-a0de-239e5a55512f)
 - On the API side, ensure before doing the dryrun validation, fetch the hidden variable and reassign it again to have proper validation during dry run.
 
-## Adding hidden fields with constant values for validation(`dryRun`)
+### Adding hidden fields with constant values for validation(`dryRun`)
 
 When hidden fields have values that must be preserved or enforced during server validations(`dryRun`), please ensure the below.
 - Ensure the hidden fields in added to the form before the input consuming its calculated value.
@@ -528,7 +529,23 @@ When hidden fields have values that must be preserved or enforced during server 
 - `calculateValue` should contain the main logic that will define the input value. See the below image for an example of a constant value that we must ensure will not be changed by malicious user input.
 ![image](https://github.com/user-attachments/assets/5e740372-c7f2-44f6-949a-da8d781fa140)
 
-# Migration scripts
+### Removing styling from Panels
+When a Panel is being used as only a structural component (e.g. to encapsulate other components with a show/hide condition), the class `panel-border-none` can be applied to the panel so remove any styling.
+
+<img width="775" height="270" alt="image" src="https://github.com/user-attachments/assets/3694ef01-2ab5-48f3-be26-9dd239d7851d" />
+
+## Vue
+### Component throws a Cannot access 'foo' before initialization
+If your component throws an error like the following:
+```
+index-AVULEHHw.js:1 ReferenceError: Cannot access 'o' before initialization
+    at a (index-AVULEHHw.js:2070:158930)
+    at index-AVULEHHw.js:2070:159061
+ ...
+```
+it may be due to a `watchEffect` that calls functions (or subsequently invoked functions) that are defined after it. Because `watchEffect` triggers  immediately it can't reference variables/functions that aren't defined yet. The fix is to move `watchEffect` to the end of the `setup()/script setup`.
+
+# Data Migration
 To start, open a Terminal in `source/packages/backend`.
 
 **Note:** Migration scripts will be run on whatever DB is defined in `POSTGRES_DB=aest` in .env.
@@ -550,17 +567,6 @@ This is just a skeleton migration script that needs to be populated. You can jus
 
 ## Rollback a migration
 `npm run migration:revert` - Rollback the latest migration script that was run.
-
-# Common Issues
-## Component throws a Cannot access 'foo' before initialization
-If your component throws an error like the following:
-```
-index-AVULEHHw.js:1 ReferenceError: Cannot access 'o' before initialization
-    at a (index-AVULEHHw.js:2070:158930)
-    at index-AVULEHHw.js:2070:159061
- ...
-```
-it may be due to a `watchEffect` that calls functions (or subsequently invoked functions) that are defined after it. Because `watchEffect` triggers  immediately it can't reference variables/functions that aren't defined yet. The fix is to move `watchEffect` to the end of the `setup()/script setup`.
 
 # Testing
 ## Overview
