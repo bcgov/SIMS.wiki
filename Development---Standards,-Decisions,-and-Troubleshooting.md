@@ -603,17 +603,11 @@ I.e.
 POSTGRES_DB=aest_e2e_tests
 #POSTGRES_DB=aest
 `
-### Reset test data
+#### Reset test data
 There are custom Tasks available to reset and seed the data for E2E tests. These will only run if the DB name has 'tests' in it.
 <img width="668" height="208" alt="image" src="https://github.com/user-attachments/assets/c4872ad7-d978-4ecc-bc63-32db2f122a92" />
 
-### Unit
-* `make backend-unit-tests`
-
-### Frontend
-Frontend tests are pending.
-
-### Test Standards
+#### Standards
 * E2E testing is performed at the controller level as it allows for the most depth in test coverage (controller->service->repo->DB)
 * If multiple controllers (e.g. aest/institution/students) utilize a common service, each controller should still have it's own endpoint test as we are also testing features like authentication/authorization which are specific to the controller.
 * Use factory methods wherever possible to create entities for testing. It reduces duplicate code and makes the code future-proof against future DB changes
@@ -621,3 +615,9 @@ Frontend tests are pending.
 * To ensure compatibility with the Jest graphical test runner, test descriptions must:
   * Be a single line (no string concatenation)
   * Not contain any embedded single quotes
+
+### Unit
+* `make backend-unit-tests`
+
+### Frontend
+Frontend tests are pending.
