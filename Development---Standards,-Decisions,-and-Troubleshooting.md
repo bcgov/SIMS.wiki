@@ -577,19 +577,21 @@ Automated testing is performed using the following frameworks:
 ## Backend
 ### E2E
 #### Test Execution
-Entire tests can be run using the Makefile at sources/tests:
+Entire app tests can be run using the Makefile at sources/tests:
 
 * `make e2e-tests-api` - Run API E2E tests
 * `make e2e-tests-workers` - Run Workers E2E tests
 * `make e2e-tests-queue-consumers` - Run Queue Consumers E2E tests
 * `make e2e-tests-workflow` - Run Workflow E2E Tests
 
-Individual tests can be run in VSCode from the Run and Debug panel ((`Ctrl+Shift+D`)
+Test folders, test suites or individual tests can be run using the Jest plugin:
+<img width="847" height="668" alt="image" src="https://github.com/user-attachments/assets/7a010588-29b2-4e2c-88e4-e1ab7fce3c5d" />
+
+Individual tests can be run in VSCode from the Run and Debug panel ((`Ctrl+Shift+D`) **(Deprecated)**
 1. Open the test spec (e.g. sources\packages\backend\apps\api\src\route-controllers\assessment\_tests_\e2e\assessment.students.controller.getAssessmentHistorySummary.e2e-spec.ts)
 2. Select `API - Current test file (All)`
 3. Click the Start arrow
 <img width="992" height="506" alt="image (24)" src="https://github.com/user-attachments/assets/e6490774-6c99-4766-9395-168c40267eb0" />
-
 To run only a single test case, add .only() to your test, E.g.
 `it.only('It does the test')`
 **Warning:** Be sure not to commit your changes.
