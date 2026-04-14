@@ -229,7 +229,7 @@ updates values file for the migrated environment for crunchy postgres
 
 ### Section 2: Create sysdig alerts for the new environment(namespace)
 - **Sysdig alerts - Create/Update Sysdig teams:** Deploy the configuration SysdigTeam on the tools namespace of the new cluster. 
-This can be achieved by updating the make command `update-sysdig-team` with new license plate and executing the make. Or during the migration process we can have alternative make command to create/update sysdig teams for the new environment.
+This can be achieved by updating the make command `update-sysdig-team` with new license plate and executing the make or GHA for sysdig. During the migration process(until the production cutover), if make command consists of old and new environment license plates, a single OC service account may not have access to edit on old and new license plates. In that case, we can have a temporary make command (e.g. `update-sysdig-team-{new env}`) for new license plate until production is migrated.
 - **Create notification channels for the new Sysdig teams**: The notifications channels(Microsoft teams and Email) must be created for the new Sysdig teams following the notification channels from the existing teams. (The webhook URL can be copied over from respective channel for the newly created channel. e.g. existing Microsoft teams webhook URL for non-prod alerts channel can be copied to create a non-prod alerts channel in new sysdig teams)
  
 <img width="898" height="573" alt="image" src="https://github.com/user-attachments/assets/bee1875d-a5ab-480b-8bab-a993f6195e88" />
