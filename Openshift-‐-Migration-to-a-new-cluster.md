@@ -236,5 +236,11 @@ This can be achieved by updating the make command `update-sysdig-team` with new 
 <img width="779" height="514" alt="image" src="https://github.com/user-attachments/assets/2cad3640-fb5e-4d4b-9a34-39e0004890fb" />
 <img width="1305" height="446" alt="image" src="https://github.com/user-attachments/assets/7d25c686-c194-40f2-9abf-7f68bdeebe28" />
 
+- **Copy alerts from existing channel:** Copy the alerts from existing sysdig team for a similar environment to new sysdig team. By clicking the more options on a given alert, the copy alert can be done. 
+
+<img width="1620" height="289" alt="image" src="https://github.com/user-attachments/assets/cb0bb0ef-58db-4172-a6c3-ba84f8c49b75" />
+<img width="647" height="247" alt="image" src="https://github.com/user-attachments/assets/c15ab242-035c-4951-b14e-1c6e529ced67" />
+
+
  
 
