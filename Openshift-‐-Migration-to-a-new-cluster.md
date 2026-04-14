@@ -223,11 +223,18 @@ e.g. when migrating DEV, `dev.$(hostname)` must be configured to route to new cl
 
 ## Part 8 - Post migration tasks
 
-> PR with following updates
->> Crunchy postgres `namespace-values.yml` file updated for the migrated environment if there was any change made to cluster during the cutover.(e.g. postgres version upgrade (crunchyImage and postgresVersion must be updated)) 
+### Section1:  PR with following updates
+-  Crunchy postgres `namespace-values.yml` file updated for the migrated environment if there was any change made to cluster during the cutover.(e.g. postgres version upgrade (crunchyImage and postgresVersion must be updated)) 
 updates values file for the migrated environment for crunchy postgres
 
-> Create sysdig alerts for the new environment(namespace)
->> Sysdig alerts - STEP 1: Deploy the configuration SysdigTeam on the tools namespace of the new cluster. 
+### Section 2: Create sysdig alerts for the new environment(namespace)
+- **Sysdig alerts - Create/Update Sysdig teams:** Deploy the configuration SysdigTeam on the tools namespace of the new cluster. 
+This can be achieved by updating the make command `update-sysdig-team` with new license plate and executing the make. Or during the migration process we can have alternative make command to create/update sysdig teams for the new environment.
+- **Create notification channels for the new Sysdig teams**: The notifications channels(Microsoft teams and Email) must be created for the new Sysdig teams following the notification channels from the existing teams. 
+ 
+<img width="898" height="573" alt="image" src="https://github.com/user-attachments/assets/bee1875d-a5ab-480b-8bab-a993f6195e88" />
+<img width="779" height="514" alt="image" src="https://github.com/user-attachments/assets/2cad3640-fb5e-4d4b-9a34-39e0004890fb" />
+<img width="1305" height="446" alt="image" src="https://github.com/user-attachments/assets/7d25c686-c194-40f2-9abf-7f68bdeebe28" />
+
  
 
