@@ -226,5 +226,6 @@ e.g. when migrating DEV, `dev.$(hostname)` must be configured to route to new cl
 > PR with following updates
 >> Crunchy postgres `namespace-values.yml` file updated for the migrated environment if there was any change made to cluster during the cutover.(e.g. postgres version upgrade (crunchyImage and postgresVersion must be updated)) 
 updates values file for the migrated environment for crunchy postgres
->> Update 
+>> Create sysdig alerts for the new environment(namespace)
+>>> Sysdig alerts - STEP 1: 
 
