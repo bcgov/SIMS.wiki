@@ -28,7 +28,7 @@ make add-role-image-puller-to-target-namespace TARGET_NAMESPACE="$NAMESPACE" IMA
 ### Section 2: Network policies
 - Run the following command from `devops` directory:  
 ```sh
-# NAMESPACE="e0a504-dev | e0a504-test | e0a504-prod" (Target namespace)
+# NAMESPACE="e0a504-dev | e0a504-test | c85dee-test | e0a504-prod" (Target namespace)
 make create-network-policies NAMESPACE="$NAMESPACE"
 ```
 
@@ -154,9 +154,7 @@ and then execute `psql -f /pgdata/update_extensions.sql`
 ## Part 4 - Github environment cutover
 **Update and create the github env secrets and variable to cutover to new environment**
 
-- **Updatethe following github env secret(s) to new value**: `OPENSHIFT_ENV_NAMESPACE=e0a504-dev` (Use environment pertinent values)
-- **Create the following github env secrets**: `SA_TOKEN` (New cluster service account token value)
-- **Delete the following github env variables**: `BUILD_NAMESPACE=e0a504-tools`, `OPENSHIFT_CLUSTER_URL=`, `OPENSHIFT_LICENSE_PLATE=e0a504`(License plate is different for stg)
+- ** Create and Update the following github env secret(s) to new value**: 
 
 ```env
 ########## Secrets ############
