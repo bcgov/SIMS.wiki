@@ -377,7 +377,8 @@ Right now we are not targeting and testing the solutions (Student, Ministry, etc
 
 ![image](https://user-images.githubusercontent.com/61259237/172932089-42979c44-713b-46c5-b6b5-60a0a2209bd0.png)
 
-## Using BPMNs and DMNs
+## Camumda
+### Using BPMNs and DMNs
 * Download Camnuda modeler
 
 ```
@@ -387,6 +388,9 @@ https://camunda.com/download/modeler/
 * Create PR with changed BPMNs and DMNs;
 * Use this Git repo for the latest copy;
 * Do not hardcode environment-specific data. Use Env variables for environment-specific data;
+
+### DMN Outputs
+If you have a DMN with only a single output, the result of evaluating the DMN in camunda will be a boolean value (e.g. `true`). If you have a DMN with multiple outputs, the result will be an object containing all outputs, e.g. `{"isForProfie": false, "isMedicalSchool": true}`.
 
 ## Artifactory Info
 * Artifactory Reference: https://github.com/BCDevOps/developer-experience/blob/master/apps/artifactory/DEVHUB-README.md#docker-images
