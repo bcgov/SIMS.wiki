@@ -390,7 +390,8 @@ https://camunda.com/download/modeler/
 * Do not hardcode environment-specific data. Use Env variables for environment-specific data;
 
 ### DMN Outputs
-If you have a DMN with only a single output, the result of evaluating the DMN in camunda will be a boolean value (e.g. `true`). If you have a DMN with multiple outputs, the result will be an object containing all outputs, e.g. `{"isForProfie": false, "isMedicalSchool": true}`.
+* If you have a DMN with only a single output, the result of evaluating the DMN in camunda will be a boolean value (e.g. `true`).
+* If you have a DMN with multiple outputs, the result will be an object containing all outputs, e.g. `{"isForProfie": false, "isMedicalSchool": true}`.
 
 ## Artifactory Info
 * Artifactory Reference: https://github.com/BCDevOps/developer-experience/blob/master/apps/artifactory/DEVHUB-README.md#docker-images
