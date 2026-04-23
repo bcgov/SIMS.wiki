@@ -358,6 +358,56 @@ For every group, the specific roles must be configured under the specific client
 
 ![image](https://user-images.githubusercontent.com/61259237/215225429-bbd7f903-edf0-48a7-835e-47f50aa53056.png)
 
+#### Forms Roles Import
+
+##### Generate the roles from DB
+
+```sql
+SELECT jsonb_pretty(
+    json_build_object(
+        'roles', json_build_object(
+	        'client', json_build_object(
+            'aest', (
+                SELECT json_agg(row_to_json(t))
+                FROM (
+                    WITH auth_roles (auth_role, order_value) AS (
+                        VALUES
+                            ('view-form-submitted-data', 1),
+                            ('view-form-history-list', 2),
+                            ('view-decision-history', 3),
+                            ('assess-item-decision', 4),
+                            ('assess-final-decision', 5)
+                    )
+                    select distinct
+                        CONCAT('forms.', dfc.authorization_key, '.', ar.auth_role) AS name,
+                        CONCAT(dfc.form_category, ' role for ', dfc.authorization_key, ' authorization.') AS description
+                    FROM
+                        sims.dynamic_form_configurations dfc
+                        CROSS JOIN auth_roles ar
+                    WHERE
+                        dfc.form_category IN ('Student appeal', 'Student form')
+                    ORDER BY
+                        name
+                ) t
+            )
+           )
+        )
+    )::jsonb
+);
+```
+
+##### Keycloak Partial Import
+
+<img width="1102" height="569" alt="image" src="https://github.com/user-attachments/assets/446212c8-1c68-4031-b47c-6b2154791eee" />
+
+1. Access Real Settings
+2. Actions
+3. Partial Import
+4. Paste the JSON generated from the DB
+5. Mark the roles as the items to be imported
+6. Select "Skip" options to allow appending the new roles
+7. Import
+
 ## Institution
 
 - Create the client as below.
