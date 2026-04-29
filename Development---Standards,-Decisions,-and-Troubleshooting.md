@@ -539,6 +539,21 @@ When a Panel is being used as only a structural component (e.g. to encapsulate o
 
 <img width="775" height="270" alt="image" src="https://github.com/user-attachments/assets/3694ef01-2ab5-48f3-be26-9dd239d7851d" />
 
+### Handle missing data grid values in read only
+If you have a data grid that is populated from another data source (e.g. parents supplementary-data), populating the grid as a calculated value as follows can cause problems:
+```
+value = data.parents
+```
+
+Specifically, subsequent loads of the form (i.e. in read only mode) will overwrite the persisted dataGrid value with the calculated value. A simple workaround is as follows:
+```
+// Only initialize on a new form to avoid overwriting data on form load.
+if (!value?.length) {
+  value = data.parents;
+}
+```
+
+
 ## Vue
 ### Component throws a Cannot access 'foo' before initialization
 If your component throws an error like the following:
