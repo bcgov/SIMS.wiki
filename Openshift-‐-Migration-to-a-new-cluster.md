@@ -129,6 +129,10 @@ where
 - Connect to postgres cluster using a SQL Client(e.g. DBeaver, pgadmin) and verify the data restored.(User `non-super-user` can be used)
 - Run the GHA `Crunchy Postgres - Install/Upgrade with datasource` with action `disable-datasource` with no path required. (To cross verify, look at the postgres cluster YAML in Openshift)
 - Connect using `app-database-user` and `read-only-user` to verify the access (The users with their grants are expected to implicitly migrated).
+- Check the integrity of the restored data.
+```sql
+select * from sims.notes n order by id desc;
+```
 
 ### Section 4: Upgrade the Postgres DB(This step is applicable only if the migration to new cluster involves DB Upgrade)
 
