@@ -113,7 +113,7 @@ from
 where
 	-- System user.
 	user_name = '8fb44f70-6ce6-11ed-b307-8743a2da47ef@system'));
-``
+```
 - **Execute a full back on s3(Repo 2):** Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest --stanza=db backup --type=full --repo=2`.
 - **Verify the completion of full backup:** Execute the following command from `simsdb-repo-host` pod terminal:  `pgbackrest info`.
 - **Shutdown the current DB after backup:** Run the GHA `Crunchy Postgres - Shutdown/Startup` with action shutdown on current environment.
