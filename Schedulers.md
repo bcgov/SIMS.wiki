@@ -71,11 +71,11 @@ Search T4A files in SFTP and create t4a-upload queue batches.
 | cra-response-integration                               | 0 16 \* \* \*               | 4:00 PM        | 9:00 AM  | Every day.                                              | NO          | YES                |
 | disbursement-receipts-file-integration                 | 0 14 \* \* 1-5               | 2:00 PM        | 7:00 AM  | Weekdays.                                               | NO          | YES                |
 | ece-process-integration                                | 0 6 \* \* \*                | 6:00 AM        | 11:00 PM | Every day.                                              | -           | -                  |
-| ece-process-response-integration                       | 0 14 \* \* \*               | 2:00 PM        | 7:00 AM  | Every day.                                              | NO          | YES                |
+| ece-process-response-integration                       | 45 09 \* \* \*               | 9:45 AM        | 2:45 AM  | Every day.                                              | NO          | YES                |
 | federal-restrictions-integration                       | 0 13 \* \* \*               | 1:00 PM        | 6:00 AM  | Every day.                                              | NO          | YES                |
-| full-time-e-cert-integration                           | 0 6 \* \* \*                | 6:00 AM        | 11:00 PM | Every day.                                              | -           | -                  |
+| full-time-e-cert-integration                           | 0 8 \* \* 1-5                | 8:00 AM        | 1:00 AM | Weekdays.                                              | -           | -                  |
 | full-time-feedback-integration                         | 0 20 \* \* \*               | 8:00 PM        | 12:00 PM | Every day.                                              | NO          | NO                 |
-| full-time-msfaa-integration                            | 0 9 \* \* \*                | 9:00 AM        | 2:00 AM  | Every day.                                              | -           | -                  |
+| full-time-msfaa-integration                            | 0 9 \* \* 1-5                | 9:00 AM        | 2:00 AM  | Weekdays.                                              | -           | -                  |
 | full-time-msfaa-process-response-integration           | 15 17 \* \* \*              | 5:15 PM        | 10:15 AM  | Every day.                                              | NO          | YES                |
 | ier12-integration                                      | 15/30 \* \* \* \*           | -              | -        | Every 30 minutes at :15 and :45 minutes on the hour     | -           | -                  |
 | part-time-e-cert-integration                           | 0 8 \* \* \*                | 8:00 AM        | 1:00 AM | Every day.                                              | -           | -                  |
@@ -93,3 +93,4 @@ Search T4A files in SFTP and create t4a-upload queue batches.
 | student-application-notifications                      | 0 8 \* \* \*   | 8:00 AM  | 1:00 AM  | Every day.                                  | -           | -                  |
 | e-cert-cancellation-response-integration               | 0 4 \* \* 7    | 4:00 AM  | 9:00 PM   | Every week on Sunday(PST Saturday).         | NO          | NO                 |
 | t4a-upload-enqueuer                                    | 0 13 \* 2-5 \*             | 1:00 PM        | 6:00 AM   | Every day, from February to May.         | NO          | YES                 |
+| sims-to-sfas-integration                               | 0 0,4,8,12,16,20 \* \* \*          |  12:00 AM + 4hrs             | 5:00 PM + 4hrs      | Every 4 hours on the hour starting at midnight UTC.    | -         | -                 |
