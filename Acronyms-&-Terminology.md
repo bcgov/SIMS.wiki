@@ -52,7 +52,7 @@ For B.C. Government or PSFS related acronyms, visit the [Acronyms](https://gww.a
 | BCAG | BCAG-FT | BC Grant | B.C. Access Grant for Full-Time Students
 | BGPD | BCAG-D | BC Grant | B.C. Access Grant for Students with a Disability
 | SBSD | SBSD | BC Grant | B.C. Supplemental Bursary for Students with Disabilities
-| BCSG | BCSG | BC Grant | B.C. Student Grants (This is a rolled-up code which equals the sum of the other BC Grants)
+| BCSG | BCSG | BC Total Grant | B.C. Student Grants (This is a rolled-up code which equals the sum of the other BC Grants)
 
 ## Part Time
 | **Acronym** | **Type** | **Description** |
