@@ -1,6 +1,6 @@
 # Design Research
 
-If you can't access the documents below, you'll need to ask for permission from the Product Manager (mod@gov.bc.ca).
+If you can't access the documents below, you'll need to ask for permission from the Product Manager (SABCTechHelp@gov.bc.ca).
 
 ## Discovery
 
