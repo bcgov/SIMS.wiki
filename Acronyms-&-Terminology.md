@@ -41,18 +41,18 @@ For B.C. Government or PSFS related acronyms, visit the [Acronyms](https://gww.a
 
 # Awards
 ## Full Time
-| **Acronym** | **Type** | **Description** |
+| **Acronym(SIMS)** | **Acronym(StudentAid)** | **Type** | **Description** |
 | --- | --- | --- |
-| CSLF | Canada Loan | Canada Student Loan for Full-time Studies 
-| CSGP | Canada Grant | Canada Student Grant for Student with Permanent Disability 
-| CSGD | Canada Grant | Canada Student Grant for Students with Dependents 
-| CSGF | Canada Grant | Canada Student Grant for Full-time Studies 
-| CSGT | Canada Grant | Canada Student Grant for Full-time Top-up
-| BCSL | BC Loan | B.C. Student Loan
-| BCAG | BC Grant | B.C. Access Grant 
-| BGPD | BC Grant | B.C. Permanent Disability Grant 
-| SBSD | BC Grant | B.C. Supplemental Bursary with Disabilities 
-| BCSG | BC Grant | B.C. Student Grants (This is a rolled up code which equals the sum of the other BC Grants)
+| CSLF | CSL-FT | Canada Loan | Canada Student Loan for Full-Time Students 
+| CSGP | CSG-D | Canada Grant | Canada Student Grant for Students with Disabilities 
+| CSGD| CSG-FTDEP| Canada Grant | Canada Student Grant for Full-Time Students with Dependants 
+| CSGF | CSG-FT | Canada Grant | Canada Student Grant for Full-Time Students 
+| CSGT | CSGT | Canada Grant | Canada Student Grant for Full-time Top-up
+| BCSL | BCSL | BC Loan | B.C. Student Loan
+| BCAG | BCAG-FT | BC Grant | B.C. Access Grant for Full-Time Students
+| BGPD | BCAG-D | BC Grant | B.C. Access Grant for Students with a Disability
+| SBSD | SBSD | BC Grant | B.C. Supplemental Bursary for Students with Disabilities
+| BCSG | BCSG | BC Grant | B.C. Student Grants (This is a rolled-up code which equals the sum of the other BC Grants)
 
 ## Part Time
 | **Acronym** | **Type** | **Description** |
