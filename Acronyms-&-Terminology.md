@@ -41,7 +41,7 @@ For B.C. Government or PSFS related acronyms, visit the [Acronyms](https://gww.a
 
 # Awards
 ## Full Time
-| **Acronym(SIMS)** | **Acronym(StudentAid)** | **Type** | **Description** |
+| **Acronym (SIMS)** | **Acronym (StudentAid)** | **Type** | **Description** |
 | --- | --- | --- | --- |
 | CSLF | CSL-FT | Canada Loan | Canada Student Loan for Full-Time Students 
 | CSGP | CSG-D | Canada Grant | Canada Student Grant for Students with Disabilities 
@@ -55,7 +55,7 @@ For B.C. Government or PSFS related acronyms, visit the [Acronyms](https://gww.a
 | BCSG | BCSG | BC Total Grant | B.C. Student Grants (this is a rolled-up code which equals the sum of the other BC Grants)
 
 ## Part Time
-| **Acronym** | **Acronym(StudentAid)** | **Type** | **Description** |
+| **Acronym (SIMS)** | **Acronym (StudentAid)** | **Type** | **Description** |
 | --- | --- | --- | --- |
 | CSLP | CSL-PT | Canada Loan | Canada Student Loan for Part-Time Students 
 | CSGP| CSG-PD | Canada Grant | Canada Student Grant for Students with Disabilities 
