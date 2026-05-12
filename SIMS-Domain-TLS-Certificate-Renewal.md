@@ -17,7 +17,7 @@ CA_Certificate = TLSChain.txt
 
 ![image](https://github.com/user-attachments/assets/6ea44da5-c0dc-4f9a-8747-126a8398fcbb)
 
-7. Once you are satisfied with testing, you can now update the GitHub secrets. Note - you will need to format the certificates/key to have no line breaks. 
+7. Once you are satisfied with testing, you can now update the GitHub Actions secrets (not environments). Note - you will need to format the certificates/key to have no line breaks. 
 
 ![image](https://github.com/user-attachments/assets/34da323f-1a29-42ba-ba25-b289bd7508be)
 
