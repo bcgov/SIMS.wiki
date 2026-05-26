@@ -78,7 +78,7 @@ Generates a file if there are any changes related to student, application or res
 | full-time-feedback-integration                         | 0 20 \* \* \*               | 8:00 PM        | 12:00 PM | Every day.                                              | NO          | NO                 |
 | full-time-msfaa-integration                            | 0 9 \* \* 1-5                | 9:00 AM        | 2:00 AM  | Weekdays.                                              | -           | -                  |
 | full-time-msfaa-process-response-integration           | 15 17 \* \* \*              | 5:15 PM        | 10:15 AM  | Every day.                                              | NO          | YES                |
-| ier12-integration                                      | 0 13 \* \* \*           | -              | -        | Every 30 minutes at :15 and :45 minutes on the hour     | -           | -                  |
+| ier12-integration                                      | 0 13 \* \* \*               | 1:00 PM           |  6:00 AM        | Every day. | -           | -                  |
 | part-time-e-cert-integration                           | 0 8 \* \* \*                | 8:00 AM        | 1:00 AM | Every day.                                              | -           | -                  |
 | part-time-feedback-integration                         | 0 12 \* \* \*               | 12:00 PM       | 5:00 AM  | Every day.                                              | NO          | NO                 |
 | part-time-msfaa-process-integration                    | 0 8 \* \* \*                | 8:00 AM        | 1:00 AM | Every day.                                              | -           | -                  |
