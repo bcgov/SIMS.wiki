@@ -39,6 +39,20 @@ Remediation for bloated tables can be done in 3 possible ways
 - Running the vacuum manually(lightweight and non-disruptive process) when there is an immediate need to remediate a bloated table.(Only when needed).
 - Running a full vacuum(It is a disruptive process which will lock the entire table during the process) if a table-space needs to be reduced after a vacuum.(This situation is not applicable to SIMS as we do not purge tables and expecting the table not to grow again).
 
+#### Tuning the auto-vacuum settings
+Listed below are the global auto-vacuum settings for all tables. 
+<img width="910" height="372" alt="image" src="https://github.com/user-attachments/assets/6e2cd826-de21-4fc5-ad33-82e67c83b8ab" />
+This can be retrieved by 
+```sql
+SELECT 
+    name, 
+    setting, 
+    unit, 
+    short_desc 
+FROM pg_settings 
+WHERE name LIKE '%autovacuum%';
+```
+
 ## Monitoring indexes
 All the indexes in SIMS database are `btree` indexes except for `sims.user_first_name_last_name` which is a `gin` index. 
 The strategy to find bloated indexes is different for `btree` and `gin` indexes. 
