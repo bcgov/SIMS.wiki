@@ -13,6 +13,7 @@ The strategy to find bloated indexes is different for `btree` and `gin` indexes.
 ### Identifying bloated Btree indexes(Requires extension `pgstattuple`)
 
 ```sql
+-- Run as superuser
 select
 	i.schemaname,
 	i.relname as table_name,
