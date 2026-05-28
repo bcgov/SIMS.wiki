@@ -60,5 +60,47 @@ REINDEX TABLE CONCURRENTLY table_name;
 ### Identifying bloated Gin indexes(Requires extension `pgstattuple`)
 As we have only one GIN index `sims.user_first_name_last_name`, the steps to identify are very brief here.
 
+The pgstattuple extension provides pgstatginindex(), but it only measures unflushed entries, not the actual empty space left behind by dead tuples.
+Because of this, GIN indexes suffer from two distinct types of bloat, and you have to check for them differently: Pending List Bloat and Structural Bloat.
+
+#### Structural bloat
+
 ```sql
+-- If the index_to_table_size_percentage is more than 100% then it can be considered as structural bloat.
+-- Even after re-index if the index size still remains over 100% then it is the true size of the index without bloating.
+SELECT
+    i.schemaname,
+    i.relname AS table_name,
+    i.indexrelname AS index_name,
+    pg_size_pretty(pg_relation_size(i.relid)) AS table_size,
+    pg_size_pretty(pg_relation_size(i.indexrelid)) AS index_size,
+    ROUND(
+        CAST(pg_relation_size(i.indexrelid) AS NUMERIC) /
+        NULLIF(pg_relation_size(i.relid), 0) * 100,
+        2
+    ) AS index_to_table_size_percentage
+FROM
+    pg_stat_user_indexes i
+JOIN 
+    pg_class c ON i.indexrelid = c.oid
+JOIN 
+    pg_am am ON c.relam = am.oid
+WHERE
+    am.amname = 'gin'
+    AND pg_relation_size(i.indexrelid) > 1024 * 1024 -- Only check indexes > 10MB
+ORDER BY
+    index_to_table_size_percentage DESC;
+```
+```sql
+--Check for pending pages or pending tuples
+select * from pgstatginindex('sims.user_first_name_last_name');
+```
+
+### Fixing Gin indexes with pending pages/tuples
+```sql
+-- Option 1: VACUUM to flush pending list
+VACUUM your_table;
+
+-- Option 2: manual flush of pending list only
+SELECT gin_clean_pending_list('sims.user_first_name_last_name');
 ```
