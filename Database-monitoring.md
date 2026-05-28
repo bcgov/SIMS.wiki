@@ -63,7 +63,7 @@ As we have only one GIN index `sims.user_first_name_last_name`, the steps to ide
 The pgstattuple extension provides pgstatginindex(), but it only measures unflushed entries, not the actual empty space left behind by dead tuples.
 Because of this, GIN indexes suffer from two distinct types of bloat, and you have to check for them differently: Pending List Bloat and Structural Bloat.
 
-#### Structural bloat
+#### Structural bloat identification
 
 ```sql
 -- If the index_to_table_size_percentage is more than 100% then it can be considered as structural bloat.
@@ -91,6 +91,17 @@ WHERE
 ORDER BY
     index_to_table_size_percentage DESC;
 ```
+
+#### Structural bloat fix
+```sql
+--Run as nonsuperuser
+REINDEX INDEX CONCURRENTLY index_name; 
+
+--Optional: If needed to re-index all the indexes in a table
+REINDEX TABLE CONCURRENTLY table_name;
+```
+
+
 ```sql
 --Check for pending pages or pending tuples
 select * from pgstatginindex('sims.user_first_name_last_name');
