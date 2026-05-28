@@ -1,8 +1,19 @@
 # Database monitoring and troubleshooting
 
 ## Monitoring queries
-
-
+### Identifying most expensive queries
+```sql
+SELECT
+  round(total_exec_time::numeric, 2)  AS total_exec_ms,
+  round(total_plan_time::numeric, 2)  AS total_plan_ms,
+  round(mean_exec_time::numeric, 2)  AS mean_plan_ms,
+  round(mean_plan_time::numeric, 2)  AS mean_exec_ms,
+  *
+FROM pg_stat_statements
+WHERE stats_since >= now() - interval '30 days'
+ORDER BY total_plan_time DESC, total_exec_time DESC, calls DESC
+LIMIT 10;
+```
 
 ## Monitoring tables
 
