@@ -20,7 +20,7 @@ ORDER BY pst.dead_tuple_count DESC, pst.dead_tuple_percent DESC, pst.free_percen
 LIMIT 20;
 ```
 ## Monitoring tables
-```
+```sql
 SELECT
   t.schemaname AS schema_name,
   t.relname AS table_name,
