@@ -3,21 +3,17 @@
 ## Monitoring queries
 ### Identifying most expensive queries
 ```sql
+-- Based on stats from last 30 days.
 SELECT
-  t.schemaname AS schema_name,
-  t.relname AS table_name,
-  pg_size_pretty(pg_relation_size(t.relid)) AS table_size,
-  t.n_dead_tup AS stat_dead_estimate,
-  pst.dead_tuple_count AS actual_dead_count,
-  pst.dead_tuple_percent,
-  pst.free_percent,
-  t.last_autovacuum,
-  t.last_autoanalyze
-FROM pg_stat_user_tables t
-CROSS JOIN LATERAL pgstattuple(t.relid) AS pst
-WHERE  (pst.dead_tuple_percent > 5 OR pst.free_percent > 10) -- Focuses on actual bloat
-ORDER BY pst.dead_tuple_count DESC, pst.dead_tuple_percent DESC, pst.free_percent DESC
-LIMIT 20;
+  round(total_exec_time::numeric, 2)  AS total_exec_ms,
+  round(total_plan_time::numeric, 2)  AS total_plan_ms,
+  round(mean_exec_time::numeric, 2)  AS mean_plan_ms,
+  round(mean_plan_time::numeric, 2)  AS mean_exec_ms,
+  *
+FROM pg_stat_statements
+WHERE stats_since >= now() - interval '30 days' 
+ORDER BY total_exec_time DESC, total_plan_time DESC, calls DESC
+LIMIT 10;
 ```
 ## Monitoring tables
 ```sql
