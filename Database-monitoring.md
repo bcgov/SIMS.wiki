@@ -1,4 +1,5 @@
 # Database monitoring and troubleshooting
+Note: Almost all the sql queries here(except few which requires superuser) can be executed as `non-super-user`.
 
 ## Monitoring queries
 ### Identifying most expensive queries
