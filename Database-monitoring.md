@@ -46,3 +46,13 @@ select
 	order by
 		stat.leaf_fragmentation desc;
 ```
+
+### Fixing bloated Btree indexes
+
+```sql
+--Run as nonsuperuser
+REINDEX INDEX CONCURRENTLY index_name; 
+
+--Optional: If needed to re-index all the indexes in a table
+REINDEX TABLE CONCURRENTLY table_name;
+```
