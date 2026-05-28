@@ -15,6 +15,11 @@ WHERE stats_since >= now() - interval '30 days'
 ORDER BY total_exec_time DESC, total_plan_time DESC, calls DESC
 LIMIT 10;
 ```
+### Fixing bloated tables
+Remediation for bloated tables can be done in 3 possible ways
+- Tuning the auto-vacuum settings so that the tables get auto-vacuumed regularly.(Recommended regular process)
+- Running the vacuum manually when there is an immediate need to remediate a bloated table.(Only when needed).
+- Running a full vacuum. 
 ## Monitoring tables
 ```sql
 SELECT
