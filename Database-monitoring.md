@@ -174,3 +174,63 @@ VACUUM your_table;
 -- Option 2: manual flush of pending list only
 SELECT gin_clean_pending_list('sims.user_first_name_last_name');
 ```
+
+## Current auto vacuum tuning values
+### History tables
+```sql
+ALTER TABLE sims.users_history  SET (autovacuum_analyze_scale_factor = 0.01);
+
+ALTER TABLE sims.education_programs_offerings_history   SET (autovacuum_analyze_scale_factor = 0.01);
+
+ALTER TABLE sims.institution_locations_history   SET (autovacuum_analyze_scale_factor = 0.01);
+
+ALTER TABLE sims.institutions_history   SET (autovacuum_analyze_scale_factor = 0.01);
+
+ALTER TABLE sims.students_history   SET (autovacuum_analyze_scale_factor = 0.01);
+
+ALTER TABLE sims.supporting_users_history   SET (autovacuum_analyze_scale_factor = 0.01);
+
+ALTER TABLE sims.education_programs_history   SET (autovacuum_analyze_scale_factor = 0.01);
+
+
+---
+
+ALTER TABLE sims.users_history  SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+
+ALTER TABLE sims.education_programs_offerings_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+
+ALTER TABLE sims.institution_locations_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+
+ALTER TABLE sims.institutions_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+
+ALTER TABLE sims.students_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+
+ALTER TABLE sims.supporting_users_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+
+ALTER TABLE sims.education_programs_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+```
+### Application submission related tables
+```sql
+ALTER TABLE sims.applications  SET (autovacuum_analyze_scale_factor = 0.0);
+
+ALTER TABLE sims.student_assessments   SET (autovacuum_analyze_scale_factor = 0.0);
+
+ALTER TABLE sims.disbursement_schedules   SET (autovacuum_analyze_scale_factor = 0.0);
+
+ALTER TABLE sims.disbursement_values   SET (autovacuum_analyze_scale_factor = 0.0);
+
+ALTER TABLE sims.cra_income_verifications   SET (autovacuum_analyze_scale_factor = 0.0);
+
+
+---
+
+ALTER TABLE sims.applications  SET (autovacuum_vacuum_scale_factor = 0.01);
+
+ALTER TABLE sims.student_assessments   SET (autovacuum_vacuum_scale_factor = 0.01);
+
+ALTER TABLE sims.disbursement_schedules   SET (autovacuum_vacuum_scale_factor = 0.01);
+
+ALTER TABLE sims.disbursement_values   SET (autovacuum_vacuum_scale_factor = 0.01);
+
+ALTER TABLE sims.cra_income_verifications   SET (autovacuum_vacuum_scale_factor = 0.01);
+```
