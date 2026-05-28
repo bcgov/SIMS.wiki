@@ -55,6 +55,15 @@ FROM pg_settings
 WHERE name LIKE '%autovacuum%';
 ```
 
+If a bloated table has never been auto-vacuumed or hasn't been auto-vacuumed for a long time, the auto vacuum setting can be tuned by executing the following sql. 
+
+```sql
+ALTER TABLE table_name  SET ($autovacuum_setting_name = $value)
+ALTER TABLE sims.education_programs_offerings_history  SET (autovacuum_vacuum_insert_scale_factor = 0.05); -- Updates autovacuum_vacuum_insert_scale_factor from 0.2 to 0.05.
+--e.g.
+
+```
+
 ## Monitoring indexes
 All the indexes in SIMS database are `btree` indexes except for `sims.user_first_name_last_name` which is a `gin` index. 
 The strategy to find bloated indexes is different for `btree` and `gin` indexes. 
