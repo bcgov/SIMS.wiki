@@ -57,10 +57,10 @@ WHERE name LIKE '%autovacuum%';
 
 If a bloated table has never been auto-vacuumed or hasn't been auto-vacuumed for a long time, the auto vacuum setting can be tuned by executing the following sql. 
 
+--example
 ```sql
 ALTER TABLE table_name  SET ($autovacuum_setting_name = $value)
 ALTER TABLE sims.education_programs_offerings_history  SET (autovacuum_vacuum_insert_scale_factor = 0.05); -- Updates autovacuum_vacuum_insert_scale_factor from 0.2 to 0.05.
---e.g.
 
 ```
 
