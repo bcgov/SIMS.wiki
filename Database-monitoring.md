@@ -56,3 +56,9 @@ REINDEX INDEX CONCURRENTLY index_name;
 --Optional: If needed to re-index all the indexes in a table
 REINDEX TABLE CONCURRENTLY table_name;
 ```
+
+### Identifying bloated Gin indexes(Requires extension `pgstattuple`)
+As we have only one GIN index `sims.user_first_name_last_name`, the steps to identify are very brief here.
+
+```sql
+```
