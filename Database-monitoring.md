@@ -107,7 +107,7 @@ REINDEX TABLE CONCURRENTLY table_name;
 select * from pgstatginindex('sims.user_first_name_last_name');
 ```
 
-### Fixing Gin indexes with pending pages/tuples
+#### Fixing Gin indexes with pending pages/tuples
 Note: Fix for the pending list must be executed only when there is no structural bloat. 
 If structural bloat is present, then the reindex process will also clean up the pending list.
 ```sql
