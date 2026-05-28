@@ -3,6 +3,7 @@
 ## Monitoring queries
 ### Identifying most expensive queries
 ```sql
+-- Based on stats from last 30 days.
 SELECT
   round(total_exec_time::numeric, 2)  AS total_exec_ms,
   round(total_plan_time::numeric, 2)  AS total_plan_ms,
