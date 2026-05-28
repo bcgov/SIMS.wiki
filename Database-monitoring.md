@@ -20,7 +20,22 @@ ORDER BY pst.dead_tuple_count DESC, pst.dead_tuple_percent DESC, pst.free_percen
 LIMIT 20;
 ```
 ## Monitoring tables
-
+```
+SELECT
+  t.schemaname AS schema_name,
+  t.relname AS table_name,
+  pg_size_pretty(pg_relation_size(t.relid)) AS table_size,
+  t.n_dead_tup AS stat_dead_estimate,
+  pst.dead_tuple_count AS actual_dead_count,
+  pst.dead_tuple_percent,
+  pst.free_percent,
+  t.last_autovacuum,
+  t.last_autoanalyze
+FROM pg_stat_user_tables t
+CROSS JOIN LATERAL pgstattuple(t.relid) AS pst
+ORDER BY pst.dead_tuple_count DESC, pst.dead_tuple_percent DESC, pst.free_percent DESC
+LIMIT 20;
+```
 
 
 ## Monitoring indexes
