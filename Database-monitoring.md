@@ -15,11 +15,6 @@ WHERE stats_since >= now() - interval '30 days'
 ORDER BY total_exec_time DESC, total_plan_time DESC, calls DESC
 LIMIT 10;
 ```
-### Fixing bloated tables
-Remediation for bloated tables can be done in 3 possible ways
-- Tuning the auto-vacuum settings so that the tables get auto-vacuumed regularly.(Recommended regular process)
-- Running the vacuum manually(lightweight and non-disruptive process) when there is an immediate need to remediate a bloated table.(Only when needed).
-- Running a full vacuum(It is a disruptive process which will lock the entire table during the process) if a table-space needs to be reduced after a vacuum.(This situation is not applicable to SIMS as we do not purge tables and expecting the table not to grow again).
 
 ## Monitoring tables
 ```sql
@@ -38,7 +33,11 @@ CROSS JOIN LATERAL pgstattuple(t.relid) AS pst
 ORDER BY pst.dead_tuple_count DESC, pst.dead_tuple_percent DESC, pst.free_percent DESC
 LIMIT 20;
 ```
-
+### Fixing bloated tables
+Remediation for bloated tables can be done in 3 possible ways
+- Tuning the auto-vacuum settings so that the tables get auto-vacuumed regularly.(Recommended regular process)
+- Running the vacuum manually(lightweight and non-disruptive process) when there is an immediate need to remediate a bloated table.(Only when needed).
+- Running a full vacuum(It is a disruptive process which will lock the entire table during the process) if a table-space needs to be reduced after a vacuum.(This situation is not applicable to SIMS as we do not purge tables and expecting the table not to grow again).
 
 ## Monitoring indexes
 All the indexes in SIMS database are `btree` indexes except for `sims.user_first_name_last_name` which is a `gin` index. 
