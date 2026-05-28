@@ -10,12 +10,13 @@ SELECT
   round(mean_plan_time::numeric, 2)  AS mean_exec_ms,
   *
 FROM pg_stat_statements
-WHERE stats_since >= now() - interval '30 days'
-ORDER BY total_plan_time DESC, total_exec_time DESC, calls DESC
+WHERE stats_since >= now() - interval '30 days' 
+ORDER BY total_exec_time DESC, total_plan_time DESC, calls DESC
 LIMIT 10;
 ```
-
 ## Monitoring tables
+
+
 
 ## Monitoring indexes
 All the indexes in SIMS database are `btree` indexes except for `sims.user_first_name_last_name` which is a `gin` index. 
