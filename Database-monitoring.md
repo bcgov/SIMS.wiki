@@ -4,7 +4,7 @@ Note: Almost all the sql queries here(except few which requires superuser) can b
 ## Monitoring queries
 ### Identifying most expensive queries
 ```sql
--- Based on stats from last 30 days.
+-- This sql must be executed in all the HA nodes to get true stats.
 SELECT
   round(total_exec_time::numeric, 2)  AS total_exec_ms,
   round(total_plan_time::numeric, 2)  AS total_plan_ms,
