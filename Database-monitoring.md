@@ -250,30 +250,22 @@ ALTER TABLE sims.sfas_applications  SET (autovacuum_analyze_scale_factor = 0.01)
 
 ALTER TABLE sims.sfas_individuals   SET (autovacuum_analyze_scale_factor = 0.01);
 
-ALTER TABLE sims.institution_locations_history   SET (autovacuum_analyze_scale_factor = 0.01);
+ALTER TABLE sims.sfas_application_disbursements   SET (autovacuum_analyze_scale_factor = 0.01);
 
-ALTER TABLE sims.institutions_history   SET (autovacuum_analyze_scale_factor = 0.01);
+ALTER TABLE sims.sfas_restrictions   SET (autovacuum_analyze_scale_factor = 0.01);
 
-ALTER TABLE sims.students_history   SET (autovacuum_analyze_scale_factor = 0.01);
-
-ALTER TABLE sims.supporting_users_history   SET (autovacuum_analyze_scale_factor = 0.01);
-
-ALTER TABLE sims.education_programs_history   SET (autovacuum_analyze_scale_factor = 0.01);
+ALTER TABLE sims.sfas_application_dependants   SET (autovacuum_analyze_scale_factor = 0.01);
 
 
 ---
 
 ALTER TABLE sims.sfas_applications SET (autovacuum_vacuum_insert_scale_factor = 0.01);
 
-ALTER TABLE sims.education_programs_offerings_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+ALTER TABLE sims.sfas_individuals   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
 
-ALTER TABLE sims.institution_locations_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+ALTER TABLE sims.sfas_application_disbursements   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
 
-ALTER TABLE sims.institutions_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+ALTER TABLE sims.sfas_restrictions   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
 
-ALTER TABLE sims.students_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
-
-ALTER TABLE sims.supporting_users_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
-
-ALTER TABLE sims.education_programs_history   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
+ALTER TABLE sims.sfas_application_dependants   SET (autovacuum_vacuum_insert_scale_factor = 0.01);
 ```
