@@ -161,7 +161,6 @@ ORDER BY
 
 #### Fixing Gin indexes with structural bloat
 ```sql
---Run as nonsuperuser
 REINDEX INDEX CONCURRENTLY index_name; 
 
 --Optional: If needed to re-index all the indexes in a table
