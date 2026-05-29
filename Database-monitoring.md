@@ -11,7 +11,8 @@ SELECT
   round(total_plan_time::numeric, 2)  AS total_plan_ms,
   round(mean_exec_time::numeric, 2)  AS mean_plan_ms,
   round(mean_plan_time::numeric, 2)  AS mean_exec_ms,
-  *
+  queryid,
+  query
 FROM pg_stat_statements
 WHERE stats_since >= now() - interval '30 days' 
 ORDER BY total_exec_time DESC, total_plan_time DESC, calls DESC
