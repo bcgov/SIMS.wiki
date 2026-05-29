@@ -60,7 +60,7 @@ WHERE name LIKE '%autovacuum%';
 
 If a bloated table has never been auto-vacuumed or hasn't been auto-vacuumed for a long time, the auto vacuum setting can be tuned by executing the following sql. 
 
---example
+**_Example_**
 ```sql
 -- This sql must be executed in master pod with superuser login.
 ALTER TABLE table_name  SET ($autovacuum_setting_name = $value)
