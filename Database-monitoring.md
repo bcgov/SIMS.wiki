@@ -1,5 +1,6 @@
 # Database monitoring and troubleshooting
-Note: Almost all the sql queries here(except few which requires superuser) can be executed as `non-super-user`.
+Note: Stats based on `pg_stat_statements` must be executed on all HA nodes.
+For other stats(e.g. pgstattuple, pg_stat_user_tables) it must be executed from the master node/pod.
 
 ## Monitoring queries
 ### Identifying most expensive queries
@@ -19,6 +20,7 @@ LIMIT 10;
 
 ## Monitoring tables
 ```sql
+-- This sql must be executed in master pod to get true stats.
 SELECT
   t.schemaname AS schema_name,
   t.relname AS table_name,
@@ -59,6 +61,7 @@ If a bloated table has never been auto-vacuumed or hasn't been auto-vacuumed for
 
 --example
 ```sql
+-- This sql must be executed in master pod with superuser login.
 ALTER TABLE table_name  SET ($autovacuum_setting_name = $value)
 ALTER TABLE sims.education_programs_offerings_history  SET (autovacuum_vacuum_insert_scale_factor = 0.05); -- Updates autovacuum_vacuum_insert_scale_factor from 0.2 to 0.05.
 
@@ -71,6 +74,7 @@ The strategy to find bloated indexes is different for `btree` and `gin` indexes.
 ### Identifying bloated Btree indexes(Requires extension `pgstattuple`)
 
 ```sql
+-- This sql must be executed in master pod to get true stats.
 select
 	i.schemaname,
 	i.relname as table_name,
@@ -123,6 +127,7 @@ Because of this, GIN indexes suffer from two distinct types of bloat, and you ha
 #### Identifying Gin indexes with structural bloat
 
 ```sql
+-- This sql must be executed in master pod to get true stats.
 -- If the index_to_table_size_percentage is more than 100% then it can be considered as structural bloat.
 -- Even after re-index if the index size still remains over 100% then it is the true size of the index without bloating.
 SELECT
