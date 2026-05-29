@@ -42,6 +42,11 @@ Remediation for bloated tables can be done in 3 possible ways
 - Tuning the auto-vacuum settings so that the tables get auto-vacuumed regularly.(Recommended regular process)
 The column `last_autovacuum` from above sql indicates when the table was auto-vacuumed recently. 
 - Running the vacuum manually(lightweight and non-disruptive process) when there is an immediate need to remediate a bloated table.(Only when needed).
+```sql
+VACUUM table_name;
+-- Analyze alongside vacuum(recommended)
+VACUUM ANALYZE table_name;
+```
 - Running a full vacuum(It is a disruptive process which will lock the entire table during the process) if a table-space needs to be reduced after a vacuum.(This situation is not applicable to SIMS as we do not purge tables and expecting the table not to grow again).
 
 #### Tuning the auto-vacuum settings
