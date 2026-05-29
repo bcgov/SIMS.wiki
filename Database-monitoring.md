@@ -67,7 +67,7 @@ ALTER TABLE table_name  SET ($autovacuum_setting_name = $value)
 ALTER TABLE sims.education_programs_offerings_history  SET (autovacuum_vacuum_insert_scale_factor = 0.05); -- Updates autovacuum_vacuum_insert_scale_factor from 0.2 to 0.05.
 
 ```
-
+Here is the current auto-vacuum tunning for selected tables [Current auto vacuum tuning values](#current-auto-vacuum-tuning-values) 
 ## Monitoring indexes
 All the indexes in SIMS database are `btree` indexes except for `sims.user_first_name_last_name` which is a `gin` index. 
 The strategy to find bloated indexes is different for `btree` and `gin` indexes. 
