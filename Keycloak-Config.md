@@ -501,7 +501,10 @@ For non-production environment tests users can share many times the same email. 
 
 ## External API access (service accounts)
 
-This section explains how to create a service account for external clients to access external SIMS API endpoints (https://[dev/test].sims.studentaidbc.ca/external/swagger).
+This section explains how to create a service account for external clients to access external SIMS API endpoints.
+### Swagger API documentation
+[Swagger DEV] (https://dev.sims.studentaidbc.ca/external/swagger)
+[Swagger TEST] (https://dev.sims.studentaidbc.ca/external/swagger)
 
 ### Required client scopes
 
