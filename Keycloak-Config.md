@@ -533,13 +533,14 @@ This client is created exclusively to define all the external client roles that 
 
 <img width="578" height="199" alt="image" src="https://github.com/user-attachments/assets/e571be31-cf23-4975-8746-444c976675f6" />
 <img width="671" height="409" alt="image" src="https://github.com/user-attachments/assets/3f4bf7ee-6e70-445e-9e92-9bf3f8252783" />
+<img width="734" height="265" alt="image" src="https://github.com/user-attachments/assets/16a053a9-4522-47a5-9dba-4dc2cf52dd55" />
 
 
-### Required client scopes
+### Required client scopes for service account client(individual external client) creation.
 
-Some specific client scopes are required for external service accounts. Please create them before creating the external service account.
+Some specific client scopes are required for external service accounts. Please create them before creating any external service account.
 
-#### external-azp-scope
+#### Client scope: `external-azp-scope`
 
 - Click on "Client scopes" and then on "Create client scope". Then fill in "Name" with "external-azp-scope".
 
@@ -550,7 +551,7 @@ Some specific client scopes are required for external service accounts. Please c
 
 ![image](https://github.com/user-attachments/assets/6d5bef9b-0baa-4c3f-8194-aa66451d7958)
 
-#### sims-api-external-audience-scope
+#### Client scope: `sims-api-external-audience-scope`
 
 - Click on "Client scopes" and then on "Create client scope". Then fill in "Name" with "sims-api-external-audience-scope".
 
@@ -561,7 +562,8 @@ Some specific client scopes are required for external service accounts. Please c
 
 ![image](https://github.com/user-attachments/assets/c70afa30-4070-438d-922d-32d22789d106)
 
-### Service account client creation
+### External service account client(external individual client) creation.
+The external service account client is the client that is created to provide access to an external API consumer through service account credentials.
 
 - On Keycloak, go to Clients and click on "Create client";
 - Type the client ID and click on "Next";
