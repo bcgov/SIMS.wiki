@@ -510,18 +510,30 @@ This section explains how to create a service account for external clients to ac
 ### Create an external parent client(For internal use only, must not be shared with external API consumers)
 This client is created exclusively to define all the external client roles that will be assigned to service account user of external clients like `sdpr` and `atbc`. 
 **Note:** The name(client id) of the external parent client must be strictly `external`.
-STEP1: Click on create client
+
+**STEP1:** Click on create client 
+
 <img width="751" height="252" alt="image" src="https://github.com/user-attachments/assets/833aafaf-1156-44ee-a36e-19ada4beeed6" />
 
-STEP2: Provide the client setting details
+**STEP2:** Provide the client setting details 
+
 <img width="1453" height="619" alt="image" src="https://github.com/user-attachments/assets/ad9e7c59-26ac-4687-8129-97ed3e3191cd" />
 
 <img width="1352" height="752" alt="image" src="https://github.com/user-attachments/assets/138bfe8d-1c86-4748-95ad-3c9d004bcecb" />
 
 <img width="779" height="790" alt="image" src="https://github.com/user-attachments/assets/62a71931-b52a-40b1-9d39-d9b331adb196" />
 
+### Create external client roles on parent client
 
-STEP2: Provide the client general setting details
+**STEP1:** Navigate to client `external` and go to the roles tab. 
+
+<img width="870" height="249" alt="image" src="https://github.com/user-attachments/assets/dafdc612-cadf-4f5c-943d-397ad2334820" />
+
+**STEP 2:** Click on `Create role`, add role name(description optional) and save. 
+
+<img width="578" height="199" alt="image" src="https://github.com/user-attachments/assets/e571be31-cf23-4975-8746-444c976675f6" />
+<img width="671" height="409" alt="image" src="https://github.com/user-attachments/assets/3f4bf7ee-6e70-445e-9e92-9bf3f8252783" />
+
 
 ### Required client scopes
 
