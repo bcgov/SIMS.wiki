@@ -503,8 +503,25 @@ For non-production environment tests users can share many times the same email. 
 
 This section explains how to create a service account for external clients to access external SIMS API endpoints.
 ### Swagger API documentation
-[Swagger DEV] (https://dev.sims.studentaidbc.ca/external/swagger)
-[Swagger TEST] (https://dev.sims.studentaidbc.ca/external/swagger)
+[Swagger DEV](https://dev.sims.studentaidbc.ca/external/swagger)
+
+[Swagger TEST](https://dev.sims.studentaidbc.ca/external/swagger)
+
+### Create an external parent client(For internal use only, must not be shared with external API consumers)
+This client is created exclusively to define all the external client roles that will be assigned to service account user of external clients like `sdpr` and `atbc`. 
+**Note:** The name(client id) of the external parent client must be strictly `external`.
+STEP1: Click on create client
+<img width="751" height="252" alt="image" src="https://github.com/user-attachments/assets/833aafaf-1156-44ee-a36e-19ada4beeed6" />
+
+STEP2: Provide the client setting details
+<img width="1453" height="619" alt="image" src="https://github.com/user-attachments/assets/ad9e7c59-26ac-4687-8129-97ed3e3191cd" />
+
+<img width="1352" height="752" alt="image" src="https://github.com/user-attachments/assets/138bfe8d-1c86-4748-95ad-3c9d004bcecb" />
+
+<img width="779" height="790" alt="image" src="https://github.com/user-attachments/assets/62a71931-b52a-40b1-9d39-d9b331adb196" />
+
+
+STEP2: Provide the client general setting details
 
 ### Required client scopes
 
