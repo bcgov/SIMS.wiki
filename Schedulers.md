@@ -52,7 +52,15 @@ CAS Send Invoices.
 ### 1.26. application-changes-report-integration
 Application changes report integration. 
 ### 1.27. student-application-notifications
-Email notification - PD/PPD Student reminder email 8 weeks before end date. 
+Scheduled application related email notifications:
+#### Student
+ - PD/PPD Student reminder email 8 weeks before end date. 
+ - Second disbursement reminder email.
+ - COE required reminder email when study end date is within 10 days.
+ - Assessment reminder email when assessment is overdue by 7 days.
+#### Ministry
+ - CRA file response overdue by 5 days reminder email. Uses env variable `CRA_FILE_OVERDUE_DAYS`.
+ - SIN file response overdue by 5 days reminder email. Uses env variable `ESDC_FILE_OVERDUE_DAYS`.
 ### 1.28. e-cert-cancellation-response-integration 
 Process the e-cert cancellation file(s) and reject the disbursements. 
 ### 1.29. t4a-upload-enqueuer
@@ -63,7 +71,7 @@ Generates a file if there are any changes related to student, application or res
 
 
 # 2. Job Details
-
+## Schedule
 | Scheduler Name                                         | Cron expression             | UTC            | PST      | REPEAT                                                  | SEQUENTIAL  | ARCHIVING ON ERROR |
 | ------------------------------------------------------ | ------------------------    | ---------------| -------- | ------------------------------------------------------- |------------ | -------------------|
 | archive-applications                                   | 0 7 \* \* \*                | 7:00 AM        | 12:00 AM | Every day.                                              | -           | -                  |
@@ -95,3 +103,10 @@ Generates a file if there are any changes related to student, application or res
 | e-cert-cancellation-response-integration               | 0 4 \* \* 7    | 4:00 AM  | 9:00 PM   | Every week on Sunday(PST Saturday).         | NO          | NO                 |
 | t4a-upload-enqueuer                                    | 0 13 \* 2-5 \*             | 1:00 PM        | 6:00 AM   | Every day, from February to May.         | NO          | YES                 |
 | sims-to-sfas-integration                               | 0 0,4,8,12,16,20 \* \* \*          |  12:00 AM + 4hrs             | 5:00 PM + 4hrs      | Every 4 hours on the hour starting at midnight UTC.    | -         | -                 |
+
+## Job Data
+### ier12-integration
+Parameters:
+
+Sample payload:
+
