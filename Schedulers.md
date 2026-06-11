@@ -67,8 +67,8 @@ Process the e-cert cancellation file(s) and reject the disbursements.
 Search T4A files in SFTP and create t4a-upload queue batches. 
 ### 1.30. sims-to-sfas-integration
 Generates a file if there are any changes related to student, application or restriction information.
-
-
+### 1.31. process-notifications
+Process notifications which are unsent.
 
 # 2. Job Details
 ## Schedule
@@ -105,8 +105,36 @@ Generates a file if there are any changes related to student, application or res
 | sims-to-sfas-integration                               | 0 0,4,8,12,16,20 \* \* \*          |  12:00 AM + 4hrs             | 5:00 PM + 4hrs      | Every 4 hours on the hour starting at midnight UTC.    | -         | -                 |
 
 ## Job Data
-### ier12-integration
+### cas-send-invoices
 Parameters:
+* **pollingRecordsLimit** : Maximum number of CAS Integration records to process per schedule.
 
 Sample payload:
+```
+{
+  "pollingRecordsLimit": 2000
+}
+```
 
+### ier12-integration
+Parameters:
+* **modifiedSince** (optional): Inclusive date since the application or student data was modified. Includes all updates until the job execution date/time to ensure that the extract is current. The date should be in ISO format (YYYY-MM-DD). Can be no earlier than 1 year in the past. If not provided, it will pick up records for the previous day from the beginning of the day until mignight.
+* **institutionCode** (optional): Institution code to limit applications to a specific institution.
+
+Sample payload:
+```
+{
+  "modifiedSince: "2026-06-01",
+  "institutionCode": "ABCD"
+}
+```
+
+### t4a-upload-enqueuer
+Parameters:
+* **maxFileUploadsPerBatch** : Maximum number of uploads per batch.
+
+Sample payload:
+```
+{
+  "maxFileUploadsPerBatch": 100
+}
