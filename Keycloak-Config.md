@@ -208,20 +208,11 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - User Attribute Name: postal_code
 
 # Client Scopes
-
-- business-bceid
-    - Settings
-        - Name: business-bceid
-        - Protocol: openid-connect
-    - Mappers
-        - BCeID Business Guid
-            - Name: BCeID Business Guid
-            - Mapper Type: User Attribute
-            - Token Claim Name: bceid_business_guid
-- address
+- **address**
     - Settings
         - Name: address
         - Protocol: openid-connect
+        - Type: Optional
     - Mappers
         - address
             - User Attribute Name for Street: street_address
@@ -230,78 +221,95 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
             - User Attribute Name for Postal Code: postal_code
             - User Attribute Name for Country: country
             - User Attribute Name for Formatted Address: formatted
+- **business-bceid**
+    - Settings
+        - Name: business-bceid
+        - Protocol: openid-connect
+        - Type: None
+    - Mappers
+        - BCeID Business Guid
+            - Mapper Type: User Attribute
+            - Name: BCeID Business Guid
+            - User Attribute: bceid_business_guid
+            - Token Claim Name: bceid_business_guid
 - client-roles
     - Settings
         - Name: client-roles
         - Protocol: openid-connect
+        - Type: None
     - Mappers
         - client-roles
-            - Name: BCeID Business Guid
             - Mapper Type: User Client Role
+            - Name: client-roles
             - Token Claim Name: resource_access.${client_id}.roles
-- identity-provider
-    - Settings
-        - Name: identity-provider
-        - Protocol: openid-connect
-    - Mappers
-        - idpUsername
-            - Name: idpUsername
-            - Mapper Type: User Attribute
-            - User Attribute: idp_user_name
-            - Token Claim Name: idp_user_name
-            - Claim JSON Type: String
-        - Identity Provider
-            - Name: Identity Provider
-            - Mapper Type: User Attribute
-            - User Attribute: identity_provider
-            - Token Claim Name: identity_provider
-            - Claim JSON Type: String
+            - Add to ID Token: Off. **IMPORTANT!** Add to ID Token must be explicitly set to Off to minimize the size of the ID Token so it doesn't cause issues with SiteMinder logouts.
 - default-name-scope
     - Settings
         - Name: default-name-scope
         - Protocol: openid-connect
+        - Type: None
     - Mappers
         - lastName
-            - Name: lastName
             - Mapper Type: User Property
+            - Name: lastName
             - Property: lastName
             - Token Claim Name: lastName
             - Claim JSON Type: String
         - givenNames
             - Name: givenNames
-            - Mapper Type: User Property
             - Property: firstName
             - Token Claim Name: givenNames
             - Claim JSON Type: String
-- username
+- identity-provider
     - Settings
-        - Name: username
+        - Name: identity-provider
         - Protocol: openid-connect
+        - Type: None
     - Mappers
-        - userName
-            - Name: userName
-            - Mapper Type: User Property
-            - Property: username
-            - Token Claim Name: userName
+        - idpUsername
+            - Mapper Type: User Attribute
+            - Name: idpUsername
+            - User Attribute: idp_user_name
+            - Token Claim Name: idp_user_name
             - Claim JSON Type: String
+        - Identity Provider
+            - Mapper Type: User Attribute
+            - Name: Identity Provider
+            - User Attribute: identity_provider
+            - Token Claim Name: identity_provider
+            - Claim JSON Type: String
+- load-test-gateway-audience-scope (**!!STRICTLY FOR DEV ENVIRONMENT ONLY!!**)
+    - Settings
+        - Name: load-test-gateway-audience-scope
+        - Protocol: openid-connect
+        - Type: None
+    - Mappers
+        - load-test-gateway
+            - Mapper Type: Audience
+            - Name: load-test-gateway
+            - Included Custom Audience: load-test-gateway
 - sims-api-audience-scope
     - Settings
         - Name: sims-api-audience-scope
         - Protocol: openid-connect
+        - Type: None
     - Mappers
         - sims-api-audience
+            - Mapper Type: Audience
             - Name: sims-api-audience
-            - Mapper Type: Audience
             - Included Custom Audience: sims-api
-- load-test-gateway-audience-scope(!!STRICTLY FOR DEV ENVIRONMENT ONLY!!)
+- username
     - Settings
-        - Name: load-test-gateway-audience-scope
+        - Name: username
         - Protocol: openid-connect
+        - Type: None
     - Mappers
-        - load-test-gateway
-            - Name: load-test-gateway
-            - Mapper Type: Audience
-            - Included Custom Audience: load-test-gateway
+        - userName
+            - Mapper Type: User Property
+            - Name: userName
+            - Property: username
+            - Token Claim Name: userName
+            - Claim JSON Type: String
 
 ## Allowing mononymous names
 
