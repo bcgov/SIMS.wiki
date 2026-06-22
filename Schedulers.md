@@ -79,8 +79,8 @@ Process notifications which are unsent.
 | cra-process-integration                                | 0 5 \* \* \*                | 5:00 AM        | 10:00 PM  | Every day.                                              | -           | -                  |
 | cra-response-integration                               | 0 16 \* \* \*               | 4:00 PM        | 9:00 AM  | Every day.                                              | NO          | YES                |
 | disbursement-receipts-file-integration                 | 0 14 \* \* 1-5               | 2:00 PM        | 7:00 AM  | Weekdays.                                               | NO          | YES                |
-| ece-process-integration                                | 0 6 \* \* \*                | 7:00 AM        | 12:00 AM | Every day.                                              | -           | -                  |
-| ece-process-response-integration                       | 45 09 \* \* \*               | 6:45 AM        | 11:45 PM | Every day.                                              | NO          | YES                |
+| ece-process-integration                                | 0 7 \* \* \*                | 7:00 AM        | 12:00 AM | Every day.                                              | -           | -                  |
+| ece-process-response-integration                       | 45 06 \* \* \*               | 6:45 AM        | 11:45 PM | Every day.                                              | NO          | YES                |
 | federal-restrictions-integration                       | 0 13 \* \* \*               | 1:00 PM        | 6:00 AM  | Every day.                                              | NO          | YES                |
 | full-time-e-cert-integration                           | 0 8 \* \* 1-5                | 8:00 AM        | 1:00 AM | Weekdays.                                              | -           | -                  |
 | full-time-feedback-integration                         | 0 20 \* \* \*               | 8:00 PM        | 12:00 PM | Every day.                                              | NO          | NO                 |
