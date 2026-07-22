@@ -565,6 +565,47 @@ index-AVULEHHw.js:1 ReferenceError: Cannot access 'o' before initialization
 ```
 it may be due to a `watchEffect` that calls functions (or subsequently invoked functions) that are defined after it. Because `watchEffect` triggers  immediately it can't reference variables/functions that aren't defined yet. The fix is to move `watchEffect` to the end of the `setup()/script setup`.
 
+### Conditionally rendering tabs
+Tabs which are loaded from an array can be conditionally rendered as follows:
+
+```
+<v-tabs color="primary" stacked grow show-arrows="always">
+  <v-tab
+    v-for="item in items"
+    v-show="item.show?.() ?? true"
+    :text="item.label"
+    :key="item.label"
+    :to="item.command()"
+    :prepend-icon="item.icon"
+  />
+</v-tabs>
+```
+where the tab items follow this pattern:
+
+```
+  {
+	label: "Profile",
+	icon: "fa:fas fa-address-book",
+	command: () => ({
+	  name: AESTRoutesConst.STUDENT_PROFILE,
+	  params: { studentId: props.studentId },
+	}),
+  },
+  {
+	label: "Disability",
+	icon: "fa:fas fa-universal-access",
+	command: () => ({
+	  name: AESTRoutesConst.STUDENT_DISABILITY_PROFILE,
+	  params: { studentId: props.studentId },
+	}),
+	show: () =>
+	  hasRole(Role.StudentEditDisabilityProfile) &&
+	  studentDetails.value.disabilityStatus !==
+		DisabilityStatus.NotRequested,
+  },
+```
+Note, the default here is to show a tab if no show() method is defined but this can be changed as necessary. See `src\views\aest\student\StudentDetails.vue` for a working example. We use v-show instead of v-if to avoid issues where the highlighting of the active tab can be wrong during navigation or direct URL navigation.
+
 # Data Migration
 To start, open a Terminal in `source/packages/backend`.
 
