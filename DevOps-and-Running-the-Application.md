@@ -128,6 +128,8 @@ Under `ROOT/devops/openshift/`, all the OpenShift related template files are sto
 - `web-deploy.yml`: Web app deployment config template.
 - `workers-deploy.yml`: Workers deployment config template.
 
+### Openshift generate SA token
+The openshift SA token is used to connect to openshift cluster to perform all CI/CD tasks. This token
 #### Database
 
 Under `ROOT/devops/openshift/database/`, all the database related template files are stored.
