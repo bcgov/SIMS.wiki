@@ -14,6 +14,7 @@ N.B: ROOT means repository root directory
     - [OpenShift Login](#openshift-login)
     - [OpenShift Infrastructure](#openshift-infrastructure)
     - [OpenShift Template files](#openshift-template-files)
+    - [OpenShift generate SA token](#openshift-generate-sa-token)
       - [Database](#database)
     - [OpenShift Setup](#openshift-setup)
       - [Initial Setup](#initial-setup)
