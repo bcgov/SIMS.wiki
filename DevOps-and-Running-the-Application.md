@@ -129,7 +129,16 @@ Under `ROOT/devops/openshift/`, all the OpenShift related template files are sto
 - `workers-deploy.yml`: Workers deployment config template.
 
 ### Openshift generate SA token
-The openshift SA token is used to connect to openshift cluster to perform all CI/CD tasks. This token
+The openshift SA token is used by CI/CD to connect openshift cluster to perform all operations in openshift(e.g. deployments). 
+This token once generated is valid only for six months and expires after that. 
+Once an SA token is expired, please follow these steps to generate a new token and replace the same with existing token. 
+
+**STEP1:** Execute the following command from devops folder to generate new token.
+```cmd
+make generate-service-account-token SERVICE_ACCOUNT_NAMESPACE="e0a504-tools" SERVICE_ACCOUNT_NAME="github-action"
+```
+**STEP2:** Update the repository secret `SA_TOKEN` with the new token.
+
 #### Database
 
 Under `ROOT/devops/openshift/database/`, all the database related template files are stored.
