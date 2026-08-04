@@ -139,6 +139,8 @@ make generate-service-account-token SERVICE_ACCOUNT_NAMESPACE="e0a504-tools" SER
 ```
 **STEP2:** Update the repository secret `SA_TOKEN` with the new token.
 
+**STEP3:** Update the SA_TOKEN in the ministry maintained spreadsheet of secrets.
+
 #### Database
 
 Under `ROOT/devops/openshift/database/`, all the database related template files are stored.
