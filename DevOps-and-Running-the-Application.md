@@ -73,6 +73,18 @@ choco install make
 13. To run forms in local docker: `make forms`
 14. To run clamav in local docker: `make clamav`
 
+### Tips and Tricks
+#### ClamAV won't start
+If you get the following error when building/running ClamAV:
+```
+Starting Freshclamd
+Starting ClamAV
+ERROR: Incorrect argument format for option LogFileUnlock
+ERROR: Can't open/parse the config file /etc/clamav/clamd.conf
+Socket for clamd not found yet, retrying (0/1800) ...ClamAV update process started at Tue Aug 11 22:15:52 2026
+```
+It's because there is an issue parsing clamd.conf. In particular it can have issues with the comments in the file. Try removing all comments and rebuilding. Make sure you revert the file changes after so they aren't accidentally committed.
+
 ## For Camunda
 
 1. To make Camunda `make camunda` from sources
