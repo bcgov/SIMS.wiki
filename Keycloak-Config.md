@@ -165,12 +165,14 @@ Access the BCeID - [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/
     - Mapper Type: Attribute Importer
     - Claim: given_names
     - User Attribute Name: firstName
+    - Allow nullable property: [X]
 - lastName
     - name: lastName
     - Sync Mode: force,
     - Mapper Type: Attribute Importer
     - Claim: family_name
     - User Attribute Name: lastName
+    - Allow nullable property: [X]
 - username
     - name: username
     - Sync Mode: force,
