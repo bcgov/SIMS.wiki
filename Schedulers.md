@@ -131,14 +131,27 @@ Sample payload:
 Parameters:
 * **maxFileUploadsPerBatch** : Maximum number of uploads per batch.
 
-Sample payload:
+Sample jobData payload:
 ```
 {
   "maxFileUploadsPerBatch": 100
 }
 ```
+
+Sample jobOptions (overrides default schedule options and runs a single job once right now)
+```
+{
+  "jobId": "manual-ier12-avad-20260820-001",
+  "attempts": 1,
+  "repeat": {
+    "every": 1000,
+    "limit": 1
+  }
+}
+```
+
 # 4. Job Execution
-To do a manual job run (e.g. ier12-integration for a specific time frame/instituion), do the following:
+To do a manual job run (e.g. ier12-integration for a specific time frame/institution), do the following:
 1. Navigate to the Queues Dashboard.
 2. Select the queue from the left hand menu.
 3. Click the DELAYED tab.
