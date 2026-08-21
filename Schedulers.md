@@ -136,6 +136,13 @@ Sample payload:
 {
   "maxFileUploadsPerBatch": 100
 }
-
+```
 # 4. Job Execution
-TODO
+To do a manual job run (e.g. ier12-integration for a specific time frame/instituion), do the following:
+1. Navigate to the Queues Dashboard.
+2. Select the queue from the left hand menu.
+3. Click the DELAYED tab.
+4. Find an existing job and click the Duplicate icon. **Important:** If you just edit an existing job, the "normal" scheduled job is replaced with the edited version.
+5. Add the jobData (as required), modify the jobOptions (as required) and click **Duplicate**.
+6. Click the Promote icon.
+7. Check the job progress under Active or Completed.
