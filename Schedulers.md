@@ -122,7 +122,7 @@ Parameters:
 Sample payload:
 ```
 {
-  "modifiedSince: "2026-06-01",
+  "modifiedSince": "2026-06-01",
   "institutionCode": "ABCD"
 }
 ```
