@@ -552,7 +552,8 @@ if (!value?.length) {
   value = data.parents;
 }
 ```
-
+### Handling lost components on save
+If you're saving a form and components unrelated to the actual update are being removed, it's most likely due to duplicate keys. The assumption is that this was allowed in older version of Form.io but the current version is removing anything but the first component with a duplicate key. This is a good task for CoPilot to check the whole pile if you're seeing unexpected removals in the diff.
 
 ## Vue
 ### Component throws a Cannot access 'foo' before initialization
