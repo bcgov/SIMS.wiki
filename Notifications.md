@@ -39,3 +39,8 @@
 | Student notification for change request review completed             | 9a4855d1-4f9a-4293-9868-cd853a8e4061 | Student     | When the ministry completes reviewing a change request (approved or denied) on a 2025-26+ program year application.                  | - |
 | Ministry notification for student form submission                    | 296aa2ea-dfa7-4285-9d5b-315b2a4911d6 | Ministry    | When a student submits a new form submission (e.g. room and board, step-parent waiver) through the form submissions framework.             | - |
 | Student notification for form submission completed                   | fed6b26e-d1f2-4a8c-bfe5-5cb66c00458b | Student     | When the ministry completes reviewing a form submission through the form submissions framework.                                      | - |
+
+## Configuration of Teams channel alerts
+Sending direct notifications via Teams webhooks is not available as of 2026. The platform team uses the n8n platform and the Relay app instead to provide notifications. Any app (i.e. sysdig) can send webhooks to n8n instead which in return sends a notification to the authorized Relay endpoint.
+
+* [n8n workflow for sysdig (may need permission access)](https://n8n.developer.gov.bc.ca/workflow/3NDGhExhCOmsBXCd)
