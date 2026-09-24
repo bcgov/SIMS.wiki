@@ -127,17 +127,6 @@ Sample payload:
 }
 ```
 
-### t4a-upload-enqueuer
-Parameters:
-* **maxFileUploadsPerBatch** : Maximum number of uploads per batch.
-
-Sample jobData payload:
-```
-{
-  "maxFileUploadsPerBatch": 100
-}
-```
-
 Sample jobOptions (overrides default schedule options and runs a single job once right now)
 ```
 {
@@ -147,6 +136,17 @@ Sample jobOptions (overrides default schedule options and runs a single job once
     "every": 1000,
     "limit": 1
   }
+}
+```
+
+### t4a-upload-enqueuer
+Parameters:
+* **maxFileUploadsPerBatch** : Maximum number of uploads per batch.
+
+Sample jobData payload:
+```
+{
+  "maxFileUploadsPerBatch": 100
 }
 ```
 
