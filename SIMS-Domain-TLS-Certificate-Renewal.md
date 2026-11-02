@@ -7,6 +7,11 @@ Below are the instructions for renewal of the SIMS TLS certificate, which expire
 `Country: CA; State: British Columbia; Locality: Victoria; Organization: Government of the Province of British Columbia; Common Name: *sims.studentaidbc.ca
 Encryption: RSA:2048`
 
+```
+openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:P-256 -out sims.studentaidbc.ca.key
+openssl req -new -key sims.studentaidbc.ca.key -out sims.studentaidbc.ca.csr -subj "/C=CA/ST=British Columbia/L=Victoria/O=Government of the Province of British Columbia/CN=*.sims.studentaidbc.ca" -addext "subjectAltName=DNS:*.sims.studentaidbc.ca"
+```
+
 3. Store the private key securely and submit the CSR. 
 4. OCIO will be provide a certificate and TLS chain (and potentially other intermediary certificates - TLSRoot, TrustedRoot). You should only need the TLS chain and certificate file. 
 5. Test the certificate by installing on a single DEV route in OpenShift. You can paste the values directly into the YAML and save. 
