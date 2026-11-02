@@ -8,8 +8,8 @@ Below are the instructions for renewal of the SIMS TLS certificate, which expire
 Encryption: RSA:2048`
 
 ```
-openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:P-256 -out sims.studentaidbc.ca.key
-openssl req -new -key sims.studentaidbc.ca.key -out sims.studentaidbc.ca.csr -subj "/C=CA/ST=British Columbia/L=Victoria/O=Government of the Province of British Columbia/CN=*.sims.studentaidbc.ca" -addext "subjectAltName=DNS:*.sims.studentaidbc.ca"
+$ openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:P-256 -out sims.studentaidbc.ca.key
+$ openssl req -new -key sims.studentaidbc.ca.key -out sims.studentaidbc.ca.csr -subj "/C=CA/ST=British Columbia/L=Victoria/O=Government of the Province of British Columbia/CN=*.sims.studentaidbc.ca" -addext "subjectAltName=DNS:*.sims.studentaidbc.ca"
 ```
 
 3. Store the private key securely and submit the CSR. 
