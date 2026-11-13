@@ -70,37 +70,37 @@ Process notifications which are unsent. See the Notifications page in the wiki f
 
 # 2. Job Details
 ## Schedule
-| Scheduler Name                                         | Cron expression             | UTC            | PST      | REPEAT                                                  | SEQUENTIAL  | ARCHIVING ON ERROR |
-| ------------------------------------------------------ | ------------------------    | ---------------| -------- | ------------------------------------------------------- |------------ | -------------------|
-| archive-applications                                   | 0 7 \* \* \*                | 7:00 AM        | 12:00 AM | Every day.                                              | -           | -                  |
-| atbc-response-integration                              | 0 17 \* \* \*               | 5:00 PM        | 10:00 AM  | Every day.                                              | -           | -                  |
-| cra-process-integration                                | 0 5 \* \* \*                | 5:00 AM        | 10:00 PM  | Every day.                                              | -           | -                  |
-| cra-response-integration                               | 0 16 \* \* \*               | 4:00 PM        | 9:00 AM  | Every day.                                              | NO          | YES                |
-| disbursement-receipts-file-integration                 | 0 14 \* \* 1-5               | 2:00 PM        | 7:00 AM  | Weekdays.                                               | NO          | YES                |
-| ece-process-integration                                | 0 7 \* \* \*                | 7:00 AM        | 12:00 AM | Every day.                                              | -           | -                  |
-| ece-process-response-integration                       | 45 06 \* \* \*               | 6:45 AM        | 11:45 PM | Every day.                                              | NO          | YES                |
-| federal-restrictions-integration                       | 0 13 \* \* \*               | 1:00 PM        | 6:00 AM  | Every day.                                              | NO          | YES                |
-| full-time-e-cert-integration                           | 0 8 \* \* 1-5                | 8:00 AM        | 1:00 AM | Weekdays.                                              | -           | -                  |
-| full-time-feedback-integration                         | 0 20 \* \* \*               | 8:00 PM        | 12:00 PM | Every day.                                              | NO          | NO                 |
-| full-time-msfaa-integration                            | 0 9 \* \* 1-5                | 9:00 AM        | 2:00 AM  | Weekdays.                                              | -           | -                  |
-| full-time-msfaa-process-response-integration           | 15 17 \* \* \*              | 5:15 PM        | 10:15 AM  | Every day.                                              | NO          | YES                |
-| ier12-integration                                      | 15/30 \* \* \* \*               | 1:00 PM           |  6:00 AM        | Every 30 minutes at :15 and :45 minutes on the hour | -           | -                  |
-| part-time-e-cert-integration                           | 0 8 \* \* \*                | 8:00 AM        | 1:00 AM | Every day.                                              | -           | -                  |
-| part-time-feedback-integration                         | 0 12 \* \* \*               | 12:00 PM       | 5:00 AM  | Every day.                                              | NO          | NO                 |
-| part-time-msfaa-process-integration                    | 0 8 \* \* \*                | 8:00 AM        | 1:00 AM | Every day.                                              | -           | -                  |
-| part-time-msfaa-process-response-integration           | 0 12 \* \* \*               | 12:00 PM       | 5:00 AM  | Every day.                                              | NO          | YES                |
-| sfas-integration                                       | 15/30 \* \* \* \*           | -              | -        | Every 30 minutes at :15 and :45 minutes on the hour     | YES         | NO                 |
-| sin-validation-process-integration                     | 0 14 \* \* \*               | 2:00 PM        | 7:00 AM  | Every day.                                              | -           | -                  |
-| sin-validation-response-integration                    | 0 14 \* \* \*               | 2:00 PM        | 7:00 AM  | Every day.                                              | NO          | YES                |
-| student-loan-balances-part-time-integration            | 30 6 \* \* \*               | 6:30 AM        | 11:30 PM | Every day.                                              | NO          | YES                |
-| cas-supplier-integration                               | 0 20 \* \* 1-5              | 8:00 PM        | 1:00 PM | Weekdays.                                               | -           | -                  |
-| cas-invoices-batches-creation                          | 0 4 * * 1-5                 | 4:00 AM        | 9:00 PM  | Weekdays.                                               | -           | -                  |
-| cas-send-invoices                                      | 0 2,15,20 \* \* 1-5                 | 2:00 AM, 3:00 PM, 8:00 PM | 7:00 PM, 8:00 AM, 1:00 PM | Weekdays.                                               | -           | -                  |
-| application-changes-report-integration                 | 0 16 \* \* 1                | 4:00 PM        | 9:00 AM  | Every week on Monday.                                   | -           | -                  |
-| student-application-notifications                      | 0 8 \* \* \*   | 8:00 AM  | 1:00 AM  | Every day.                                  | -           | -                  |
-| e-cert-cancellation-response-integration               | 0 4 \* \* 7    | 4:00 AM  | 9:00 PM   | Every week on Sunday(PST Saturday).         | NO          | NO                 |
-| t4a-upload-enqueuer                                    | 0 13 \* 2-5 \*             | 1:00 PM        | 6:00 AM   | Every day, from February to May.         | NO          | YES                 |
-| sims-to-sfas-integration                               | 0 0,4,8,12,16,20 \* \* \*          |  12:00 AM + 4hrs             | 5:00 PM + 4hrs      | Every 4 hours on the hour starting at midnight UTC.    | -         | -                 |
+| Scheduler Name                                         | PCT      | REPEAT                                                  | SEQUENTIAL  | ARCHIVING ON ERROR |
+| ------------------------------------------------------ | -------- | ------------------------------------------------------- |------------ | -------------------|
+| archive-applications                                   | 12:00 AM | Every day.                                              | -           | -                  |
+| atbc-response-integration                              | 10:00 AM  | Every day.                                              | -           | -                  |
+| cra-process-integration                                | 10:00 PM  | Every day.                                              | -           | -                  |
+| cra-response-integration                               | 9:00 AM  | Every day.                                              | NO          | YES                |
+| disbursement-receipts-file-integration                 | 7:00 AM  | Weekdays.                                               | NO          | YES                |
+| ece-process-integration                                | 12:00 AM | Every day.                                              | -           | -                  |
+| ece-process-response-integration                       | 11:45 PM | Every day.                                              | NO          | YES                |
+| federal-restrictions-integration                       | 6:00 AM  | Every day.                                              | NO          | YES                |
+| full-time-e-cert-integration                           | 1:00 AM | Weekdays.                                              | -           | -                  |
+| full-time-feedback-integration                         | 12:00 PM | Every day.                                              | NO          | NO                 |
+| full-time-msfaa-integration                            | 2:00 AM  | Weekdays.                                              | -           | -                  |
+| full-time-msfaa-process-response-integration           | 10:15 AM  | Every day.                                              | NO          | YES                |
+| ier12-integration                                      |  6:00 AM        | Every 30 minutes at :15 and :45 minutes on the hour | -           | -                  |
+| part-time-e-cert-integration                           | 1:00 AM | Every day.                                              | -           | -                  |
+| part-time-feedback-integration                         | 5:00 AM  | Every day.                                              | NO          | NO                 |
+| part-time-msfaa-process-integration                    | 1:00 AM | Every day.                                              | -           | -                  |
+| part-time-msfaa-process-response-integration           | 5:00 AM  | Every day.                                              | NO          | YES                |
+| sfas-integration                                       | -        | Every 30 minutes at :15 and :45 minutes on the hour     | YES         | NO                 |
+| sin-validation-process-integration                     | 7:00 AM  | Every day.                                              | -           | -                  |
+| sin-validation-response-integration                    | 7:00 AM  | Every day.                                              | NO          | YES                |
+| student-loan-balances-part-time-integration            | 11:30 PM | Every day.                                              | NO          | YES                |
+| cas-supplier-integration                               | 1:00 PM | Weekdays.                                               | -           | -                  |
+| cas-invoices-batches-creation                          | 9:00 PM  | Weekdays.                                               | -           | -                  |
+| cas-send-invoices                                      | 7:00 PM, 8:00 AM, 1:00 PM | Weekdays.                                               | -           | -                  |
+| application-changes-report-integration                 | 9:00 AM  | Every week on Monday.                                   | -           | -                  |
+| student-application-notifications                      | 1:00 AM  | Every day.                                  | -           | -                  |
+| e-cert-cancellation-response-integration               | 9:00 PM   | Every week on Sunday(PST Saturday).         | NO          | NO                 |
+| t4a-upload-enqueuer                                    | 6:00 AM   | Every day, from February to May.         | NO          | YES                 |
+| sims-to-sfas-integration                               | 5:00 PM + 4hrs      | Every 4 hours on the hour starting at midnight UTC.    | -         | -                 |
 
 # 3. Job Data
 ### cas-send-invoices
