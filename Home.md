@@ -1,30 +1,27 @@
-# Welcome to the StudentAid BC wiki!
-The team uses this space to share learnings as we create a brand new experience for students and designated institutions.  
+# Welcome to the SIMS wiki
 
-## Introduction
+StudentAid BC (SABC), part of the Ministry of Post-Secondary Education and Future Skills, helps eligible students with the cost of post-secondary education through loans, grants and other programs. The Student Information Management System (SIMS) is the digital platform StudentAid BC uses to administer student financial assistance. SIMS replaces the legacy Student Financial Assistance System (SFAS) and Student Aid Internet Loan (SAIL) system for new full-time and part-time applications.
 
-StudentAid BC (SABC) helps eligible students with the cost of their post-secondary education through loans, grants, scholarships, and other programs. For this, SABC has employed two applications i.e. Student Financial Assistance System (SFAS) and Student Aid Internet Loan (SAIL) that are used to administer the end to end lifecycle of full time and part time student loan/grant applications, respectively.
+## Who uses SIMS
 
-Student Information Management System (SIMS) will replace the existing, SFAS and SAIL to provide an integrated and modern way of administering both full time and part time student applications, efficiently
+- **Students** apply for full-time or part-time funding and follow their applications in the student portal. They log in with their BC Services Card.
+- **Parents and spouses or common-law partners** provide information for a student's application, when it is needed, through the Supporting User Portal.
+- **Designated post-secondary institutions** manage their programs, confirm student enrolment and monitor scholastic standing of students in the institution portal. They log in with a BCeID.
+- **StudentAid BC staff** access SIMS through a dedicated staff login to support both students and post-secondary institutions.
 
+## About this wiki
 
-## Purpose
+This wiki provides a brief description of SIMS. For student financial assistance eligibility, applications, program information and public guidance, visit [studentaidbc.ca](https://studentaidbc.ca). Technical documentation is maintained separately by the SIMS technical team.
 
-The overall purpose of this document is to provide an overview of the SIMS application features and functions, as built. It identifies the specific components of the solution and their relationships. This document will not define the inner workings of the system – it will not specify how the system functions are implemented.
+## How the wiki is organized
 
+- **High-level business overview**, maintained by StudentAid BC: this page and [[Acronyms & Terminology]]
+- **Technical documentation**, maintained by the SIMS technical team: development standards, DevOps, configuration and operational procedures
 
-## Get familiar with SIMS
+## Accessibility
 
-Start by taking a look at the SIMS journey map. The journey map is a high-level overview of our users, interaction points, and features within SIMS.
+SIMS works toward the B.C. government's web accessibility standards. Learn more on the [Accessible government](https://www2.gov.bc.ca/gov/content/accessibility) page.
 
-![image](https://github.com/bcgov/SIMS/assets/56935198/dfee724c-fb2b-46c9-a28f-2365db46bbfc)
+## Privacy
 
-[Download Journey Map (June 2023)](https://bcgov.sharepoint.com/:i:/t/03177/EbFVv0X699NMuQ1eSwDsLbEBf9nN16X1rcrFqOFjEZuf5A?e=jGheTn)
-
-## Onboarding with SIMS
-
-Whether you are a new designer, developer, contractor, or a ministry SME joining the project -- please follow the SIMS onboarding quickstart guide to start.
-
-[SIMS Onboarding Quickstart Guide (July 2023)](https://bcgov.sharepoint.com/:w:/t/03177/EZJUVxtLI7lBgQwctQAwzWUB52BUTrs9ZQV5tEbStkwGsA?e=WEOdlO)
-
-_If you are not able to access the guide, please contact the Product Manager to get permissions (mod@gov.bc.ca). The guide is located in a private UIUX teams channel and it may require permissions to access._
+StudentAid BC collects and uses personal information in SIMS under the *Freedom of Information and Protection of Privacy Act* (FOIPPA). Students and supporting users see a collection notice when they provide information in SIMS.
