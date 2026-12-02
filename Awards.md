@@ -1,5 +1,4 @@
-# Awards
-## Full Time
+# Full Time
 | **Acronym (SIMS)** | **Acronym (StudentAid)** | **Type** | **Description** |
 | --- | --- | --- | --- |
 | CSLF | CSL-FT | Canada Loan | Canada Student Loan for Full-Time Students 
@@ -13,7 +12,7 @@
 | SBSD | SBSD | BC Grant | B.C. Supplemental Bursary for Students with Disabilities
 | BCSG | BCSG | BC Total Grant | B.C. Student Grants (this is a rolled-up code which equals the sum of the other BC Grants)
 
-## Part Time
+# Part Time
 | **Acronym (SIMS)** | **Acronym (StudentAid)** | **Type** | **Description** |
 | --- | --- | --- | --- |
 | CSLP | CSL-PT | Canada Loan | Canada Student Loan for Part-Time Students 
